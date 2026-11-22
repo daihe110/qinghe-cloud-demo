@@ -2778,6 +2778,313 @@ button.nav-item{width:100%}
 .settlement-detail-table th:nth-child(4){width:76px}
 .settlement-detail-table th:nth-child(5){width:62px}
 
+/* 来访档案：档案/家庭/建档信息 */
+.clients-table{table-layout:fixed}
+.clients-table th,.clients-table td{padding:10px 9px;vertical-align:top}
+.clients-table th:nth-child(1){width:252px}
+.clients-table th:nth-child(2){width:164px}
+.clients-table th:nth-child(3){width:148px}
+.clients-table th:nth-child(4){width:128px}
+.clients-table th:nth-child(5){width:74px}
+.clients-table th:nth-child(6){width:82px}
+.clients-table th:nth-child(7){width:100px}
+.clients-table .cc-sub{white-space:normal;line-height:1.6}
+.clients-table .tag-list{gap:4px}
+.clients-table .tag-list .tag{font-size:8px;height:18px;padding:0 5px}
+.clients-table td:nth-child(2) .micro{line-height:1.55}
+
+/* 来访档案：家庭分组/档案号/创建时间 */
+.clients-table th:nth-child(1){width:252px}
+.clients-table th:nth-child(2){width:150px}
+.clients-table th:nth-child(3){width:128px}
+.clients-table th:nth-child(4){width:74px}
+.clients-table th:nth-child(5){width:82px}
+.clients-table th:nth-child(6){width:100px}
+.clients-table th:nth-child(7){width:140px}
+.clients-table th:nth-child(8){width:100px}
+.clients-table td:nth-child(7) .row{gap:6px;flex-wrap:nowrap}
+.clients-table td:nth-child(7) .link-btn{white-space:nowrap;font-size:9.5px}
+.clients-table td:nth-child(8){white-space:nowrap}
+.family-mark{display:inline-flex;align-items:center;height:17px;padding:0 5px;border-radius:4px;font-size:8px;font-weight:400;margin-left:4px;vertical-align:1px}
+.family-mark.main{background:var(--brand-tint);color:var(--brand-strong);border:1px solid var(--brand-line)}
+.family-mark.sub{background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
+.client-archive-no{font-family:var(--font-mono, var(--font-sans));font-size:10px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+
+/* 来访档案：创建时间在操作列前，操作列固定在右侧 */
+.clients-table th:nth-child(7){width:100px;white-space:nowrap}
+.clients-table th:nth-child(8){width:140px;white-space:nowrap}
+.clients-table td:nth-child(7){white-space:nowrap}
+.clients-table td:nth-child(8){position:sticky;right:0;z-index:2;background:var(--surface);box-shadow:-7px 0 9px -10px rgba(44,40,30,.35)}
+.clients-table th:nth-child(8){position:sticky;right:0;z-index:3;background:var(--surface-2)}
+.clients-table td:nth-child(8) .row{gap:6px;flex-wrap:nowrap}
+.clients-table td:nth-child(8) .link-btn{white-space:nowrap;font-size:9.5px}
+
+/* 来访档案：拆分姓名/手机号与档案号搜索 */
+.client-search-bar .search-wrap{width:190px}
+.client-search-bar .client-archive-search{width:150px}
+
+/* ---------- 来访档案详情选项卡 ---------- */
+.cd-detail-tabs{margin:16px 0 14px;background:transparent;border-bottom:1px solid var(--line)}
+.cd-subhead{font-family:var(--font-serif);font-size:14px;font-weight:600;color:var(--ink);margin:18px 0 9px;padding-left:10px;border-left:3px solid var(--brand-line)}
+.cd-subhead:first-child{margin-top:0}
+.cd-asset-overview{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.cd-asset-overview .cd-asset-stat{background:var(--surface-2);border:1px solid var(--line);border-radius:10px}
+.cd-remaining-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cd-remaining-card{padding:14px 15px;border:1px solid var(--line);border-radius:11px;background:linear-gradient(150deg,var(--surface),var(--surface-2))}
+.cd-remaining-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.cd-remaining-name{display:flex;align-items:center;gap:5px;font-size:11px;font-weight:600;color:var(--ink)}
+.cd-remaining-num{font-family:var(--font-serif);font-size:28px;font-weight:600;color:var(--brand-strong);margin-top:9px;line-height:1}
+.cd-remaining-num small{font-family:var(--font-sans);font-size:9px;color:var(--muted);margin-left:3px}
+.cd-remaining-num span{font-family:var(--font-sans);font-size:9px;color:var(--muted-2);margin-left:7px}
+.cd-remaining-meta{font-size:9px;color:var(--muted);margin:6px 0 11px}
+.cd-remaining-card .btn{height:30px;font-size:9.5px}
+.cd-purchase-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cd-purchase-card{padding:12px 14px;border:1px solid var(--line);border-radius:9px;background:var(--surface)}
+.cd-purchase-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.cd-purchase-head b{font-size:11px;font-weight:500;color:var(--ink);line-height:1.5}
+.cd-purchase-meta{font-size:9px;color:var(--muted);margin-top:6px;line-height:1.55}
+.cd-log-table{table-layout:fixed;width:100%}
+.cd-log-table th,.cd-log-table td{padding:10px 10px;text-align:left;vertical-align:top}
+.cd-log-table th:nth-child(1){width:140px}
+.cd-log-table th:nth-child(2){width:110px}
+.cd-log-table th:nth-child(4){width:100px}
+
+/* 档案详情：团体信息列表 */
+.cd-group-row{padding:12px 4px}
+.cd-group-row .li-title{font-size:11px}
+.cd-group-row .li-sub{font-size:9.5px;margin-top:3px}
+
+/* 资产信息：未核销项目/商品 */
+.cd-asset-topcards{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:12px;margin-bottom:14px}
+.cd-asset-topcard{padding:15px 18px;border:1px solid var(--line);border-radius:11px;background:var(--surface-2);cursor:pointer}
+.cd-asset-topcard:first-child{cursor:default;background:linear-gradient(150deg,#EFF7E6,#F7F4E8);border-color:var(--brand-line)}
+.cd-asset-topcard.active{border-color:var(--brand-line);background:linear-gradient(150deg,#EAF4E2,#F7F4E8)}
+.cd-asset-topcard .l{font-size:9px;color:var(--muted)}
+.cd-asset-topcard .v{font-family:var(--font-serif);font-size:23px;font-weight:600;color:var(--ink);margin-top:5px;line-height:1}
+.cd-asset-topcard:first-child .v,.cd-asset-topcard:not(:first-child) .v{color:var(--brand-strong)}
+.cd-asset-topcard .s{font-size:8.5px;color:var(--muted-2);margin-top:5px}
+.cd-asset-tabs{margin:4px 0 12px}
+.cd-asset-list-table{table-layout:fixed;width:100%}
+.cd-asset-list-table th,.cd-asset-list-table td{padding:11px 9px;text-align:left;vertical-align:middle}
+.cd-asset-list-table th:nth-child(1){width:110px}
+.cd-asset-list-table th:nth-child(2){width:auto}
+.cd-asset-list-table th:nth-child(3),.cd-asset-list-table th:nth-child(4),.cd-asset-list-table th:nth-child(5),.cd-asset-list-table th:nth-child(6){width:82px}
+.cd-asset-list-table th:nth-child(7){width:78px}
+.cd-asset-list-table th:nth-child(8){width:96px}
+
+/* 可预约咨询师：下拉多选 */
+.ms-dropdown{position:relative}
+.ms-trigger{display:flex;align-items:center;justify-content:space-between;width:100%;height:36px;padding:0 12px;text-align:left;font-size:11px;color:var(--ink-2);background:var(--surface);cursor:pointer}
+.ms-trigger .ico{color:var(--muted);flex:none}
+.ms-panel{display:none;position:absolute;z-index:30;left:0;right:0;top:calc(100% + 6px);background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 35px -16px rgba(44,40,30,.35);overflow:hidden}
+.ms-dropdown.open .ms-panel{display:block}
+.ms-search{display:flex;align-items:center;gap:7px;padding:9px 11px;border-bottom:1px solid var(--line-soft);color:var(--muted)}
+.ms-search .input{height:30px;border:none;background:var(--surface-2);font-size:10.5px;padding:0 9px;flex:1}
+.ms-options{max-height:260px;overflow:auto;padding:5px}
+.ms-option{display:flex;align-items:center;gap:8px;padding:8px 9px;border-radius:7px;cursor:pointer}
+.ms-option:hover{background:var(--surface-2)}
+.ms-option input{accent-color:var(--brand-strong);flex:none}
+.ms-option-main{flex:1;min-width:0}
+.ms-option-main b{display:block;font-size:10.5px;color:var(--ink);font-weight:500}
+.ms-option-main small{display:block;font-size:8.5px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ms-option em{font-style:normal;font-size:8.5px;color:var(--muted-2);flex:none}
+.ms-footer{display:flex;align-items:center;gap:10px;padding:8px 10px;border-top:1px solid var(--line-soft);background:var(--surface-2)}
+.ms-footer .link-btn{font-size:9.5px}
+
+/* 服务项目详情：项目信息通栏 + 可预约咨询师折叠 */
+.service-counselor-box{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+.service-counselor-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.service-counselor-head b{font-size:11px;color:var(--ink);font-weight:500}
+.service-counselor-head span{display:block;font-size:9px;color:var(--muted);margin-top:3px}
+.service-counselor-details{margin-top:9px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);overflow:hidden}
+.service-counselor-details summary{display:flex;align-items:center;gap:8px;padding:10px 12px;cursor:pointer;list-style:none;font-size:10px;color:var(--ink-2)}
+.service-counselor-details summary::-webkit-details-marker{display:none}
+.service-counselor-details summary small{font-size:9px;color:var(--muted);margin-left:auto}
+.service-counselor-details summary .ico{color:var(--muted);transition:transform .18s}
+.service-counselor-details[open] summary .ico{transform:rotate(180deg)}
+.service-counselor-panel{padding:0 12px 8px;border-top:1px solid var(--line)}
+.service-counselor-panel .list-row{padding:8px 0}
+
+/* 咨询师档案独立页面 */
+.coach-detail-hero{margin-bottom:0}
+.coach-facts{margin-top:14px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.coach-detail-page .grid-2{align-items:start}
+
+/* 咨询师档案：评价信息 */
+.coach-review-table{table-layout:fixed;width:100%}
+.coach-review-table th,.coach-review-table td{padding:11px 10px;text-align:left;vertical-align:top}
+.coach-review-table th:nth-child(1){width:128px}
+.coach-review-table th:nth-child(2){width:180px}
+.coach-review-table th:nth-child(3){width:110px}
+.coach-review-stars{font-size:13px;color:#D9A441;letter-spacing:1px;white-space:nowrap}
+.coach-review-stars i{font-style:normal;color:var(--line)}
+.coach-review-content{font-size:10px;color:var(--ink-2);line-height:1.7}
+
+/* 咨询师档案：结算设置/评价信息 Tab */
+.coach-detail-tabs{margin:14px 0 12px}
+
+/* 团体活动报名筛选：单行不折行 */
+.ga-reg-filter{display:flex;flex-wrap:nowrap!important;align-items:center;gap:7px!important;padding:12px 16px!important;overflow-x:auto}
+.ga-reg-filter .search-wrap{width:160px!important;flex:none}
+.ga-reg-filter .select{height:32px!important;font-size:10px!important;min-width:112px!important;max-width:142px;flex:none}
+.ga-reg-filter .btn{height:32px;flex:none;font-size:10px}
+.ga-reg-filter .ga-date-group{display:flex;align-items:center;gap:5px;flex:none;white-space:nowrap}
+.ga-reg-filter .ga-date-group .fl{font-size:9.5px;color:var(--muted);white-space:nowrap}
+.ga-reg-filter .input.date{width:112px!important;height:32px!important;min-width:0!important;font-size:10px;flex:none}
+.ga-reg-filter .tilde{font-size:10px;color:var(--muted-2)}
+
+/* 全局筛选重置按钮固定最右侧 */
+[data-action="order-filter-reset"],
+[data-action="ship-reset"],
+[data-action="finance-date-reset"],
+[data-action="ap-rec-reset"],
+[data-action="ap-rec-reset-group"],
+[data-action="consult-reset"],
+[data-action="verif-reset"],
+[data-action="eap-reset"],
+[data-action="eap-svc-reset"],
+[data-action="ga-reg-reset"],
+[data-action="ga-assess-reset"],
+[data-action="rm-reset"],
+[data-action="acct-filter-reset"]{order:9999!important;margin-left:auto!important}
+
+/* 团体活动详情：基本信息 Tab */
+.ga-basic-pane{padding:16px 18px}
+.ga-basic-settings{margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:6px 16px 14px;background:var(--surface)}
+.ga-basic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 18px;padding-top:9px}
+.ga-basic-field span{display:block;font-size:9px;color:var(--muted);margin-bottom:4px}
+.ga-basic-field b{display:block;font-size:11px;font-weight:500;color:var(--ink);line-height:1.5}
+@media (max-width:900px){.ga-basic-grid{grid-template-columns:1fr 1fr}}
+
+/* 团体活动编辑器：带队老师下拉 + 富文本图片 */
+.ga-teacher-dropdown .ms-panel{max-height:280px}
+.ga-rich-body h3,.ga-content-view h3{font-family:var(--font-serif);font-size:16px;font-weight:600;margin:10px 0 6px;color:var(--ink)}
+.ga-rich-body blockquote,.ga-content-view blockquote{margin:8px 0;padding:7px 10px;border-left:3px solid var(--brand-line);background:var(--surface-2);color:var(--muted)}
+.ga-rich-body img,.ga-content-view img,.ga-rich-img{display:block;max-width:100%;height:auto;border-radius:8px;margin:10px 0}
+.ga-rich-toolbar button[data-action="ga-rich-image"]{display:inline-flex;align-items:center;gap:3px}
+
+/* 团体活动带队老师下拉：向上展开避免被弹窗底部裁切 */
+.ga-teacher-dropdown .ms-panel{top:auto;bottom:calc(100% + 6px)}
+
+/* 团体活动基本信息：活动介绍 + 小程序预览 */
+.ga-basic-intro{margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:12px 16px 14px;background:var(--surface)}
+.ga-basic-intro-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.ga-basic-intro-head h4{font-size:11px;font-weight:600;color:var(--ink);margin:0}
+.ga-content-view{font-size:11px;line-height:1.85;color:var(--ink-2);word-break:break-word}
+.ga-content-view p{margin:0 0 8px}
+.ga-content-view ul,.ga-content-view ol{padding-left:18px;margin:6px 0}
+.ga-content-view blockquote{margin:8px 0;padding:8px 11px;border-left:3px solid var(--brand-line);background:var(--surface-2);color:var(--muted)}
+.ga-mini-preview{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface-2)}
+.ga-mini-hero{position:relative;padding:20px 18px 18px;background:linear-gradient(145deg,#0B4D2A,#087337);color:#F5F1E2}
+.ga-mini-eyebrow{font-size:8px;letter-spacing:.16em;color:rgba(245,241,226,.6)}
+.ga-mini-title{font-family:var(--font-serif);font-size:22px;line-height:1.35;margin-top:9px;font-weight:600}
+.ga-mini-sub{font-size:9.5px;color:rgba(245,241,226,.7);margin-top:5px}
+.ga-mini-price{font-family:var(--font-serif);font-size:22px;margin-top:13px}
+.ga-mini-price small{font-family:var(--font-sans);font-size:9px;color:rgba(245,241,226,.65)}
+.ga-mini-pill{position:absolute;right:16px;top:18px;border:1px solid rgba(245,241,226,.32);border-radius:20px;padding:3px 9px;font-size:8.5px}
+.ga-mini-info{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 16px;background:var(--surface);border-bottom:1px solid var(--line)}
+.ga-mini-info span{display:block;font-size:8px;color:var(--muted);margin-bottom:3px}
+.ga-mini-info b{font-size:9.5px;font-weight:500;color:var(--ink);line-height:1.5}
+.ga-mini-section{padding:14px 16px;background:var(--surface)}
+.ga-mini-section h4{font-size:11px;font-weight:600;color:var(--ink);margin:0 0 8px;padding-left:8px;border-left:3px solid var(--brand-line)}
+.ga-mini-section .ga-content-view img{max-width:100%;border-radius:8px;margin:8px 0;display:block}
+.ga-mini-actions{padding:10px 16px 16px;background:var(--surface)}
+
+/* 团体活动编辑：头图 */
+.ga-cover-edit{height:150px;border:1px dashed var(--line-2);border-radius:10px;overflow:hidden;background:var(--surface-2);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.ga-cover-edit img{width:100%;height:100%;object-fit:cover;display:block}
+.ga-cover-empty{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--muted)}
+.ga-cover-empty span{font-size:11px;color:var(--ink-2)}
+.ga-cover-empty small{font-size:8.5px;color:var(--muted-2)}
+/* 团体活动详情：头图 + 基本信息布局 */
+.ga-detail-head{display:grid;grid-template-columns:330px 1fr;gap:0;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:var(--surface);margin-top:16px;box-shadow:0 10px 28px -22px rgba(5,61,32,.35)}
+.ga-detail-cover{min-height:230px;background:linear-gradient(145deg,#EAF4E2,#F6F2E4)}
+.ga-detail-cover img{width:100%;height:100%;min-height:230px;object-fit:cover;display:block}
+.ga-cover-fallback{height:100%;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--brand-strong);background:linear-gradient(145deg,#0B4D2A,#087337)}
+.ga-cover-fallback .ico{opacity:.8}
+.ga-cover-fallback span{font-size:8px;letter-spacing:.18em;color:rgba(245,241,226,.55)}
+.ga-cover-fallback b{font-family:var(--font-serif);font-size:15px;font-weight:600;color:#F5F1E2}
+.ga-detail-info{padding:22px 24px 18px;min-width:0}
+.ga-detail-info .ga-eyebrow{font-size:8.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.ga-detail-title{font-family:var(--font-serif);font-size:24px;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:7px;line-height:1.3}
+.ga-detail-title .tag{height:20px;font-size:9px;background:var(--brand-tint);border:1px solid var(--brand-line);color:var(--brand-strong);border-radius:4px;padding:0 7px;display:inline-flex;align-items:center}
+.ga-detail-sub{font-size:10.5px;color:var(--muted);margin-top:7px}
+.ga-detail-summary{display:grid;grid-template-columns:1.4fr 1fr .8fr;gap:14px;margin-top:20px;padding-top:14px;border-top:1px dashed var(--line)}
+.ga-detail-summary span{display:block;font-size:8.5px;color:var(--muted-2);margin-bottom:4px}
+.ga-detail-summary b{display:block;font-size:10.5px;color:var(--ink-2);font-weight:500;line-height:1.5}
+.ga-detail-info .ga-hero-actions{margin-top:18px;position:static;display:flex;gap:8px;flex-wrap:wrap}
+@media (max-width:900px){.ga-detail-head{grid-template-columns:1fr}.ga-detail-cover,.ga-detail-cover img,.ga-cover-fallback{min-height:180px}.ga-detail-summary{grid-template-columns:1fr 1fr}}
+
+.ga-detail-info .ga-hero-actions .btn{background:var(--surface);border:1px solid var(--line);color:var(--ink-2);border-radius:7px}
+.ga-detail-info .ga-hero-actions .btn:hover{background:var(--brand-tint);border-color:var(--brand-line);color:var(--brand-strong)}
+
+/* 团体活动核销计划 */
+.ga-verify-head{display:flex;align-items:flex-start;gap:7px;padding:11px 16px;background:var(--brand-tint);border-bottom:1px solid var(--brand-line);font-size:9.5px;color:var(--brand-strong);line-height:1.6}
+.ga-verify-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.ga-verify-summary > div{padding:8px 11px;background:var(--surface-2);border-radius:8px}
+.ga-verify-summary span{display:block;font-size:8.5px;color:var(--muted)}
+.ga-verify-summary b{display:block;margin-top:3px;font-family:var(--font-serif);font-size:15px;color:var(--brand-strong)}
+.ga-verify-table th,.ga-verify-table td{padding:11px 10px;text-align:left;vertical-align:middle}
+.ga-verify-table th:nth-child(1){width:130px}
+.ga-verify-table th:nth-child(2){width:120px}
+.ga-verify-table th:nth-child(3){width:140px}
+.ga-verify-table th:nth-child(4){width:130px}
+.ga-verify-table th:nth-child(5),.ga-verify-table th:nth-child(6),.ga-verify-table th:nth-child(7){width:78px}
+.ga-verify-table th:nth-child(8){width:110px}
+
+/* 团体核销计划：按小组维度 */
+.ga-verify-summary.four{grid-template-columns:repeat(4,1fr)}
+.ga-verify-group{border-bottom:1px solid var(--line);padding:14px 16px}
+.ga-verify-group:last-of-type{border-bottom:none}
+.ga-verify-group-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:10px}
+.ga-verify-group-head b{display:block;font-family:var(--font-serif);font-size:14px;color:var(--ink);font-weight:600}
+.ga-verify-group-head span{display:block;font-size:9px;color:var(--muted);margin-top:3px}
+.ga-verify-group-total{font-size:9.5px;color:var(--brand-strong);white-space:nowrap}
+.ga-verify-group .ga-verify-table th,.ga-verify-group .ga-verify-table td{padding:9px 8px;text-align:left;vertical-align:middle}
+.ga-verify-group .ga-verify-table th:nth-child(1){width:76px}
+.ga-verify-group .ga-verify-table th:nth-child(2){width:154px}
+.ga-verify-group .ga-verify-table th:nth-child(3){width:88px}
+.ga-verify-group .ga-verify-table th:nth-child(5),.ga-verify-group .ga-verify-table th:nth-child(6){width:110px}
+.ga-v-members{display:flex;gap:4px;flex-wrap:wrap}
+.ga-v-members span{display:inline-flex;align-items:center;gap:3px;padding:2px 6px;border-radius:4px;background:var(--surface-2);font-size:8.5px;color:var(--ink-2)}
+.ga-v-members i{font-style:normal;color:var(--muted);font-size:8px}
+.ga-verify-empty{display:flex;align-items:center;justify-content:center;gap:7px;padding:24px;color:var(--muted);font-size:10px}
+.ga-verify-ungroup{padding:14px 16px;background:var(--surface-2);border-top:1px solid var(--line)}
+.ga-verify-ungroup-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:8px}
+.ga-verify-ungroup-head b{font-size:11px;color:var(--ink)}
+.ga-verify-ungroup-head span{font-size:9px;color:var(--clay)}
+.ga-v-ungroup-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ga-v-ungroup-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:var(--surface);border:1px solid var(--line);border-radius:7px}
+.ga-v-ungroup-row b{display:block;font-size:10px;color:var(--ink);font-weight:500}
+.ga-v-ungroup-row span{display:block;font-size:8px;color:var(--muted);margin-top:2px}
+.ga-v-ungroup-row em{font-style:normal;font-size:10px;color:var(--clay);white-space:nowrap}
+
+/* 核销计划：小组导航 + 单组计划 */
+.ga-verify-layout{display:grid;grid-template-columns:248px minmax(0,1fr);border-bottom:1px solid var(--line)}
+.ga-verify-nav{border-right:1px solid var(--line);background:var(--surface-2);padding:12px 10px;min-width:0}
+.ga-verify-nav-head{display:flex;align-items:center;justify-content:space-between;padding:2px 7px 8px;font-size:10px;color:var(--ink);font-weight:500}
+.ga-verify-nav-head span{font-size:8.5px;color:var(--muted);font-weight:400}
+.ga-verify-nav-list{display:flex;flex-direction:column;gap:5px;max-height:560px;overflow:auto}
+.ga-verify-nav-item{text-align:left;border:1px solid transparent;border-radius:8px;background:transparent;padding:9px 10px;cursor:pointer;display:block;width:100%}
+.ga-verify-nav-item:hover{background:var(--surface)}
+.ga-verify-nav-item.active{background:var(--brand-tint);border-color:var(--brand-line)}
+.ga-verify-nav-item b{display:block;font-size:10.5px;color:var(--ink);font-weight:500;line-height:1.45}
+.ga-verify-nav-item span{display:block;font-size:8.5px;color:var(--muted);margin-top:3px}
+.ga-verify-nav-item em{display:block;font-style:normal;font-size:8px;color:var(--brand-strong);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ga-verify-detail{padding:14px 16px;min-width:0}
+.ga-verify-detail .ga-verify-group-head{margin-bottom:10px}
+@media (max-width:900px){.ga-verify-layout{grid-template-columns:1fr}.ga-verify-nav{border-right:none;border-bottom:1px solid var(--line)}.ga-verify-nav-list{flex-direction:row;overflow-x:auto;max-height:none}.ga-verify-nav-item{min-width:180px}}
+
+/* 核销详情表在小组导航右侧自适应，确保金额列可见 */
+.ga-verify-detail .ga-verify-table{min-width:0!important;width:100%;table-layout:fixed}
+.ga-verify-detail .ga-verify-table th:nth-child(1){width:66px}
+.ga-verify-detail .ga-verify-table th:nth-child(2){width:130px}
+.ga-verify-detail .ga-verify-table th:nth-child(3){width:82px}
+.ga-verify-detail .ga-verify-table th:nth-child(4){width:auto}
+.ga-verify-detail .ga-verify-table th:nth-child(5){width:88px}
+.ga-verify-detail .ga-verify-table th:nth-child(6){width:100px}
+.ga-verify-detail .ga-v-members span{font-size:8px;padding:2px 5px}
+
 /* ============================================================
    服务市场 / 服务商品 / 订单 / 履约工单
    ============================================================ */
@@ -4761,8 +5068,42 @@ const CLIENTS = [
   { id:'P009', name:'郭敏', gender:'女', age:29, phone:'138 0000 0009', tags:['焦虑','社交焦虑'], counselor:'郑清和', last:'2026-11-04', first:'2026-04-18', sessions:10, source:'小程序自助', balance:0, ltv:6800, status:'复诊', note:'社交场合紧张、回避，进行暴露练习第 6 周。' },
   { id:'P010', name:'罗琳', gender:'女', age:26, phone:'138 0000 0010', tags:['情绪困扰','睡眠'], counselor:'郑清和', last:'2026-10-28', first:'2026-10-14', sessions:2, source:'朋友推荐', balance:0, ltv:1360, status:'复诊', note:'情绪波动与睡眠问题，正在建立稳定的咨询节奏。' },
   { id:'P011', name:'郑一诺', gender:'男', age:15, phone:'139 0000 0011', tags:['青少年','厌学','亲子冲突'], counselor:'吴桐', last:'2026-10-31', first:'2026-09-05', sessions:6, source:'家长预约', balance:400, ltv:4600, status:'复诊', note:'初三学生，厌学情绪明显，联合家庭档案进行干预。' },
-  { id:'P012', name:'林小满', gender:'女', age:24, phone:'139 0000 0012', tags:['抑郁情绪','自我探索'], counselor:'林依爵', last:'2026-10-30', first:'2026-10-02', sessions:3, source:'公众号', balance:0, ltv:1800, status:'复诊', note:'毕业求职期情绪低落，探索自我价值与亲密关系议题。' }
+  { id:'P012', name:'林小满', gender:'女', age:24, phone:'139 0000 0012', tags:['抑郁情绪','自我探索'], counselor:'林依爵', last:'2026-10-30', first:'2026-10-02', sessions:3, source:'公众号', balance:0, ltv:1800, status:'复诊', note:'毕业求职期情绪低落，探索自我价值与亲密关系议题。' },
+  { id:'P013', name:'赵一诺', gender:'男', age:8, phone:'', tags:['儿童成长','亲子关系'], counselor:'陈岚', last:'2026-08-02', first:'2026-08-02', sessions:0, source:'家庭档案', balance:0, ltv:0, status:'初诊', note:'赵倩之子，未成年档案，使用档案号登录小程序。' },
+  { id:'P014', name:'刘雨桐', gender:'女', age:14, phone:'', tags:['青少年','亲子沟通'], counselor:'陈岚', last:'2026-05-16', first:'2026-05-16', sessions:0, source:'家庭档案', balance:0, ltv:0, status:'初诊', note:'刘洋之女，未成年档案，使用档案号登录小程序。' },
+  { id:'P015', name:'王敏', gender:'女', age:39, phone:'139 0000 0042', tags:['家庭关系','亲子沟通'], counselor:'陈岚', last:'2026-06-01', first:'2026-06-01', sessions:1, source:'家庭档案', balance:0, ltv:880, status:'初诊', note:'刘洋配偶，家庭档案成员。' },
+  { id:'P016', name:'郑建国', gender:'男', age:46, phone:'139 0000 0061', tags:['亲子关系','家庭沟通'], counselor:'吴桐', last:'2026-09-05', first:'2026-09-05', sessions:0, source:'家庭档案', balance:0, ltv:0, status:'初诊', note:'郑一诺父亲，家庭档案成员。' },
+  { id:'P017', name:'李芳', gender:'女', age:43, phone:'139 0000 0062', tags:['亲子关系','家庭沟通'], counselor:'吴桐', last:'2026-09-05', first:'2026-09-05', sessions:0, source:'家庭档案', balance:0, ltv:0, status:'初诊', note:'郑一诺母亲，家庭档案成员。' }
 ];
+
+const CLIENT_ARCHIVE_META = {
+  P001:{ createType:'用户注册', channel:'老客邀请' }, P002:{ createType:'用户注册', channel:'活动引流' },
+  P003:{ createType:'用户注册', channel:'老客邀请' }, P004:{ createType:'前台创建', channel:'活动引流', familyRole:'主档案', familyRelation:'父亲', familyId:'P004' },
+  P005:{ createType:'用户注册', channel:'渠道引流（小红书）', familyRole:'主档案', familyRelation:'母亲', familyId:'P005' },
+  P006:{ createType:'咨询师邀请', channel:'老客邀请' }, P007:{ createType:'用户注册', channel:'活动引流' },
+  P008:{ createType:'前台创建', channel:'渠道引流（视频号）' }, P009:{ createType:'用户注册', channel:'渠道引流（小红书）' },
+  P010:{ createType:'用户注册', channel:'老客邀请' }, P011:{ createType:'前台创建', channel:'活动引流', familyRole:'主档案', familyRelation:'本人', familyId:'P011' },
+  P012:{ createType:'用户注册', channel:'渠道引流（视频号）' },
+  P013:{ createType:'前台创建', channel:'活动引流', familyRole:'子档案', familyRelation:'儿子', familyId:'P005' },
+  P014:{ createType:'前台创建', channel:'活动引流', familyRole:'子档案', familyRelation:'女儿', familyId:'P004' },
+  P015:{ createType:'咨询师邀请', channel:'老客邀请', familyRole:'子档案', familyRelation:'配偶', familyId:'P004' },
+  P016:{ createType:'前台创建', channel:'活动引流', familyRole:'子档案', familyRelation:'父亲', familyId:'P011' },
+  P017:{ createType:'前台创建', channel:'活动引流', familyRole:'子档案', familyRelation:'母亲', familyId:'P011' }
+};
+const __archiveBaseById = {};
+CLIENTS.forEach((c, i) => { __archiveBaseById[c.id] = '2026' + String(i + 1).padStart(4, '0'); });
+const __familyChildSuffix = { P013:['P005', 1], P014:['P004', 1], P015:['P004', 2], P016:['P011', 1], P017:['P011', 2] };
+CLIENTS.forEach((c, i) => {
+  const meta = CLIENT_ARCHIVE_META[c.id] || { createType:'用户注册', channel:'老客邀请' };
+  const child = __familyChildSuffix[c.id];
+  c.archiveNo = child ? (__archiveBaseById[child[0]] + '-' + child[1]) : __archiveBaseById[c.id];
+  c.createdAt = c.first + ' 10:00';
+  c.createType = meta.createType;
+  c.channel = meta.channel;
+  c.familyRole = meta.familyRole || '';
+  c.familyRelation = meta.familyRelation || '';
+  c.familyId = meta.familyId || '';
+});
 
 const APPOINTMENTS = [
   { id:'A01', date:'2026-11-04', start:'09:30', end:'10:30', client:'张静', phone:'13800000001', counselor:'林依爵', room:'咨询室 B', service:'情绪困扰咨询', type:'个体咨询', visit:'复诊', status:'done', paid:true, amount:600, source:'前台创建', note:'工作压力大，失眠伴情绪低落。' },
@@ -4909,7 +5250,7 @@ const INVENTORY_LOGS = [
 ];
 
 ORDERS.push({
-  id:'SG20261104001', masterId:'MG20261104001', type:'supervision', client:'林依爵', phone:'138 0000 0001',
+  id:'SG20261104001', masterId:'MG20261104001', type:'supervision', client:'林依爵', phone:'136 0000 0001',
   item:'督导活动 · 11 月个案督导', spec:'咨询督导 · 单次', qty:1, amount:300, paidAmount:300,
   status:'已支付', paid:true, created:'2026-11-04 10:12', paidAt:'2026-11-04 10:15',
   payType:'线上支付', payMethod:'微信支付', needShipping:false, shippingStatus:'无需发货'
@@ -5989,11 +6330,29 @@ function frontRefundTodos() {
 
 /* ---------- 咨询师业绩 ---------- */
 const COUNSELOR_PERF = {
-  '林依爵': { sessions:18, hours:15.0, revenue:15200, refund:600, newClients:6, rebook:78, trend:[1800,2200,1600,2400,2000,2600,2600] },
-  '陈岚':   { sessions:16, hours:13.5, revenue:13800, refund:0,   newClients:5, rebook:74, trend:[1600,2000,1800,2100,1900,2300,2100] },
-  '周予安': { sessions:14, hours:12.0, revenue:11600, refund:320, newClients:4, rebook:69, trend:[1400,1700,1500,1800,1600,1900,1700] },
-  '郑清和': { sessions:15, hours:12.5, revenue:12700, refund:0,   newClients:4, rebook:81, trend:[1500,1800,1700,1900,1800,2100,1900] },
-  '吴桐':   { sessions:11, hours:9.0,  revenue:9000,  refund:0,   newClients:3, rebook:66, trend:[1000,1300,1100,1400,1200,1500,1500] }
+  '林依爵': { individualSessions:14, familySessions:2, groupSessions:2, hours:15.0, revenue:15200, refund:600, trend:[1800,2200,1600,2400,2000,2600,2600] },
+  '陈岚':   { individualSessions:10, familySessions:3, groupSessions:1, hours:13.5, revenue:13800, refund:0,   trend:[1600,2000,1800,2100,1900,2300,2100] },
+  '周予安': { individualSessions:9,  familySessions:0, groupSessions:3, hours:12.0, revenue:11600, refund:320, trend:[1400,1700,1500,1800,1600,1900,1700] },
+  '郑清和': { individualSessions:11, familySessions:1, groupSessions:2, hours:12.5, revenue:12700, refund:0,   trend:[1500,1800,1700,1900,1800,2100,1900] },
+  '吴桐':   { individualSessions:8,  familySessions:1, groupSessions:2, hours:9.0,  revenue:9000,  refund:0,   trend:[1000,1300,1100,1400,1200,1500,1500] }
+};
+const COUNSELOR_REVIEWS = [
+  { id:'RV001', counselorId:'C01', counselor:'林依爵', client:'张静', rating:5, project:'个体咨询 · 情绪困扰', time:'2026-11-04', content:'林老师很耐心，帮我把最近的情绪波动梳理清楚了，也给了很具体的练习建议。' },
+  { id:'RV002', counselorId:'C01', counselor:'林依爵', client:'李明远', rating:5, project:'个体咨询 · 焦虑与压力', time:'2026-11-04', content:'第一次咨询就感觉被理解，焦虑时的身体反应解释得很清楚，知道下一步该怎么做了。' },
+  { id:'RV003', counselorId:'C01', counselor:'林依爵', client:'王芳', rating:4, project:'睡眠改善专项', time:'2026-10-21', content:'睡眠日记的方法很实用，最近入睡比之前快了一些，希望继续调整。' },
+  { id:'RV004', counselorId:'C02', counselor:'陈岚', client:'刘洋', rating:5, project:'家庭咨询', time:'2026-11-04', content:'陈老师很稳，能让家里人都愿意开口，沟通方式有了明显变化。' },
+  { id:'RV005', counselorId:'C02', counselor:'陈岚', client:'赵倩', rating:5, project:'亲子关系咨询', time:'2026-11-04', content:'对亲子关系中的边界感有了新的理解，回去尝试后和孩子冲突少了很多。' },
+  { id:'RV006', counselorId:'C02', counselor:'陈岚', client:'孙悦', rating:4, project:'家庭咨询', time:'2026-11-04', content:'家庭角色转变的议题被看见了，每次谈完都感觉轻松一些。' },
+  { id:'RV007', counselorId:'C03', counselor:'周予安', client:'何嘉', rating:5, project:'正念减压团体', time:'2026-11-04', content:'团体的节奏很好，身体扫描练习对缓解压力很有帮助，会继续坚持。' },
+  { id:'RV008', counselorId:'C03', counselor:'周予安', client:'何嘉', rating:5, project:'正念减压个体', time:'2026-11-04', content:'周老师很温和，正念练习让我在高压工作里有了一个可以停下来的空间。' },
+  { id:'RV009', counselorId:'C04', counselor:'郑清和', client:'钱程', rating:5, project:'个体咨询 · 焦虑与压力', time:'2026-11-04', content:'职场压力拆解得很具体，决策焦虑有了可执行的应对步骤。' },
+  { id:'RV010', counselorId:'C04', counselor:'郑清和', client:'郭敏', rating:4, project:'社交焦虑咨询', time:'2026-11-04', content:'暴露练习安排得很循序渐进，虽然会紧张，但越来越敢表达自己了。' },
+  { id:'RV011', counselorId:'C05', counselor:'吴桐', client:'郑一诺', rating:5, project:'青少年成长咨询', time:'2026-10-31', content:'孩子愿意来，也愿意和吴老师聊，最近上学情绪稳定了一些。' },
+  { id:'RV012', counselorId:'C05', counselor:'吴桐', client:'郑一诺', rating:4, project:'沙盘游戏治疗', time:'2026-09-20', content:'沙盘让孩子表达出了说不出口的部分，咨询过程很专业。' }
+];
+const COUNSELOR_ENTERPRISE_PERF = {
+  '林依爵': { sessions:2, hours:3.0, revenue:6000, refund:0, enterprises:1, trend:[0,1200,0,1800,0,1500,1500] },
+  '郑清和': { sessions:1, hours:1.5, revenue:4800, refund:0, enterprises:1, trend:[0,0,0,2400,0,2400,0] }
 };
 
 /* ---------- 消息中心 ---------- */
@@ -6299,10 +6658,6 @@ function avatar(name, opts) {
 }
 function counselorById(name) { return COUNSELORS.find(c => c.name === name); }
 function statusMeta(st) { return STATUS[st] || STATUS.wait; }
-function statusBadge(st) {
-  const s = statusMeta(st);
-  return `<span class="badge ${s.cls === 'doing' ? 'green' : s.cls === 'wait' ? 'amber' : s.cls === 'cancel' ? 'red' : s.cls === 'unassigned' ? 'clay' : ''}"><i class="dot"></i>${s.label}</span>`;
-}
 const BADGE_MAP = {
   '待核销':'amber', '已核销':'green', '已退款':'red', '待发货':'amber', '已发货':'blue', '已完成':'green', '待支付':'red',
   '正常':'green', '试用中':'blue', '即将到期':'amber', '已停用':'', '已到期':'red',
@@ -6329,6 +6684,7 @@ function emptyState(title, desc, iconName, small) {
 /* ================= 弹窗 ================= */
 let modalOpen = false;
 function openModal(opts) {
+  if (drawerOpen) closeDrawer();
   const o = typeof opts === 'string' ? { body: opts } : opts;
   const modal = $('#modal');
   modal.className = 'modal ' + (o.size || '');
@@ -6503,7 +6859,6 @@ const uiState = {
   recStatus: '',
   recDate: '',
   statsTab: 'business',
-  clientsTab: 'all',
   orderStatusFilter: '',
   orderKw: '',
   orderClientKw: '',
@@ -6528,6 +6883,11 @@ const uiState = {
   financeStart: '2026-11-01',
   financeEnd: '2026-11-30',
   settlementMonth: '2026-11',
+  perfTab: 'normal',
+  clientDetailTab: 'basic',
+  coachDetailId: null,
+  coachDetailTab: 'fee',
+  clientAssetTab: 'projects',
   miniPatient: 'home',
   miniCoach: 'work',
   miniFocus: 'patient',
@@ -6585,7 +6945,14 @@ function readImageFile(file) {
   });
 }
 
-function dataUriOrEmpty(src) { return src ? String(src) : ''; }
+function clientFamilyMembers(c) {
+  if (!c || !c.familyId || c.familyRole !== '主档案') return [];
+  return CLIENTS.filter(x => x.id !== c.id && x.familyId === c.familyId);
+}
+function clientMainArchive(c) {
+  if (!c || c.familyRole !== '子档案' || !c.familyId) return null;
+  return CLIENTS.find(x => x.id === c.familyId) || null;
+}
 function serviceForProject(project) {
   return SERVICES.find(s => s.name === project || projectNameForService(s.name) === project) || null;
 }
@@ -6752,26 +7119,25 @@ function renderServiceDetailPage() {
     </div>
     ${s.mainImage ? `<div class="card mt-16 entity-main-image-wrap"><img class="entity-main-image" src="${s.mainImage}" alt="${escapeHtml(s.name)}"></div>` : ''}
     ${(s.gallery || []).length ? `<div class="card mt-16"><div class="card-head bordered"><div class="card-title">服务商品图</div></div><div class="entity-gallery">${s.gallery.map((img, i) => `<img src="${img}" alt="服务介绍图 ${i + 1}">`).join('')}</div></div>` : ''}
-    <div class="entity-grid">
-      <div class="card">
-        <div class="card-head bordered"><div class="card-title">项目信息</div></div>
-        <div class="card-body" style="padding:8px 18px 14px">
-          <div class="cd-info-grid">
-            <div class="cd-field"><span>服务分类</span><b>${escapeHtml(s.category)}</b></div>
-            <div class="cd-field"><span>服务形式</span><b>${escapeHtml(s.mode)}</b></div>
-            <div class="cd-field"><span>单次时长</span><b>${escapeHtml(s.duration)}</b></div>
-            <div class="cd-field"><span>服务价格</span><b>${s.price ? fmtMoney(s.price) : '按需报价'}</b></div>
-            <div class="cd-field"><span>项目状态</span><b>${s.status}</b></div>
-            <div class="cd-field"><span>累计预约</span><b>${s.bookings} 次</b></div>
-          </div>
+    <div class="card mt-16">
+      <div class="card-head bordered"><div><div class="card-title">项目信息</div><div class="card-sub">基础信息与可预约咨询师配置</div></div></div>
+      <div class="card-body" style="padding:8px 18px 14px">
+        <div class="cd-info-grid">
+          <div class="cd-field"><span>服务分类</span><b>${escapeHtml(s.category)}</b></div>
+          <div class="cd-field"><span>服务形式</span><b>${escapeHtml(s.mode)}</b></div>
+          <div class="cd-field"><span>单次时长</span><b>${escapeHtml(s.duration)}</b></div>
+          <div class="cd-field"><span>服务价格</span><b>${s.price ? fmtMoney(s.price) : '按需报价'}</b></div>
+          <div class="cd-field"><span>项目状态</span><b>${s.status}</b></div>
+          <div class="cd-field"><span>累计预约</span><b>${s.bookings} 次</b></div>
         </div>
-      </div>
-      <div class="card">
-        <div class="card-head bordered"><div><div class="card-title">可预约咨询师</div><div class="card-sub">仅以下咨询师可被预约选择该项目</div></div><button class="link-btn" data-action="service-edit" data-id="${s.id}">设置</button></div>
-        <div class="card-body" style="padding:6px 18px 10px">
-          ${allowed.length ? allowed.map(c => `<div class="list-row">${avatar(c.name, { tone:c.tone })}
-            <div class="li-main"><div class="li-title">${c.name}</div><div class="li-sub">${c.tags.join(' · ')}</div></div>
-            <span class="badge green">${c.utilization}% 负荷</span></div>`).join('') : '<div class="cd-empty" style="padding:18px;text-align:center;color:var(--muted)">暂未配置可预约咨询师</div>'}
+        <div class="service-counselor-box">
+          <div class="service-counselor-head"><div><b>可预约咨询师</b><span>仅以下咨询师可被预约选择该项目</span></div><button class="link-btn" data-action="service-edit" data-id="${s.id}">设置</button></div>
+          <details class="service-counselor-details">
+            <summary><span>查看可预约咨询师</span><small>${allowed.length} 位</small>${icon('chevron-down', 13)}</summary>
+            <div class="service-counselor-panel">
+              ${allowed.length ? allowed.map(c => `<div class="list-row">${avatar(c.name, { tone:c.tone })}<div class="li-main"><div class="li-title">${c.name}</div><div class="li-sub">${c.tags.join(' · ')}</div></div><span class="badge green">${c.utilization}% 负荷</span></div>`).join('') : '<div class="cd-empty" style="padding:16px;text-align:center;color:var(--muted)">暂未配置可预约咨询师</div>'}
+            </div>
+          </details>
         </div>
       </div>
     </div>
@@ -6805,6 +7171,36 @@ function startServiceEditor(id) {
   go('admin/projects');
 }
 
+function updateServiceCounselorSummary() {
+  const checked = Array.from(document.querySelectorAll('input[name="svcCounselor"]:checked'));
+  const text = document.getElementById('svcCounselorText');
+  const count = document.getElementById('svcCounselorCount');
+  if (text) text.textContent = checked.length ? checked.length + ' 位咨询师已选择' : '请选择可预约咨询师';
+  if (count) count.textContent = checked.length + ' 位';
+}
+function closeServiceCounselorDropdown() {
+  const box = document.getElementById('svcCounselorDropdown');
+  if (box) box.classList.remove('open');
+}
+function toggleServiceCounselorDropdown() {
+  const box = document.getElementById('svcCounselorDropdown');
+  if (!box) return;
+  const open = !box.classList.contains('open');
+  document.querySelectorAll('.ms-dropdown.open').forEach(x => x.classList.remove('open'));
+  box.classList.toggle('open', open);
+  if (open) setTimeout(() => { const input = document.getElementById('svcCounselorSearch'); if (input) input.focus(); }, 60);
+}
+function filterServiceCounselors(kw) {
+  const q = String(kw || '').trim().toLowerCase();
+  document.querySelectorAll('#svcCounselorDropdown .ms-option').forEach(el => {
+    el.style.display = !q || String(el.dataset.counselorName || '').toLowerCase().includes(q) ? '' : 'none';
+  });
+}
+function setAllServiceCounselors(checked) {
+  document.querySelectorAll('input[name="svcCounselor"]').forEach(x => { x.checked = checked; });
+  updateServiceCounselorSummary();
+}
+
 function renderServiceEditorPage() {
   const isNew = uiState.serviceDetailId === 'new';
   const s = isNew ? null : SERVICES.find(x => x.id === uiState.serviceDetailId);
@@ -6833,9 +7229,22 @@ function renderServiceEditorPage() {
       </div>
     </div>
     <div class="card mt-16">
-      <div class="card-head bordered"><div><div class="card-title">可预约咨询师</div><div class="card-sub">只有勾选的咨询师，才能在预约该项目时被选择</div></div><span class="badge green">${selectedCounselors.length} 位</span></div>
-      <div class="card-body editor-counselor-grid">
-        ${COUNSELORS.map(c => `<label class="editor-counselor"><input type="checkbox" name="svcCounselor" value="${c.id}" ${selectedCounselors.includes(c.id) ? 'checked' : ''}><span class="ec-avatar">${avatar(c.name, { tone:c.tone, size:'sm' })}<span><b>${c.name}</b><small>${c.tags.slice(0,2).join(' · ')}</small></span></span><em>${c.utilization}% 负荷</em></label>`).join('')}
+      <div class="card-head bordered"><div><div class="card-title">可预约咨询师</div><div class="card-sub">只有勾选的咨询师，才能在预约该项目时被选择</div></div><span class="badge green" id="svcCounselorCount">${selectedCounselors.length} 位</span></div>
+      <div class="card-body">
+        <div class="ms-dropdown" id="svcCounselorDropdown">
+          <button type="button" class="input ms-trigger" data-action="svc-counselor-toggle">
+            <span id="svcCounselorText">${selectedCounselors.length ? selectedCounselors.length + ' 位咨询师已选择' : '请选择可预约咨询师'}</span>
+            ${icon('chevron-down', 14)}
+          </button>
+          <div class="ms-panel">
+            <div class="ms-search">${icon('search', 13)}<input class="input" id="svcCounselorSearch" placeholder="搜索咨询师" oninput="filterServiceCounselors(this.value)"></div>
+            <div class="ms-options">
+              ${COUNSELORS.map(c => `<label class="ms-option" data-counselor-name="${escapeHtml(c.name + ' ' + c.tags.join(' '))}"><input type="checkbox" name="svcCounselor" value="${c.id}" ${selectedCounselors.includes(c.id) ? 'checked' : ''} onchange="updateServiceCounselorSummary()">${avatar(c.name, { tone:c.tone, size:'sm' })}<span class="ms-option-main"><b>${c.name}</b><small>${c.title} · ${c.tags.slice(0,2).join(' / ')}</small></span><em>${c.utilization}%</em></label>`).join('')}
+            </div>
+            <div class="ms-footer"><button type="button" class="link-btn" data-action="svc-counselor-all">全选</button><button type="button" class="link-btn" data-action="svc-counselor-clear">清空</button><span class="spacer"></span><button type="button" class="btn btn-sm btn-primary" data-action="svc-counselor-done" onclick="closeServiceCounselorDropdown()">完成</button></div>
+          </div>
+        </div>
+        <div class="f-hint" style="margin-top:7px">已选 ${selectedCounselors.length} 位 · 可搜索、多选；未勾选的咨询师不会出现在该项目的预约选择中。</div>
       </div>
     </div>
     <div class="card mt-16">
@@ -7818,67 +8227,109 @@ function removeBlacklist(id) {
   }
 }
 
+function openClientDetail(id) {
+  const c = CLIENTS.find(x => x.id === id);
+  if (!c) return;
+  uiState.clientDetailId = id;
+  uiState.clientProjectTab = null;
+  uiState.clientDetailTab = 'basic';
+  uiState.clientAssetTab = 'projects';
+  go('admin/clients');
+}
+
+function clientListRows() {
+  const list = [];
+  const handled = new Set();
+  CLIENTS.forEach(c => {
+    if (handled.has(c.id)) return;
+    const main = c.familyRole === '子档案' && c.familyId ? CLIENTS.find(x => x.id === c.familyId) : (c.familyRole === '主档案' ? c : null);
+    if (main) {
+      if (!handled.has(main.id)) { handled.add(main.id); list.push(main); }
+      CLIENTS.filter(x => x.familyId === main.id && x.id !== main.id).forEach(m => { if (!handled.has(m.id)) { handled.add(m.id); list.push(m); } });
+    } else {
+      handled.add(c.id);
+      list.push(c);
+    }
+  });
+  return list;
+}
+
+function filterClients() {
+  const nameKw = String((document.getElementById('clientNameKw') || {}).value || '').trim().toLowerCase();
+  const nameDigits = nameKw.replace(/\D/g, '');
+  const archiveKw = String((document.getElementById('clientArchiveKw') || {}).value || '').trim().toLowerCase();
+  const rows = Array.from(document.querySelectorAll('[data-client-row]'));
+  let count = 0;
+  rows.forEach(tr => {
+    const name = String(tr.dataset.name || '').toLowerCase();
+    const phone = String(tr.dataset.phone || '').toLowerCase();
+    const archive = String(tr.dataset.archive || '').toLowerCase();
+    const matchName = !nameKw || name.includes(nameKw) || phone.includes(nameKw) || (!!nameDigits && phone.includes(nameDigits));
+    const matchArchive = !archiveKw || archive.includes(archiveKw);
+    const show = matchName && matchArchive;
+    tr.style.display = show ? '' : 'none';
+    if (show) count++;
+  });
+  const rc = document.getElementById('clientResultCount');
+  const pc = document.getElementById('clientPaginationCount');
+  const nr = document.getElementById('clientNoResult');
+  if (rc) rc.textContent = count;
+  if (pc) pc.textContent = count;
+  if (nr) nr.style.display = count ? 'none' : '';
+}
+
 function renderClientsPage() {
   if (uiState.clientDetailId) return renderClientDetailPage();
-  const list = CLIENTS.filter(c => {
-    if (uiState.clientsTab === 'new') return c.sessions <= 3;
-    if (uiState.clientsTab === 'old') return c.sessions > 3;
-    return true;
-  });
+  const list = clientListRows();
   return `<div class="page page-enter">
     ${pageHead('来访档案', '个人与家庭档案、标签与随访记录，支撑精细化客户运营。',
       `<button class="btn btn-sm" data-action="toast" data-msg="已导出客户数据（脱敏）">${icon('download', 14)} 导出</button>
        <button class="btn btn-primary btn-sm" data-action="new-client">${icon('user-plus', 14)} 新建来访</button>`)}
-        <div class="ap-biz-bar">
-      ${[['all','全部来访',CLIENTS.length],['new','新客',CLIENTS.filter(c=>c.sessions<=3).length],['old','老客',CLIENTS.filter(c=>c.sessions>3).length]].map(([k, l, n]) =>
-        `<div class="ap-biz-tab ${uiState.clientsTab === k ? 'active' : ''}" data-action="clients-tab" data-tab="${k}">${l} </div>`).join('')}
-    </div>
     <div class="card">
-      <div class="filter-bar">
-        <div class="search-wrap">${icon('search', 14)}<input class="input" id="clientSearch" placeholder="姓名 / 手机号"></div>
+      <div class="filter-bar client-search-bar">
+        <div class="search-wrap">${icon('search', 14)}<input class="input" id="clientNameKw" placeholder="姓名 / 手机号" oninput="filterClients()"></div>
+        <div class="search-wrap client-archive-search">${icon('file-text', 14)}<input class="input" id="clientArchiveKw" placeholder="档案号" oninput="filterClients()"></div>
         <select class="select"><option>全部咨询师</option>${COUNSELORS.map(c => `<option>${c.name}</option>`).join('')}</select>
         <span class="spacer"></span>
-        <span class="result">共 <b>${list.length}</b> 位来访者</span>
+        <span class="result">共 <b id="clientResultCount">${list.length}</b> 位来访者</span>
       </div>
       <div class="table-wrap">
         <table class="table clients-table">
-          <thead><tr><th>来访者</th><th>标签 / 诉求</th><th>归属咨询师</th><th>咨询次数</th><th>最近到访</th><th>账户余额</th><th>累计消费</th><th style="width:90px">操作</th></tr></thead>
+          <thead><tr><th>档案 / 来访者</th><th>档案号</th><th>标签 / 诉求</th><th>归属咨询师</th><th>咨询情况</th><th>累计消费</th><th>创建时间</th><th style="width:140px">操作</th></tr></thead>
           <tbody>
-            ${list.map((c, i) => `<tr>
-              <td><div class="client-cell">${avatar(c.name, { tone:clientTone(c.name) })}<div class="cc-main"><div class="cc-name">${c.name} ${c.status === '初诊' ? '<span class="badge clay">初诊</span>' : ''}</div><div class="cc-sub">${c.gender} · ${c.age} 岁 · ${c.phone}</div></div></div></td>
-              <td><div class="tag-list">${c.tags.map(t => tag(t, 'green')).join('')}</div></td>
-              <td>${c.counselor}</td>
-              <td><span class="strong">${c.sessions}</span> <span class="muted small">次</span></td>
-              <td><div class="small">${c.last}</div><div class="micro muted">首次 ${c.first}</div></td>
-              <td><span class="strong">${fmtMoney(c.balance)}</span></td>
-              <td class="num">${fmtMoney(c.ltv)}</td>
-              <td><div class="row" style="gap:8px;align-items:center"><button class="link-btn" data-action="client-detail" data-id="${c.id}">档案</button>${isClientBlacklisted(c.id) ? '<span class="micro muted">已拉黑</span>' : `<button class="link-btn" style="color:var(--clay)" data-action="blacklist-add" data-client="${c.id}">拉黑</button>`}</div></td>
-            </tr>`).join('')}
+            ${list.map(c => {
+              const familyMark = c.familyRole === '主档案'
+                ? `<span class="family-mark main">主档案 · ${escapeHtml(c.familyRelation || '本人')}</span>`
+                : c.familyRole === '子档案'
+                  ? `<span class="family-mark sub">子档案 · ${escapeHtml(c.familyRelation || '成员')}</span>`
+                  : '';
+              return `<tr data-client-row data-name="${escapeHtml(c.name)}" data-phone="${escapeHtml(String(c.phone || '').replace(/\s/g, ''))}" data-archive="${escapeHtml(c.archiveNo)}">
+                <td><div class="client-cell">${avatar(c.name, { tone:clientTone(c.name) })}<div class="cc-main"><div class="cc-name">${escapeHtml(c.name)} ${familyMark}</div><div class="cc-sub">${c.phone ? escapeHtml(c.phone) : '<span style="color:var(--brand-strong)">未成年档案</span>'}</div><div class="micro muted">${c.gender} · ${c.age} 岁</div></div></div></td>
+                <td><div class="client-archive-no">${escapeHtml(c.archiveNo)}</div>${!c.phone ? '<div class="micro muted">档案号即登录账号</div>' : ''}</td>
+                <td><div class="tag-list">${c.tags.map(t => tag(t, 'green')).join('')}</div></td>
+                <td>${escapeHtml(c.counselor || '—')}</td>
+                <td><div class="small"><b>${c.sessions}</b> 次</div><div class="micro muted">最近 ${c.last}</div></td>
+                <td><div class="small" style="color:var(--brand-strong);font-weight:600">${fmtMoney(c.ltv)}</div><div class="micro muted">共 ${c.sessions} 次咨询</div></td>
+                <td><span class="order-time">${String(c.createdAt || c.first).slice(0, 10)}</span></td>
+                <td><div class="row" style="gap:8px;align-items:center"><button class="link-btn" data-action="client-detail" data-id="${c.id}">档案</button>${isClientBlacklisted(c.id) ? '<span class="micro muted">已拉黑</span>' : `<button class="link-btn" style="color:var(--clay)" data-action="blacklist-add" data-client="${c.id}">拉黑</button>`}</div></td>
+              </tr>`;
+            }).join('')}
+            <tr id="clientNoResult" style="display:none"><td colspan="8"><div class="cd-empty" style="padding:24px;text-align:center">没有匹配的档案，请调整搜索关键词</div></td></tr>
           </tbody>
         </table>
       </div>
-      <div class="pagination"><span>共 <b style="color:var(--ink)">${list.length}</b> 位来访者</span>
+      <div class="pagination"><span>共 <b id="clientPaginationCount" style="color:var(--ink)">${list.length}</b> 位来访者</span>
         <div class="pager"><button disabled>${icon('chevron-left', 13)}</button><button class="active">1</button><button disabled>${icon('chevron-right', 13)}</button></div>
       </div>
     </div>
   </div>`;
 }
 
-function openClientDetail(id) {
-  uiState.clientDetailId = id;
-  uiState.clientProjectTab = '';
-  go('admin/clients');
-}
-
-/* ============================================================
-   咨询师管理
-   ============================================================ */
 function renderCounselorsPage() {
+  if (uiState.coachDetailId) return renderCoachDetailPage();
   return `<div class="page page-enter">
-    ${pageHead('咨询师列表', '档案、资质审核、账号绑定与执业状态管理，统一排班归属。',
-      `<a class="btn btn-sm" href="#/admin/counselor-performance">${icon('award', 14)} 业绩信息</a>
-       <button class="btn btn-sm" data-action="toast" data-msg="已导出咨询师档案">${icon('download', 14)} 导出</button>
-       <button class="btn btn-primary btn-sm" data-action="toast" data-msg="已打开邀请咨询师流程">${icon('user-plus', 14)} 邀请咨询师</button>`)}
+    ${pageHead('咨询师列表', '档案、账号绑定与执业状态管理，统一排班归属。',
+      `<button class="btn btn-primary btn-sm" data-action="toast" data-msg="已打开邀请咨询师流程">${icon('user-plus', 14)} 邀请咨询师</button>`)}
         <div class="coach-grid">
       ${COUNSELORS.map(c => `<div class="coach-card" data-action="coach-detail" data-id="${c.id}">
         <div class="coach-top">
@@ -7901,20 +8352,6 @@ function renderCounselorsPage() {
         </div>
       </div>`).join('')}
     </div>
-    <div class="grid grid-main mt-16">
-      <div class="card">
-        <div class="card-head bordered"><div class="card-title">资质审核</div><span class="badge amber">2 份待处理</span></div>
-        <div class="card-body" style="padding:6px 20px 12px">
-          <div class="list-row"><span class="li-ico">${icon('file-text', 16)}</span><div class="li-main"><div class="li-title">苏念 · 实习咨询师</div><div class="li-sub">提交：心理咨询师基础培训合格证书 · 11-03</div></div><button class="link-btn" data-action="toast" data-msg="已通过资质审核">审核</button></div>
-          <div class="list-row"><span class="li-ico">${icon('file-text', 16)}</span><div class="li-main"><div class="li-title">顾清 · 沙盘治疗师</div><div class="li-sub">提交：沙盘游戏治疗师认证 · 11-02</div></div><button class="link-btn" data-action="toast" data-msg="已通过资质审核">审核</button></div>
-        </div>
-      </div>
-      <div class="card card-pad">
-        <div class="card-title mb-12">执业合规提醒</div>
-        <div class="stat-note" style="margin-top:0">3 位咨询师的执业责任险将于 12 月到期，请提前续保；2 份资质证书将在 30 天内过期。</div>
-        <div class="row mt-12" style="gap:8px"><span class="badge amber">12 月到期 3 人</span><span class="badge red">证书过期 2 份</span></div>
-      </div>
-    </div>
   </div>`;
 }
 
@@ -7927,6 +8364,13 @@ function coachFeeText(cfg, svc) {
   const amount = Math.round((Number(svc.price) || 0) * (Number(cfg.percentage) || 0) / 100);
   return `按比例 ${cfg.percentage}% · 约 ${fmtMoney(amount)}`;
 }
+function toggleCoachFeeFields(mode) {
+  const fixed = document.getElementById('coachFeeFixedField');
+  const pct = document.getElementById('coachFeePctField');
+  if (fixed) fixed.style.display = mode === 'fixed' ? '' : 'none';
+  if (pct) pct.style.display = mode === 'percentage' ? '' : 'none';
+}
+
 function openCoachFee(counselorId, serviceId) {
   const c = COUNSELORS.find(x => x.id === counselorId);
   const svc = SERVICES.find(x => x.id === serviceId);
@@ -7936,9 +8380,9 @@ function openCoachFee(counselorId, serviceId) {
     title:'服务项目结算设置',
     sub:`${c.name} · ${svc.name} · 项目价格 ${svc.price ? fmtMoney(svc.price) : '按需报价'}`,
     body:`<div class="form-grid">
-      <div class="field span2"><label>结算方式</label><select class="select" id="coachFeeMode"><option value="fixed" ${cfg && cfg.mode === 'fixed' ? 'selected' : ''}>固定金额</option><option value="percentage" ${cfg && cfg.mode === 'percentage' ? 'selected' : ''}>按项目比例</option></select></div>
-      <div class="field"><label>固定金额（元）</label><input class="input" type="number" min="0" max="${Number(svc.price) || 0}" id="coachFeeFixed" value="${cfg && cfg.mode === 'fixed' ? cfg.fixedAmount : ''}" placeholder="不得超过项目价格"></div>
-      <div class="field"><label>结算比例（%）</label><input class="input" type="number" min="0" max="100" id="coachFeePct" value="${cfg && cfg.mode === 'percentage' ? cfg.percentage : ''}" placeholder="0–100"></div>
+      <div class="field span2"><label>结算方式</label><select class="select" id="coachFeeMode" onchange="toggleCoachFeeFields(this.value)"><option value="fixed" ${!cfg || cfg.mode === 'fixed' ? 'selected' : ''}>固定金额</option><option value="percentage" ${cfg && cfg.mode === 'percentage' ? 'selected' : ''}>按项目比例</option></select></div>
+      <div class="field" id="coachFeeFixedField" style="display:${!cfg || cfg.mode === 'fixed' ? '' : 'none'}"><label>固定金额（元）</label><input class="input" type="number" min="0" max="${Number(svc.price) || 0}" id="coachFeeFixed" value="${cfg && cfg.mode === 'fixed' ? cfg.fixedAmount : ''}" placeholder="不得超过项目价格"></div>
+      <div class="field" id="coachFeePctField" style="display:${cfg && cfg.mode === 'percentage' ? '' : 'none'}"><label>结算比例（%）</label><input class="input" type="number" min="0" max="100" id="coachFeePct" value="${cfg && cfg.mode === 'percentage' ? cfg.percentage : ''}" placeholder="0–100"></div>
       <div class="field span2"><div class="eap-hint">${icon('info', 12)} 固定金额不能超过项目设置价格；按比例按项目售价计算。核销完成后自动生成结算记录。</div></div>
     </div>`,
     footer:`<button class="btn" data-action="close-modal">取消</button><button class="btn btn-primary" data-action="coach-fee-save" data-counselor="${counselorId}" data-service="${serviceId}">保存设置</button>`
@@ -7999,32 +8443,44 @@ function createCounselorSettlement(v) {
 function openCoachDetail(id) {
   const c = COUNSELORS.find(x => x.id === id);
   if (!c) return;
-  const today = APPOINTMENTS.filter(a => a.counselor === c.name);
+  uiState.coachDetailId = id;
+  uiState.coachDetailTab = 'fee';
+  go('admin/counselors');
+}
+function closeCoachDetail() {
+  uiState.coachDetailId = null;
+  go('admin/counselors');
+}
+function renderCoachDetailPage() {
+  const c = COUNSELORS.find(x => x.id === uiState.coachDetailId);
+  if (!c) { uiState.coachDetailId = null; return renderCounselorsPage(); }
   const enabledServices = SERVICES.filter(svc => (svc.counselorIds || []).includes(c.id));
-  openDrawer({
-    title: '咨询师档案',
-    sub: c.title + ' · 执业 ' + c.years + ' 年',
-    body: `<div class="profile-hero">
+  const reviews = COUNSELOR_REVIEWS.filter(r => r.counselorId === c.id || r.counselor === c.name).sort((a, b) => String(b.time).localeCompare(String(a.time))).slice(0, 8);
+  const stars = rating => `<span class="coach-review-stars">${'★'.repeat(Math.max(0, Math.min(5, rating)))}<i>${'★'.repeat(Math.max(0, 5 - rating))}</i></span>`;
+  const tab = uiState.coachDetailTab === 'reviews' ? 'reviews' : 'fee';
+  return `<div class="page page-enter coach-detail-page">
+    <div class="ga-back" data-action="coach-detail-back">${icon('arrow-left', 13)} 返回咨询师列表</div>
+    <div class="client-detail-hero coach-detail-hero">
       ${avatar(c.name, { tone:c.tone, size:'xl' })}
-      <div class="ph-main">
-        <div class="ph-name">${c.name} ${badge(c.status)}</div>
-        <div class="ph-sub">${c.title} · ${c.tags.join(' / ')}</div>
-        <div class="row mt-8" style="gap:8px"><span class="rating">${icon('star', 13)} ${c.rating}</span><span class="small muted">${c.clients} 位在跟来访</span></div>
+      <div class="cdh-main">
+        <div class="cdh-name">${c.name} ${badge(c.status)}</div>
+        <div class="cdh-sub">${c.title} · 执业 ${c.years} 年 · 评分 ${c.rating}</div>
+        <div class="tag-list mt-8">${c.tags.map(t => tag(t, 'green')).join('')}</div>
       </div>
+      <div class="cdh-actions"><button class="btn btn-sm" data-action="toast" data-msg="已打开排班调整">调整排班</button><button class="btn btn-primary btn-sm" data-action="toast" data-msg="已打开绩效详情">查看绩效</button></div>
     </div>
-    <p class="small muted mt-12" style="line-height:1.8">${c.intro}</p>
-    <div class="profile-facts">
+    <div class="card mt-16"><div class="card-body" style="padding:14px 18px"><p class="small muted" style="line-height:1.8;margin:0">${c.intro}</p></div></div>
+    <div class="profile-facts coach-facts">
       <div class="profile-fact"><div class="l">本月利用率</div><div class="v">${c.utilization}%</div></div>
       <div class="profile-fact"><div class="l">累计咨询</div><div class="v">${c.sessions} 次</div></div>
+      <div class="profile-fact"><div class="l">在跟来访</div><div class="v">${c.clients} 位</div></div>
       <div class="profile-fact"><div class="l">当前班次</div><div class="v">${c.shift}</div></div>
     </div>
-    <div class="card">
-      <div class="card-head bordered"><div class="card-title">专业资质</div><span class="badge green">已核验</span></div>
-      <div class="card-body" style="padding:8px 20px 12px">
-        ${c.certs.map(x => `<div class="list-row"><span class="li-ico">${icon('award', 15)}</span><div class="li-main"><div class="li-title">${x}</div><div class="li-sub">已通过机构审核</div></div><span class="badge green">有效</span></div>`).join('')}
-      </div>
+    <div class="ap-biz-bar coach-detail-tabs">
+      <div class="ap-biz-tab ${tab === 'fee' ? 'active' : ''}" data-action="coach-detail-tab" data-tab="fee">服务项目结算设置</div>
+      <div class="ap-biz-tab ${tab === 'reviews' ? 'active' : ''}" data-action="coach-detail-tab" data-tab="reviews">评价信息</div>
     </div>
-    <div class="card mt-16">
+    ${tab === 'fee' ? `<div class="card">
       <div class="card-head bordered"><div><div class="card-title">服务项目结算设置</div><div class="card-sub">已开通服务项目的结算金额配置</div></div><span class="badge green">${enabledServices.length} 个项目</span></div>
       <div class="card-body" style="padding:6px 20px 12px">
         ${enabledServices.length ? enabledServices.map(svc => {
@@ -8032,21 +8488,19 @@ function openCoachDetail(id) {
           return `<div class="list-row"><span class="li-ico">${icon(svc.icon, 15)}</span><div class="li-main"><div class="li-title">${escapeHtml(svc.name)}</div><div class="li-sub">项目价格 ${svc.price ? fmtMoney(svc.price) : '按需报价'} · ${coachFeeText(cfg, svc)}</div></div><button class="link-btn" data-action="coach-fee" data-counselor="${c.id}" data-service="${svc.id}">设置</button></div>`;
         }).join('') : emptyState('暂未开通服务项目', '可预约咨询师配置中开通后，在此设置结算规则。', 'award', true)}
       </div>
-    </div>
-    <div class="card mt-16">
-      <div class="card-head bordered"><div class="card-title">今日安排</div><span class="small muted">${today.length} 个预约</span></div>
-      <div class="card-body" style="padding:6px 20px 12px">
-        ${today.length ? today.map(a => `<div class="list-row">
-          <span class="li-ico">${icon('clock', 15)}</span>
-          <div class="li-main"><div class="li-title">${a.start} – ${a.end} · ${a.client}</div><div class="li-sub">${a.service} · ${a.room || '待安排'}</div></div>
-          ${statusBadge(a.status)}
-        </div>`).join('') : emptyState('今日休息', '没有安排咨询，可调整排班。', 'moon', true)}
-      </div>
-    </div>`,
-    footer: `<button class="btn" data-action="close-drawer">关闭</button>
-      <button class="btn" data-action="toast" data-msg="已打开排班调整">调整排班</button>
-      <button class="btn btn-primary" data-action="toast" data-msg="已打开绩效详情">查看绩效</button>`
-  });
+    </div>` : `<div class="card">
+      <div class="card-head bordered"><div><div class="card-title">评价信息</div><div class="card-sub">近期咨询服务后的来访者评价 · 共 ${reviews.length} 条</div></div></div>
+      <div class="table-wrap"><table class="table coach-review-table">
+        <thead><tr><th>评价星级</th><th>评价项目</th><th>评价时间</th><th>评价内容</th></tr></thead>
+        <tbody>${reviews.length ? reviews.map(r => `<tr>
+          <td>${stars(r.rating)}</td>
+          <td><div class="order-item-name">${escapeHtml(r.project)}</div></td>
+          <td><span class="order-time">${r.time}</span></td>
+          <td><div class="coach-review-content">${escapeHtml(r.content)}</div></td>
+        </tr>`).join('') : `<tr><td colspan="4">${emptyState('暂无评价', '咨询服务完成后，来访者评价会显示在这里。', 'star', true)}</td></tr>`}</tbody>
+      </table></div>
+    </div>`}
+  </div>`;
 }
 
 /* ============================================================
@@ -8491,7 +8945,7 @@ function statsBusiness() {
           { n:'个体咨询', v:168, p:59, c:'' }, { n:'家庭咨询', v:42, p:15, c:'clay' },
           { n:'团体治疗', v:36, p:13, c:'blue' }, { n:'企业 EAP', v:24, p:8, c:'amber' }, { n:'青少年 / 沙盘', v:16, p:5, c:'blue' }
         ].map(b => `<div class="bar-row"><div class="br-top"><span class="n">${b.n}</span><span class="v">${b.v} 人次 · ${b.p}%</span></div><div class="bar-track ${b.c}"><i style="width:${b.p}%"></i></div></div>`).join('')}
-        <div class="stat-note">个体咨询贡献了 59% 的服务人次，是本机构最稳定的收入来源；团体治疗复购率最高，建议加大招募投入。</div>
+        <div class="stat-note">个体咨询贡献了 59% 的服务人次，是本机构最稳定的收入来源；团体治疗到访稳定，建议持续优化招募与排期。</div>
       </div>
     </div>
   </div>
@@ -8644,6 +9098,7 @@ const AP_PX_H = 80;
 const AP_START = 9 * 60;
 const AP_END = 21 * 60;
 const AP_SLOT_MIN = 30;
+let apPresetAssetId = '';
 
 Object.assign(uiState, {
   boardBiz: 'indiv',
@@ -9449,6 +9904,7 @@ function apRoomOptions(selected) {
 
 function openApptEditor(pre) {
   const p = pre || {};
+  apPresetAssetId = p.assetId || '';
   const a = p.id ? apById(p.id) : null;
   apEditingId = a ? a.id : null;
   apEndAuto = !a;
@@ -9465,15 +9921,15 @@ function openApptEditor(pre) {
       <div class="field"><label class="req">来访者姓名</label><input class="input" id="apEdName" value="${escapeHtml(preName)}" ${a ? 'disabled' : ''} placeholder="请输入姓名"></div>
       <div class="field"><label class="req">手机号</label>
         <div class="row" style="gap:7px"><input class="input" id="apEdPhone" maxlength="11" value="${escapeHtml(phone)}" ${a ? 'disabled' : ''} placeholder="11 位手机号"><button class="btn btn-sm" data-action="ap-query" ${a ? 'disabled' : ''}>查询档案</button></div>
-        <div class="f-hint" id="apQueryHint">${arch ? '已找到档案：' + arch.name + ' · 历史咨询 ' + arch.times + ' 次' : ''}</div>
+        <div class="f-hint" id="apQueryHint"></div>
       </div>
       <div class="field"><label class="req">开始时间</label><input class="input" type="time" id="apEdStart" value="${start}" min="09:00" max="20:30"></div>
       <div class="field"><label class="req">结束时间</label><input class="input" type="time" id="apEdEnd" value="${end}" min="09:30" max="21:00"></div>
       <div class="field"><label>咨询师</label><select class="select" id="apEdEmp">${apCounselorOptions(a ? a.counselor : (p.emp || ''), a ? a.project : '')}</select><div class="f-hint" id="apEdEmpHint"></div></div>
       <div class="field"><label>房间</label><select class="select" id="apEdRoom">${apRoomOptions(a ? a.room : (p.room || ''))}</select></div>
       <div class="field"><label>到访类型</label><input class="input" id="apEdVisit" value="${a ? escapeHtml(a.visit || '') : ''}" readonly placeholder="查询档案后自动带出"></div>
-      <div class="field"><label class="req">咨询类型</label><select class="select" id="apEdCtype"><option value="个体咨询" ${a && a.ctype !== '家庭咨询' ? 'selected' : ''}>个体咨询</option><option value="家庭咨询" ${a && a.ctype === '家庭咨询' ? 'selected' : ''}>家庭咨询</option></select></div>
-      <div class="field span2"><label class="req">咨询项目</label><select class="select" id="apEdProject">${apProjectOptions(a ? a.project : '')}</select></div>
+      <div class="field"><label class="req">咨询类型</label><select class="select" id="apEdCtype"><option value="个体咨询" ${a && a.ctype !== '家庭咨询' ? 'selected' : ''}>个体咨询</option><option value="家庭咨询" ${((a ? a.ctype : (p.ctype || '个体咨询')) === '家庭咨询') ? 'selected' : ''}>家庭咨询</option></select></div>
+      <div class="field span2"><label class="req">咨询项目</label><select class="select" id="apEdProject">${apProjectOptions(a ? a.project : (p.project || ''))}</select></div>
       <div class="field span2"><label>档案资产</label><select class="select" id="apEdAsset" ${a ? 'disabled' : ''}></select>
         <div class="asset-hint" id="apEdAssetHint"></div>
       </div>
@@ -9518,13 +9974,11 @@ function apQueryArchive() {
     hint.style.color = 'var(--muted)';
   } else if (!rec.times) {
     visit.value = '初诊';
-    hint.textContent = '已找到档案（' + rec.name + '），此前未咨询过 → 初诊';
-    hint.style.color = 'var(--brand-strong)';
+    hint.textContent = '';
     if (!$('#apEdName').value) $('#apEdName').value = rec.name || '';
   } else {
     visit.value = '复诊';
-    hint.textContent = '已找到档案（' + rec.name + '），历史咨询 ' + rec.times + ' 次，本次为第 ' + (rec.times + 1) + ' 次 → 复诊';
-    hint.style.color = 'var(--brand-strong)';
+    hint.textContent = '';
     if (!$('#apEdName').value) $('#apEdName').value = rec.name || '';
   }
   apUpdateAssetHint();
@@ -9545,8 +9999,11 @@ function apUpdateAssetHint() {
     hint.className = 'asset-hint';
     return;
   }
-  const assets = project ? assetsAvailableForPhone(phone, project) : [];
+  let assets = project ? assetsAvailableForPhone(phone, project) : [];
+  const presetAsset = apPresetAssetId ? assetById(apPresetAssetId) : null;
+  if (presetAsset && (!project || presetAsset.project === project) && !assets.some(a => a.id === presetAsset.id)) assets = [presetAsset, ...assets];
   sel.innerHTML = `<option value="">不使用资产，生成待支付订单</option>` + assets.map(a => `<option value="${a.id}">${escapeHtml(a.project)} · 可用 ${assetAvailable(a)} 次 · 开单于 ${a.openedAt}</option>`).join('');
+  if (presetAsset && assets.some(a => a.id === presetAsset.id)) sel.value = presetAsset.id;
   const price = PROJECT_PRICE[project] || 0;
   if (assets.length) {
     hint.textContent = `档案中有 ${assets.length} 个可用资产，可选择抵扣本次预约；不选则生成待支付订单 ¥${price}`;
@@ -9587,6 +10044,7 @@ function apSaveEditor() {
       if (!emp) a.counselor = '';
     }
     apEditingId = null;
+    apPresetAssetId = '';
     closeModal();
     handleRoute();
     toast('预约已更新');
@@ -9619,6 +10077,7 @@ function apSaveEditor() {
   } else {
     apCreatePendingOrder(item, client);
   }
+  apPresetAssetId = '';
   closeModal();
   handleRoute();
   toast(asset ? '预约创建成功，已生成待核销记录' : '预约已创建，待支付订单已生成，请在订单管理中收款');
@@ -10061,6 +10520,7 @@ Object.assign(uiState, {
   gaTeacherFilter: [],
   gaDetailId: null,
   gaDetailTab: 'reg',
+  gaVerifyGroupId: '',
   gaGroupDetailId: null,
   gaGroupTab: 'members',
   gaGroupView: 'grid',
@@ -10070,6 +10530,7 @@ Object.assign(uiState, {
 
 let gaEditId = null;
 let gaQrData = '';
+let gaCoverData = '';
 let gaSessionTarget = null;
 
 function gaById(id) { return GROUPS.find(g => g.id === id) || null; }
@@ -10195,53 +10656,74 @@ function renderGaDetailPage(g) {
   const grouped = gaGrouped(g);
   return `<div class="page page-enter">
     <div class="ga-back" data-action="ga-back">${icon('arrow-left',13)} 返回活动列表</div>
-    <div class="ga-hero">
-      <div class="ga-hero-top">
-        <div>
-          <div class="ga-eyebrow" style="font-size:9.5px;letter-spacing:.18em;color:rgba(244,241,226,.55);text-transform:uppercase">Group Activity</div>
-          <div class="ga-hero-title">${escapeHtml(g.name)} <span class="tag">${g.status}</span></div>
-          <div class="ga-hero-sub">${gaTypeLabel(g.type)} · ${escapeHtml(g.direction)} · 共 ${g.periods} 期 · ${g.price > 0 ? fmtMoney(g.price) : '合同付费'}</div>
+    <div class="ga-detail-head">
+      <div class="ga-detail-cover">${g.cover ? `<img src="${g.cover}" alt="${escapeHtml(g.name)}">` : `<div class="ga-cover-fallback">${icon('users', 30)}<span>GROUP ACTIVITY</span><b>${escapeHtml(g.direction || '团体活动')}</b></div>`}</div>
+      <div class="ga-detail-info">
+        <div class="ga-eyebrow">GROUP ACTIVITY</div>
+        <div class="ga-detail-title">${escapeHtml(g.name)} <span class="tag">${g.status}</span></div>
+        <div class="ga-detail-sub">${gaTypeLabel(g.type)} · ${escapeHtml(g.direction)} · 共 ${g.periods} 期 · ${g.price > 0 ? fmtMoney(g.price) : '合同付费'}</div>
+        <div class="ga-detail-summary">
+          <div><span>报名时间</span><b>${gaFormatDt(g.enrollStart)} 至 ${gaFormatDt(g.enrollEnd)}</b></div>
+          <div><span>带队老师</span><b>${(g.teachers || []).join('、') || '—'}</b></div>
+          <div><span>活动价格</span><b>${g.price > 0 ? fmtMoney(g.price) + ' / 人' : '合同付费'}</b></div>
         </div>
         <div class="ga-hero-actions">
           <button class="btn" data-action="ga-edit" data-id="${g.id}">${icon('edit',13)} 编辑活动</button>
+          <button class="btn" data-action="ga-preview" data-id="${g.id}">${icon('eye',13)} 小程序预览</button>
           <button class="btn" data-action="ga-content-open" data-id="${g.id}">${icon('file-text',13)} 活动内容</button>
         </div>
       </div>
-          </div>
-    <div class="ga-info-grid">
+    </div>
+    <div class="ga-det-tabs">
+      <div class="ga-det-tab ${!uiState.gaDetailTab || uiState.gaDetailTab === 'basic' ? 'active' : ''}" data-action="ga-detail-tab" data-tab="basic">基本信息</div>
+      <div class="ga-det-tab ${uiState.gaDetailTab === 'reg' ? 'active' : ''}" data-action="ga-detail-tab" data-tab="reg">报名列表</div>
+      <div class="ga-det-tab ${uiState.gaDetailTab === 'assess' ? 'active' : ''}" data-action="ga-detail-tab" data-tab="assess">测评结果</div>
+      <div class="ga-det-tab ${uiState.gaDetailTab === 'groups' ? 'active' : ''}" data-action="ga-detail-tab" data-tab="groups">团体小组</div>
+      <div class="ga-det-tab ${uiState.gaDetailTab === 'verify' ? 'active' : ''}" data-action="ga-detail-tab" data-tab="verify">核销计划</div>
+    </div>
+    <div style="border:1px solid var(--line);border-top:none;border-radius:0 0 var(--r-lg) var(--r-lg);background:var(--surface)">
+      ${!uiState.gaDetailTab || uiState.gaDetailTab === 'basic' ? renderGaBasicPane(g) : uiState.gaDetailTab === 'reg' ? renderGaRegPane(g) : uiState.gaDetailTab === 'assess' ? renderGaAssessPane(g) : uiState.gaDetailTab === 'verify' ? renderGaVerifyPlanPane(g) : renderGaGroupsPane(g)}
+    </div>
+  </div>`;
+}
+
+function renderGaBasicPane(g) {
+  return `<div class="ga-basic-pane">
+    <div class="ga-info-grid" style="margin-top:0">
       <div class="ga-info"><div class="l">报名时间</div><div class="v">${gaFormatDt(g.enrollStart)} 至 ${gaFormatDt(g.enrollEnd)}</div></div>
       <div class="ga-info"><div class="l">带队老师</div><div class="v">${(g.teachers || []).join('、') || '—'}</div></div>
       <div class="ga-info"><div class="l">联系人</div><div class="v">${escapeHtml(g.contact)} · ${escapeHtml(g.phone)}</div></div>
       <div class="ga-info"><div class="l">创建信息</div><div class="v">${escapeHtml(g.creator)} · ${escapeHtml(g.createdAt)}</div></div>
     </div>
-    <div class="ga-det-tabs">
-      <div class="ga-det-tab ${uiState.gaDetailTab === 'reg' ? 'active' : ''}" data-action="ga-detail-tab" data-tab="reg">报名列表 </div>
-      <div class="ga-det-tab ${uiState.gaDetailTab === 'assess' ? 'active' : ''}" data-action="ga-detail-tab" data-tab="assess">测评结果 </div>
-      <div class="ga-det-tab ${uiState.gaDetailTab === 'groups' ? 'active' : ''}" data-action="ga-detail-tab" data-tab="groups">团体小组 </div>
+    <div class="ga-basic-settings">
+      <div class="ga-basic-grid">
+        <div class="ga-basic-field"><span>活动名称</span><b>${escapeHtml(g.name)}</b></div>
+        <div class="ga-basic-field"><span>面向对象</span><b>${gaTypeLabel(g.type)}</b></div>
+        <div class="ga-basic-field"><span>方向 / 问题</span><b>${escapeHtml(g.direction || '—')}</b></div>
+        <div class="ga-basic-field"><span>期数</span><b>${g.periods} 期</b></div>
+        <div class="ga-basic-field"><span>价格</span><b>${g.price > 0 ? fmtMoney(g.price) : '合同付费'}</b></div>
+        <div class="ga-basic-field"><span>报名开始</span><b>${gaFormatDt(g.enrollStart)}</b></div>
+        <div class="ga-basic-field"><span>报名结束</span><b>${gaFormatDt(g.enrollEnd)}</b></div>
+        <div class="ga-basic-field"><span>联系人</span><b>${escapeHtml(g.contact)}</b></div>
+        <div class="ga-basic-field"><span>联系电话</span><b>${escapeHtml(g.phone)}</b></div>
+      </div>
     </div>
-    <div style="border:1px solid var(--line);border-top:none;border-radius:0 0 var(--r-lg) var(--r-lg);background:var(--surface)">
-      ${uiState.gaDetailTab === 'reg' ? renderGaRegPane(g) : uiState.gaDetailTab === 'assess' ? renderGaAssessPane(g) : renderGaGroupsPane(g)}
+    <div class="ga-basic-intro">
+      <div class="ga-basic-intro-head"><h4>活动介绍</h4><button class="link-btn" data-action="ga-preview" data-id="${g.id}">${icon('eye',12)} 小程序预览</button></div>
+      <div class="ga-content-view">${g.content || '<p class="muted">暂无活动介绍</p>'}</div>
     </div>
   </div>`;
 }
 
 function renderGaRegPane(g) {
   const dirs = Array.from(new Set(g.registrants.map(r => r.direction).filter(Boolean)));
-  return `<div class="ga-filter-bar stacked">
-      <div class="ga-filter-line">
-        <div class="search-wrap">${icon('search',14)}<input class="input" id="gaRegKw" placeholder="姓名 / 手机号" value="${escapeHtml(uiState.gaRegFilters.kw)}"></div>
-        <select class="select" id="gaRegDirection"><option value="">全部方向 / 问题</option>${dirs.map(d => `<option ${uiState.gaRegFilters.direction === d ? 'selected' : ''}>${d}</option>`).join('')}</select>
-        <select class="select" id="gaRegAssess">
-          ${['', '待测评', '已预约', '已通过', '未通过'].map(s => `<option value="${s}" ${uiState.gaRegFilters.assess === s ? 'selected' : ''}>${s || '全部测评状态'}</option>`).join('')}
-        </select>
-        <button class="btn btn-sm" data-action="ga-reg-reset">重置</button>
-        <span class="spacer"></span>
-        <span class="ga-hint" id="gaRegHint">${gaRegHint(g)}</span>
-      </div>
-      <div class="ga-filter-line">
-        <span class="fl">报名时间</span><input class="input date" type="date" id="gaRegEnrollFrom" value="${uiState.gaRegFilters.enrollFrom}"><span class="tilde">~</span><input class="input date" type="date" id="gaRegEnrollTo" value="${uiState.gaRegFilters.enrollTo}">
-        <span class="fl">测评时间</span><input class="input date" type="date" id="gaRegAssessFrom" value="${uiState.gaRegFilters.assessFrom}"><span class="tilde">~</span><input class="input date" type="date" id="gaRegAssessTo" value="${uiState.gaRegFilters.assessTo}">
-      </div>
+  return `<div class="ga-filter-bar ga-reg-filter">
+      <div class="search-wrap">${icon('search',14)}<input class="input" id="gaRegKw" placeholder="姓名 / 手机号" value="${escapeHtml(uiState.gaRegFilters.kw)}"></div>
+      <select class="select" id="gaRegDirection"><option value="">全部方向 / 问题</option>${dirs.map(d => `<option ${uiState.gaRegFilters.direction === d ? 'selected' : ''}>${d}</option>`).join('')}</select>
+      <select class="select" id="gaRegAssess">${['', '待测评', '已预约', '已通过', '未通过'].map(s => `<option value="${s}" ${uiState.gaRegFilters.assess === s ? 'selected' : ''}>${s || '全部测评状态'}</option>`).join('')}</select>
+      <button class="btn btn-sm" data-action="ga-reg-reset">重置</button>
+      <span class="ga-date-group"><span class="fl">报名时间</span><input class="input date" type="date" id="gaRegEnrollFrom" value="${uiState.gaRegFilters.enrollFrom}"><span class="tilde">~</span><input class="input date" type="date" id="gaRegEnrollTo" value="${uiState.gaRegFilters.enrollTo}"></span>
+      <span class="ga-date-group"><span class="fl">测评时间</span><input class="input date" type="date" id="gaRegAssessFrom" value="${uiState.gaRegFilters.assessFrom}"><span class="tilde">~</span><input class="input date" type="date" id="gaRegAssessTo" value="${uiState.gaRegFilters.assessTo}"></span>
     </div>
     <div style="overflow-x:auto">
       <table class="ga-table" style="min-width:1120px">
@@ -10251,11 +10733,6 @@ function renderGaRegPane(g) {
     </div>`;
 }
 
-function gaRegHint(g) {
-  const list = gaRegFiltered(g);
-  const pending = g.registrants.filter(r => r.assessStatus === '待测评').length;
-  return `共 ${g.registrants.length} 人报名 · 当前 ${list.length} 条 · ${pending} 人待测评`;
-}
 
 function gaRegFiltered(g) {
   const f = uiState.gaRegFilters;
@@ -10299,22 +10776,16 @@ function renderGaAssessPane(g) {
   const passed = gaPassed(g);
   const assessors = Array.from(new Set(passed.map(r => r.assessor).filter(Boolean)));
   const sugs = Array.from(new Set(passed.map(r => r.suggestedGroup).filter(Boolean)));
-  return `<div class="ga-filter-bar stacked">
-      <div class="ga-filter-line">
-        <div class="search-wrap">${icon('search',14)}<input class="input" id="gaAssessKw" placeholder="姓名 / 手机号" value="${escapeHtml(uiState.gaAssessFilters.kw)}"></div>
-        <select class="select" id="gaAssessMethod">
-          <option value="">全部测评方式</option>
-          ${['电话测评','线下测评'].map(m => `<option ${uiState.gaAssessFilters.method === m ? 'selected' : ''}>${m}</option>`).join('')}
-        </select>
-        <select class="select" id="gaAssessAssessor"><option value="">全部测评人</option>${assessors.map(a => `<option ${uiState.gaAssessFilters.assessor === a ? 'selected' : ''}>${a}</option>`).join('')}</select>
-        <select class="select" id="gaAssessSuggestion"><option value="">全部预计小组</option>${sugs.map(s => `<option ${uiState.gaAssessFilters.suggest === s ? 'selected' : ''}>${s}</option>`).join('')}</select>
-        <button class="btn btn-sm" data-action="ga-assess-reset">重置</button>
-        <span class="spacer"></span>
-        <span class="ga-hint" id="gaAssessHint">${gaAssessHint(g)}</span>
-      </div>
-      <div class="ga-filter-line">
-        <span class="fl">测评时间</span><input class="input date" type="date" id="gaAssessFrom" value="${uiState.gaAssessFilters.from}"><span class="tilde">~</span><input class="input date" type="date" id="gaAssessTo" value="${uiState.gaAssessFilters.to}">
-      </div>
+  return `<div class="ga-filter-bar ga-reg-filter">
+      <div class="search-wrap">${icon('search',14)}<input class="input" id="gaAssessKw" placeholder="姓名 / 手机号" value="${escapeHtml(uiState.gaAssessFilters.kw)}"></div>
+      <select class="select" id="gaAssessMethod">
+        <option value="">全部测评方式</option>
+        ${['电话测评','线下测评'].map(m => `<option ${uiState.gaAssessFilters.method === m ? 'selected' : ''}>${m}</option>`).join('')}
+      </select>
+      <select class="select" id="gaAssessAssessor"><option value="">全部测评人</option>${assessors.map(a => `<option ${uiState.gaAssessFilters.assessor === a ? 'selected' : ''}>${a}</option>`).join('')}</select>
+      <select class="select" id="gaAssessSuggestion"><option value="">全部预计小组</option>${sugs.map(s => `<option ${uiState.gaAssessFilters.suggest === s ? 'selected' : ''}>${s}</option>`).join('')}</select>
+      <button class="btn btn-sm" data-action="ga-assess-reset">重置</button>
+      <span class="ga-date-group"><span class="fl">测评时间</span><input class="input date" type="date" id="gaAssessFrom" value="${uiState.gaAssessFilters.from}"><span class="tilde">~</span><input class="input date" type="date" id="gaAssessTo" value="${uiState.gaAssessFilters.to}"></span>
     </div>
     <div style="overflow-x:auto">
       <table class="ga-table" style="min-width:1080px">
@@ -10324,11 +10795,6 @@ function renderGaAssessPane(g) {
     </div>`;
 }
 
-function gaAssessHint(g) {
-  const passed = gaPassed(g).length;
-  const list = gaAssessFiltered(g).length;
-  return `测评通过 ${passed} 人 · 当前 ${list} 条`;
-}
 
 function gaAssessFiltered(g) {
   const f = uiState.gaAssessFilters;
@@ -10394,6 +10860,59 @@ function gaGroupCard(g, gr) {
   </div>`;
 }
 
+function renderGaVerifyPlanPane(g) {
+  const total = Math.max(1, Number(g.periods) || 1);
+  const unit = g.price > 0 ? g.price / total : 0;
+  const eligible = g.registrants.filter(r => (r.paid || r.payStatus === '已支付') && r.assessStatus === '已通过');
+  const groupedIds = new Set();
+  const groupBlocks = g.groups.map(gr => {
+    const members = (gr.memberIds || []).map(id => eligible.find(r => r.id === id)).filter(Boolean);
+    members.forEach(m => groupedIds.add(m.id));
+    const sessions = gr.sessions || [];
+    const done = sessions.filter(s => s.done).length;
+    const doneAmount = sessions.filter(s => s.done).reduce((n) => n + unit * members.length, 0);
+    const pendingAmount = sessions.filter(s => !s.done).reduce((n) => n + unit * members.length, 0);
+    return { gr, members, sessions, done, doneAmount, pendingAmount };
+  });
+  const selected = groupBlocks.find(b => b.gr.id === uiState.gaVerifyGroupId) || groupBlocks[0] || null;
+  if (selected) uiState.gaVerifyGroupId = selected.gr.id;
+  const ungrouped = eligible.filter(r => !groupedIds.has(r.id));
+  const unverifiedAmount = ungrouped.length * unit * total;
+  const fmtAmount = n => fmtMoney(Math.round(n * 100) / 100);
+  return `<div class="ga-verify-head">${icon('info', 13)} 已支付且测评通过的来访者按「活动价格 ÷ 期数」计算每期核销单价；创建团体小组并设置时间后，按期显示预计核销时间与金额。</div>
+    <div class="ga-verify-summary four">
+      <div><span>核销单价 / 期</span><b>${unit > 0 ? fmtAmount(unit) : '合同付费'}</b></div>
+      <div><span>总期数</span><b>${total} 期</b></div>
+      <div><span>符合条件来访者</span><b>${eligible.length} 人</b></div>
+      <div><span>总未核销金额</span><b>${fmtAmount(unverifiedAmount)}</b></div>
+    </div>
+    ${groupBlocks.length ? `<div class="ga-verify-layout">
+      <aside class="ga-verify-nav">
+        <div class="ga-verify-nav-head">团体小组 <span>${groupBlocks.length} 组</span></div>
+        <div class="ga-verify-nav-list">${groupBlocks.map(b => `<button class="ga-verify-nav-item ${selected && selected.gr.id === b.gr.id ? 'active' : ''}" data-action="ga-verify-group" data-gid="${b.gr.id}"><b>${escapeHtml(b.gr.name)}</b><span>${b.members.length} 人 · 完成 ${b.done}/${b.sessions.length} 期</span><em>已核销 ${fmtAmount(b.doneAmount)} · 预计 ${fmtAmount(b.pendingAmount)}</em></button>`).join('')}</div>
+      </aside>
+      <section class="ga-verify-detail">
+        <div class="ga-verify-group-head"><div><b>${escapeHtml(selected.gr.name)}</b><span>${selected.members.length} 位成员 · 已完成 ${selected.done}/${selected.sessions.length} 期</span></div><div class="ga-verify-group-total">已核销 ${fmtAmount(selected.doneAmount)} · 预计 ${fmtAmount(selected.pendingAmount)}</div></div>
+        <div style="overflow-x:auto"><table class="ga-table ga-verify-table">
+          <thead><tr><th>期数</th><th>预计核销时间</th><th>核销状态</th><th>本期来访者</th><th>核销金额</th><th>预计核销金额</th></tr></thead>
+          <tbody>${selected.sessions.length ? selected.sessions.map(s => {
+            const amount = unit * selected.members.length;
+            return `<tr>
+              <td><b>第 ${s.period} 期</b></td>
+              <td><div class="c-time">${s.date || '—'}</div><div class="dim">${s.time || '待设置时间'}</div></td>
+              <td>${s.done ? badge('已核销', 'green') : badge('预计核销', 'amber')}</td>
+              <td><div class="ga-v-members">${selected.members.length ? selected.members.map(m => `<span>${escapeHtml(m.name)} <i>${fmtAmount(unit)}</i></span>`).join('') : '<span class="muted">暂无成员</span>'}</div></td>
+              <td class="num">${s.done ? fmtAmount(amount) : '—'}</td>
+              <td class="num">${s.done ? '—' : fmtAmount(amount)}</td>
+            </tr>`;
+          }).join('') : `<tr><td colspan="6">${emptyState('该小组暂无排期', '创建小组并设置活动时间后显示预计核销时间。', 'calendar', true)}</td></tr>`}</tbody>
+        </table></div>
+      </section>
+    </div>` : `<div class="ga-verify-group"><div class="ga-verify-empty">${icon('users', 16)} 暂未创建团体小组，创建并设置时间后显示每一期核销计划。</div></div>`}
+  `;
+}
+
+
 /* ============================================================
    小组详情
    ============================================================ */
@@ -10458,16 +10977,69 @@ function renderGaRecordsPane(g, gr) {
 /* ============================================================
    团体活动创建 / 编辑
    ============================================================ */
+function updateGaTeacherSummary() {
+  const checked = Array.from(document.querySelectorAll('input[name="gaTeacher"]:checked'));
+  const text = document.getElementById('gaTeacherText');
+  if (text) text.textContent = checked.length ? checked.length + ' 位老师已选择' : '请选择带队老师';
+}
+function toggleGaTeacherDropdown() {
+  const box = document.getElementById('gaTeacherDropdown');
+  if (!box) return;
+  const open = !box.classList.contains('open');
+  document.querySelectorAll('.ms-dropdown.open').forEach(x => x.classList.remove('open'));
+  box.classList.toggle('open', open);
+  if (open) setTimeout(() => { const input = document.getElementById('gaTeacherSearch'); if (input) input.focus(); }, 60);
+}
+function filterGaTeachers(kw) {
+  const q = String(kw || '').trim().toLowerCase();
+  document.querySelectorAll('#gaTeacherDropdown .ms-option').forEach(el => {
+    el.style.display = !q || String(el.dataset.counselorName || '').toLowerCase().includes(q) ? '' : 'none';
+  });
+}
+function setAllGaTeachers(checked) {
+  document.querySelectorAll('input[name="gaTeacher"]').forEach(x => { x.checked = checked; });
+  updateGaTeacherSummary();
+}
+function closeGaTeacherDropdown() {
+  const box = document.getElementById('gaTeacherDropdown');
+  if (box) box.classList.remove('open');
+}
+function handleGaRichImage(input) {
+  const file = input && input.files ? input.files[0] : null;
+  if (!file) return;
+  if (!/^image\//i.test(file.type || '')) { toast('请选择图片文件', 'warn'); input.value = ''; return; }
+  if (file.size > 5 * 1024 * 1024) { toast('图片不能超过 5MB', 'warn'); input.value = ''; return; }
+  const ed = document.getElementById('gaContent');
+  if (!ed) return;
+  const token = 'gi' + Date.now();
+  const blobUrl = URL.createObjectURL(file);
+  ed.insertAdjacentHTML('beforeend', `<img class="ga-rich-img" data-ga-tmp="${token}" src="${blobUrl}" alt="活动图片">`);
+  const reader = new FileReader();
+  reader.onload = () => {
+    const img = ed.querySelector(`img[data-ga-tmp="${token}"]`);
+    if (img && reader.result) { img.src = reader.result; img.removeAttribute('data-ga-tmp'); }
+    URL.revokeObjectURL(blobUrl);
+  };
+  reader.readAsDataURL(file);
+  input.value = '';
+}
+
 function openGaEditor(id) {
   gaEditId = id || null;
   const g = id ? gaById(id) : null;
   gaQrData = g ? (g.qr || '') : '';
+  gaCoverData = g ? (g.cover || '') : '';
   openModal({
     title: g ? '编辑团体活动' : '创建团体活动',
     sub:'填写活动信息、报名时间与带队老师，保存后进入报名招募。',
     size:'wide',
     body:`<div class="form-grid">
       <div class="field span2"><label class="req">团体活动名称</label><input class="input" id="gaEdName" value="${g ? escapeHtml(g.name) : ''}" placeholder="如：正念减压第 4 期"></div>
+      <div class="field span2"><label>活动头图</label>
+        <div class="ga-cover-edit" id="gaCoverBox" data-action="ga-cover-pick">${gaCoverData ? `<img src="${gaCoverData}" alt="活动头图">` : `<div class="ga-cover-empty">${icon('upload', 18)}<span>上传活动头图</span><small>建议 16:9，支持 JPG / PNG</small></div>`}</div>
+        <div class="ga-qr-hint">头图用于小程序活动列表与活动详情展示</div>
+        <input type="file" id="gaCoverFile" accept="image/*" style="display:none">
+      </div>
       <div class="field"><label class="req">方向 / 问题</label><input class="input" id="gaEdDirection" value="${g ? escapeHtml(g.direction) : ''}" placeholder="如：压力与焦虑"></div>
       <div class="field"><label class="req">期数</label><input class="input" type="number" min="1" id="gaEdPeriods" value="${g ? g.periods : 8}"></div>
       <div class="field"><label class="req">价格（元）</label><input class="input" type="number" min="0" id="gaEdPrice" value="${g ? g.price : 1680}"></div>
@@ -10477,7 +11049,15 @@ function openGaEditor(id) {
       <div class="field"><label class="req">联系人</label><input class="input" id="gaEdContact" value="${g ? escapeHtml(g.contact) : '陈云鸿'}"></div>
       <div class="field"><label class="req">手机号</label><input class="input" id="gaEdPhone" value="${g ? escapeHtml(g.phone) : '13800000000'}"></div>
       <div class="field span2"><label class="req">带队老师（可多选）</label>
-        <div class="ga-teacher-grid">${COUNSELORS.map(c => `<label class="ga-teacher" title="${c.title}"><input type="checkbox" name="gaTeacher" value="${c.name}" ${g && (g.teachers || []).includes(c.name) ? 'checked' : ''}> ${c.name}</label>`).join('')}</div>
+        <div class="ms-dropdown ga-teacher-dropdown" id="gaTeacherDropdown">
+          <button type="button" class="input ms-trigger" data-action="ga-teacher-toggle"><span id="gaTeacherText">${g && (g.teachers || []).length ? g.teachers.length + ' 位老师已选择' : '请选择带队老师'}</span>${icon('chevron-down', 14)}</button>
+          <div class="ms-panel">
+            <div class="ms-search">${icon('search', 13)}<input class="input" id="gaTeacherSearch" placeholder="搜索咨询师" oninput="filterGaTeachers(this.value)"></div>
+            <div class="ms-options">${COUNSELORS.map(c => `<label class="ms-option" data-counselor-name="${escapeHtml(c.name + ' ' + c.tags.join(' '))}"><input type="checkbox" name="gaTeacher" value="${c.name}" ${g && (g.teachers || []).includes(c.name) ? 'checked' : ''} onchange="updateGaTeacherSummary()">${avatar(c.name, { tone:c.tone, size:'sm' })}<span class="ms-option-main"><b>${c.name}</b><small>${c.title} · ${c.tags.slice(0,2).join(' / ')}</small></span></label>`).join('')}</div>
+            <div class="ms-footer"><button type="button" class="link-btn" data-action="ga-teacher-all">全选</button><button type="button" class="link-btn" data-action="ga-teacher-clear">清空</button><span class="spacer"></span><button type="button" class="btn btn-sm btn-primary" data-action="ga-teacher-done" onclick="closeGaTeacherDropdown()">完成</button></div>
+          </div>
+        </div>
+        <div class="f-hint" style="margin-top:6px">可搜索、多选；保存后用于活动带队安排。</div>
       </div>
       <div class="field span2"><label class="req">活动内容介绍</label>
         <div class="ga-rich">
@@ -10485,9 +11065,16 @@ function openGaEditor(id) {
             <button type="button" data-action="ga-rich-cmd" data-cmd="bold"><b>B</b></button>
             <button type="button" data-action="ga-rich-cmd" data-cmd="italic"><i>I</i></button>
             <button type="button" data-action="ga-rich-cmd" data-cmd="underline"><u>U</u></button>
+            <button type="button" data-action="ga-rich-cmd" data-cmd="formatBlock" data-val="h3">标题</button>
+            <button type="button" data-action="ga-rich-cmd" data-cmd="formatBlock" data-val="p">正文</button>
+            <button type="button" data-action="ga-rich-cmd" data-cmd="formatBlock" data-val="blockquote">引用</button>
             <button type="button" data-action="ga-rich-cmd" data-cmd="insertUnorderedList">• 列表</button>
+            <button type="button" data-action="ga-rich-cmd" data-cmd="insertOrderedList">1. 列表</button>
+            <button type="button" data-action="ga-rich-image">${icon('upload', 12)} 图片</button>
+            <button type="button" data-action="ga-rich-cmd" data-cmd="removeFormat">清除格式</button>
           </div>
-          <div class="ga-rich-body" id="gaContent" contenteditable="true" data-placeholder="请输入团体活动的内容介绍…">${g ? (g.content || '') : ''}</div>
+          <div class="ga-rich-body" id="gaContent" contenteditable="true" data-placeholder="请输入团体活动的内容介绍，可插入图片…">${g ? (g.content || '') : ''}</div>
+          <input type="file" id="gaRichImage" accept="image/*" style="display:none">
         </div>
       </div>
       <div class="field span2"><label>微信二维码</label>
@@ -10511,7 +11098,7 @@ function gaSaveEditor() {
   const contact = ($('#gaEdContact') || {}).value ? $('#gaEdContact').value.trim() : '';
   const phone = ($('#gaEdPhone') || {}).value ? $('#gaEdPhone').value.trim() : '';
   const teachers = Array.from(document.querySelectorAll('input[name="gaTeacher"]:checked')).map(x => x.value);
-  const content = ($('#gaContent') || {}).innerHTML || '';
+  const content = sanitizeRichHtml(($('#gaContent') || {}).innerHTML || '');
   if (!name) { toast('请填写活动名称', 'warn'); return; }
   if (!direction) { toast('请填写活动方向', 'warn'); return; }
   if (!periods) { toast('请填写活动期数', 'warn'); return; }
@@ -10527,12 +11114,12 @@ function gaSaveEditor() {
   if (gaEditId) {
     const g = gaById(gaEditId);
     if (g) {
-      Object.assign(g, { name, direction, periods, price, type, enrollStart, enrollEnd, contact, phone, teachers, teacher: teachers[0], content, qr: gaQrData });
+      Object.assign(g, { name, direction, periods, price, type, enrollStart, enrollEnd, contact, phone, teachers, teacher: teachers[0], content, qr: gaQrData, cover: gaCoverData });
     }
   } else {
     GROUPS.push({
       id: 'G' + Date.now().toString().slice(-5), name, direction, periods, price, type,
-      enrollStart, enrollEnd, contact, phone, teachers, teacher: teachers[0], content, qr: gaQrData,
+      enrollStart, enrollEnd, contact, phone, teachers, teacher: teachers[0], content, qr: gaQrData, cover: gaCoverData,
       enterprise: '', room: '团体室', weekday, weekdayNum, time: '19:00', start,
       capacity: 12, enrolled: 0, assessed: 0, grouped: 0, current: 0,
       status: '报名中', tone: 'green', desc: direction + '主题团体', creator: '陈云鸿',
@@ -10558,6 +11145,33 @@ function openGaContent(id) {
     footer:`<button class="btn btn-primary" data-action="close-modal">关闭</button>`
   });
 }
+function openGaPreview(id) {
+  const g = gaById(id);
+  if (!g) return;
+  openModal({
+    title:'小程序端预览',
+    sub:'团体活动详情页 · 用户端展示效果',
+    size:'narrow',
+    body:`<div class="ga-mini-preview">
+      <div class="ga-mini-hero">
+        <div class="ga-mini-eyebrow">GROUP ACTIVITY · 团体活动</div>
+        <div class="ga-mini-title">${escapeHtml(g.name)}</div>
+        <div class="ga-mini-sub">${gaTypeLabel(g.type)} · ${escapeHtml(g.direction)} · 共 ${g.periods} 期</div>
+        <div class="ga-mini-price">${g.price > 0 ? fmtMoney(g.price) : '合同付费'}<small>${g.price > 0 ? ' / 人' : ''}</small></div>
+        <div class="ga-mini-pill">${g.status}</div>
+      </div>
+      <div class="ga-mini-info">
+        <div><span>报名时间</span><b>${gaFormatDt(g.enrollStart)} 至 ${gaFormatDt(g.enrollEnd)}</b></div>
+        <div><span>带队老师</span><b>${(g.teachers || []).join('、') || '—'}</b></div>
+        <div><span>活动地点</span><b>${escapeHtml(g.room || '青禾心理咨询中心')}</b></div>
+      </div>
+      <div class="ga-mini-section"><h4>活动介绍</h4><div class="ga-content-view">${g.content || '<p class="muted">暂无活动介绍</p>'}</div></div>
+      <div class="ga-mini-actions"><button class="btn btn-primary btn-block" data-action="close-modal">立即报名</button></div>
+    </div>`,
+    footer:`<button class="btn" data-action="close-modal">关闭预览</button>`
+  });
+}
+
 
 /* ============================================================
    测评
@@ -10789,13 +11403,11 @@ function gaRefreshReg() {
   const g = gaById(uiState.gaDetailId);
   if (!g) return;
   const body = $('#gaRegBody'); if (body) body.innerHTML = gaRegRows(g);
-  const hint = $('#gaRegHint'); if (hint) hint.textContent = gaRegHint(g);
 }
 function gaRefreshAssess() {
   const g = gaById(uiState.gaDetailId);
   if (!g) return;
   const body = $('#gaAssessBody'); if (body) body.innerHTML = gaAssessRows(g);
-  const hint = $('#gaAssessHint'); if (hint) hint.textContent = gaAssessHint(g);
 }
 
 /* ============================================================
@@ -10819,17 +11431,25 @@ document.addEventListener('click', function (e) {
     }
     case 'ga-create': openGaEditor(); break;
     case 'ga-edit': openGaEditor(el.dataset.id); break;
-    case 'ga-detail': uiState.gaDetailId = el.dataset.id; uiState.gaGroupDetailId = null; uiState.gaDetailTab = 'reg'; uiState.gaRegFilters = { kw:'', direction:'', assess:'', enrollFrom:'', enrollTo:'', assessFrom:'', assessTo:'' }; go('admin/groups'); break;
+    case 'ga-detail': uiState.gaDetailId = el.dataset.id; uiState.gaGroupDetailId = null; uiState.gaDetailTab = 'basic'; uiState.gaVerifyGroupId = ''; uiState.gaRegFilters = { kw:'', direction:'', assess:'', enrollFrom:'', enrollTo:'', assessFrom:'', assessTo:'' }; go('admin/groups'); break;
     case 'ga-back': uiState.gaDetailId = null; uiState.gaGroupDetailId = null; go('admin/groups'); break;
     case 'ga-save': gaSaveEditor(); break;
     case 'ga-content-open': openGaContent(el.dataset.id); break;
+    case 'ga-preview': openGaPreview(el.dataset.id); break;
     case 'ga-rich-cmd': {
       const ed = $('#gaContent');
-      if (ed) { ed.focus(); try { document.execCommand(el.dataset.cmd, false, null); } catch (err) {} }
+      if (ed) { ed.focus(); try { document.execCommand(el.dataset.cmd, false, el.dataset.val || null); } catch (err) {} }
       break;
     }
+    case 'ga-rich-image': { const f = $('#gaRichImage'); if (f) f.click(); break; }
+    case 'ga-cover-pick': { const f = $('#gaCoverFile'); if (f) f.click(); break; }
+    case 'ga-teacher-toggle': toggleGaTeacherDropdown(); break;
+    case 'ga-teacher-all': setAllGaTeachers(true); break;
+    case 'ga-teacher-clear': setAllGaTeachers(false); break;
+    case 'ga-teacher-done': closeGaTeacherDropdown(); updateGaTeacherSummary(); break;
     case 'ga-qr-pick': { const f = $('#gaQrFile'); if (f) f.click(); break; }
     case 'ga-detail-tab': uiState.gaDetailTab = el.dataset.tab; go('admin/groups'); break;
+    case 'ga-verify-group': uiState.gaVerifyGroupId = el.dataset.gid; go('admin/groups'); break;
     case 'ga-group-view': uiState.gaGroupView = el.dataset.view; go('admin/groups'); break;
     case 'ga-group-create': {
       const g = gaById(uiState.gaDetailId);
@@ -10936,6 +11556,18 @@ document.addEventListener('change', function (e) {
   if (t.id === 'gaAssessFrom') { uiState.gaAssessFilters.from = t.value; gaRefreshAssess(); }
   if (t.id === 'gaAssessTo') { uiState.gaAssessFilters.to = t.value; gaRefreshAssess(); }
   if (t.id === 'gaAssessSuggestion') { uiState.gaAssessFilters.suggest = t.value; gaRefreshAssess(); }
+  if (t.id === 'gaRichImage') handleGaRichImage(t);
+  if (t.id === 'gaCoverFile' && t.files && t.files[0]) {
+    const file = t.files[0];
+    if (!/^image\//i.test(file.type || '') || file.size > 5 * 1024 * 1024) { toast('请选择 5MB 以内的图片', 'warn'); t.value = ''; return; }
+    const objectUrl = URL.createObjectURL(file);
+    gaCoverData = objectUrl;
+    const box = document.getElementById('gaCoverBox');
+    if (box) box.innerHTML = `<img src="${objectUrl}" alt="活动头图">`;
+    const reader = new FileReader();
+    reader.onload = () => { gaCoverData = reader.result; if (box) box.innerHTML = `<img src="${gaCoverData}" alt="活动头图">`; URL.revokeObjectURL(objectUrl); };
+    reader.readAsDataURL(file);
+  }
   if (t.id === 'gaQrFile' && t.files && t.files[0]) {
     const reader = new FileReader();
     reader.onload = ev => {
@@ -11747,11 +12379,6 @@ function consultExpireStamp() {
   d.setDate(d.getDate() + 1);
   return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
 }
-function activeConsultGrant(viewer, clientId, recordId) {
-  if (!viewer) return null;
-  const now = consultNowStamp();
-  return CONSULT_ACCESS_REQUESTS.find(r => r.status === '已通过' && r.requester === viewer && r.clientId === clientId && r.expiresAt && r.expiresAt > now && r.recordIds.includes(recordId)) || null;
-}
 function latestConsultRequest(viewer, clientId) {
   return CONSULT_ACCESS_REQUESTS.filter(r => r.requester === viewer && r.clientId === clientId).sort((a, b) => String(b.requestedAt).localeCompare(String(a.requestedAt)))[0] || null;
 }
@@ -11876,11 +12503,169 @@ function cdGroups(c) {
   return GROUPS.filter(g => (g.registrants || []).some(r => r.name === c.name || (r.phone && cdPhoneDigits(r.phone) === cdPhoneDigits(c.phone))));
 }
 function cdAssets(c) { return CLIENT_ASSETS[c.id] || []; }
+function cdAssetOwnerId(assetId) {
+  for (const [clientId, list] of Object.entries(CLIENT_ASSETS)) {
+    if (list.some(a => a.id === assetId)) return clientId;
+  }
+  return '';
+}
+function cdFamilyAssetUsers(c) {
+  if (c.familyRole === '主档案') return [c, ...clientFamilyMembers(c)];
+  const main = clientMainArchive(c);
+  if (main) return [main, ...clientFamilyMembers(main)];
+  return [c];
+}
+function cdPurchaseRecords(c) {
+  const digits = String(c.phone || '').replace(/\D/g, '');
+  const orders = ORDERS.filter(o => o.client === c.name);
+  const services = orders.filter(o => o.type === 'service' || o.type === 'group' || o.type === 'supervision');
+  const retail = orders.filter(o => o.type === 'retail');
+  if (!services.length) {
+    cdAssets(c).forEach(a => services.push({ id:a.id, type:'service', item:a.project, spec:a.total + ' 次', amount:a.amount, created:a.openedAt, paidAt:a.openedAt, status:'已支付', assetFallback:true }));
+  }
+  return { services, retail };
+}
+function cdOperationLogs(c) {
+  const logs = [];
+  logs.push({ time:String(c.createdAt || c.first || ''), type:'建档', content:'创建来访档案 · ' + (c.createType || '前台创建'), operator:'前台' });
+  cdAssets(c).forEach(a => logs.push({ time:a.openedAt || '', type:'购买资产', content:`${a.project} · ${a.total} 次 · ${fmtMoney(a.amount)}`, operator:a.opener || '收银台' }));
+  const digits = String(c.phone || '').replace(/\D/g, '');
+  ORDERS.filter(o => o.client === c.name).forEach(o => {
+    logs.push({ time:o.paidAt || o.created || '', type:o.type === 'retail' ? '零售订单' : '服务订单', content:`${o.item} · ${fmtMoney(o.amount)} · ${o.status}`, operator:o.channel || '系统' });
+  });
+  APPOINTMENTS.filter(a => a.client === c.name).forEach(a => logs.push({ time:a.createdAt || a.date, type:'预约', content:`${a.project || a.service} · ${a.date} ${a.start}–${a.end} · ${a.counselor || '未分配'}`, operator:a.source || '前台' }));
+  cdConsents(c).forEach(h => { if (h.signedAt) logs.push({ time:h.signedAt, type:'知情同意', content:'签署 ' + h.project + ' 知情同意书', operator:'来访者' }); });
+  CLIENT_BLACKLIST.filter(b => b.clientId === c.id).forEach(b => logs.push({ time:b.createdAt, type:'黑名单', content:'加入黑名单 · ' + b.reason, operator:b.operator || '管理员' }));
+  return logs.filter(l => l.time).sort((a, b) => String(b.time).localeCompare(String(a.time))).slice(0, 40);
+}
 function cdCanViewRecords() {
   const role = String((CURRENT_USER && CURRENT_USER.role) || '');
   return role.includes('管理员') || role.includes('咨询师');
 }
 function cdGroupTypeText(g) { return g.type === 'enterprise' ? '企业用户' : '个人用户'; }
+
+function openAssetAppointment(assetId, userId) {
+  const asset = assetById(assetId);
+  if (!asset) return;
+  const ownerId = cdAssetOwnerId(assetId);
+  const owner = CLIENTS.find(x => x.id === ownerId);
+  const user = CLIENTS.find(x => x.id === userId) || owner;
+  if (!user || !owner) return;
+  const ctype = /家庭|亲子/.test(asset.project) ? '家庭咨询' : '个体咨询';
+  closeModal();
+  openApptEditor({ client:user.name, phone:user.phone || owner.phone, project:asset.project, ctype, assetId });
+}
+function clientAssetBook(assetId) {
+  const asset = assetById(assetId);
+  if (!asset) return;
+  const ownerId = cdAssetOwnerId(assetId);
+  const owner = CLIENTS.find(x => x.id === ownerId);
+  if (!owner) return;
+  const users = cdFamilyAssetUsers(owner);
+  if (users.length > 1) {
+    openModal({
+      title:'选择资产使用人',
+      sub:`${asset.project} · 剩余 ${assetAvailable(asset)} 次`,
+      body:`<div class="form-grid">
+        <div class="field span2"><label class="req">资产给哪个档案人使用</label><select class="select" id="assetUseUser">${users.map(u => `<option value="${u.id}">${escapeHtml(u.name)} · ${escapeHtml(u.familyRole || '档案')}${u.familyRelation ? ' · ' + escapeHtml(u.familyRelation) : ''} · ${escapeHtml(u.archiveNo)}</option>`).join('')}</select></div>
+        <div class="field span2"><div class="eap-hint">${icon('info', 12)} 家庭资产可在成员之间选择使用人，预约会记录实际使用档案人。</div></div>
+      </div>`,
+      footer:`<button class="btn" data-action="close-modal">取消</button><button class="btn btn-primary" data-action="client-asset-book-confirm" data-asset="${assetId}">创建预约</button>`
+    });
+    return;
+  }
+  openAssetAppointment(assetId, owner.id);
+}
+function confirmClientAssetBook(assetId) {
+  const userId = ($('#assetUseUser') || {}).value || '';
+  if (!userId) { toast('请选择资产使用人', 'warn'); return; }
+  closeModal();
+  openAssetAppointment(assetId, userId);
+}
+
+function cdBasicTab(c, info, famMembers, mainArchive) {
+  return `<div class="cd-subhead">基本信息</div>
+    <div class="card"><div class="card-body" style="padding:6px 18px 14px"><div class="cd-info-grid">${info.map(([k, v]) => `<div class="cd-field"><span>${k}</span><b>${escapeHtml(String(v))}</b></div>`).join('')}</div></div></div>
+    <div class="cd-subhead">家庭档案</div>
+    <div class="card"><div class="card-body" style="padding:8px 18px 14px">${c.familyRole === '主档案' && famMembers.length ? famMembers.map(m => `<div class="list-row" data-action="client-detail" data-id="${m.id}" style="cursor:pointer"><span class="li-ico">${icon('users', 15)}</span><div class="li-main"><div class="li-title">${escapeHtml(m.name)} <span class="badge blue">${escapeHtml(m.familyRelation || '成员')}</span></div><div class="li-sub">${escapeHtml(m.archiveNo)} · ${m.phone ? escapeHtml(m.phone) : '未留手机号'}</div></div><span class="link-btn">查看档案</span></div>`).join('') : c.familyRole === '子档案' && mainArchive ? `<div class="list-row" data-action="client-detail" data-id="${mainArchive.id}" style="cursor:pointer"><span class="li-ico">${icon('users', 15)}</span><div class="li-main"><div class="li-title">${escapeHtml(mainArchive.name)} <span class="badge green">主档案 · ${escapeHtml(mainArchive.familyRelation || '本人')}</span></div><div class="li-sub">当前档案：${escapeHtml(c.familyRelation || '成员')} · ${escapeHtml(mainArchive.archiveNo)}</div></div><span class="link-btn">查看主档案</span></div>` : `<div class="cd-empty">暂无关联家庭成员</div>`}</div></div>`;
+}
+
+function cdAssetsTab(c, assets, purchases) {
+  const activeAssets = assets.filter(a => assetAvailable(a) > 0);
+  const retailRecords = purchases.retail;
+  const unverifiedGoods = retailRecords.filter(o => o.status === '已支付' && !['已签收', '已收货'].includes(o.shippingStatus));
+  const tab = uiState.clientAssetTab || 'projects';
+  const topCards = [
+    ['累计消费', fmtMoney(c.ltv), `共 ${c.sessions} 次咨询`, ''],
+    ['未核销项目', activeAssets.length + ' 项', `剩余可用 ${activeAssets.reduce((n, a) => n + assetAvailable(a), 0)} 次`, 'projects'],
+    ['未核销商品', unverifiedGoods.length + ' 件', '已支付待收货商品', 'goods']
+  ];
+  return `<div class="cd-asset-topcards">
+    ${topCards.map(([label, value, sub, target]) => `<div class="cd-asset-topcard ${target === tab ? 'active' : ''}" ${target ? `data-action="client-asset-tab" data-tab="${target}"` : ''}><div class="l">${label}</div><div class="v">${value}</div><div class="s">${sub}</div></div>`).join('')}
+  </div>
+  <div class="ap-biz-bar cd-asset-tabs">
+    <div class="ap-biz-tab ${tab === 'projects' ? 'active' : ''}" data-action="client-asset-tab" data-tab="projects">未核销项目</div>
+    <div class="ap-biz-tab ${tab === 'goods' ? 'active' : ''}" data-action="client-asset-tab" data-tab="goods">未核销商品</div>
+  </div>
+  ${tab === 'goods' ? `<div class="card"><div class="table-wrap"><table class="table cd-asset-list-table">
+    <thead><tr><th>购买时间</th><th>商品</th><th>规格 / 数量</th><th>金额</th><th>发货状态</th><th>订单状态</th><th style="width:90px">操作</th></tr></thead>
+    <tbody>${retailRecords.length ? retailRecords.map(o => `<tr>
+      <td><span class="order-time">${String(o.paidAt || o.created || '').slice(0, 10)}</span></td>
+      <td><div class="order-item-name">${escapeHtml(o.item)}</div></td>
+      <td>${escapeHtml(o.spec || '零售商品')} · ${o.qty || 1} 件</td>
+      <td class="num">${fmtMoney(o.amount)}</td>
+      <td>${badge(o.shippingStatus || '—', o.shippingStatus === '已签收' || o.shippingStatus === '已收货' ? 'green' : 'amber')}</td>
+      <td>${badge(o.status || '—')}</td>
+      <td><button class="link-btn" data-action="order-detail" data-id="${o.id}">订单</button></td>
+    </tr>`).join('') : `<tr><td colspan="7">${emptyState('暂无未核销商品', '该档案暂无零售商品购买记录。', 'bag', true)}</td></tr>`}</tbody>
+  </table></div></div>` : `<div class="card"><div class="table-wrap"><table class="table cd-asset-list-table">
+    <thead><tr><th>开单时间</th><th>服务项目</th><th>总次数</th><th>已核销</th><th>待服务</th><th>剩余可用</th><th>状态</th><th style="width:96px">操作</th></tr></thead>
+    <tbody>${activeAssets.length ? activeAssets.map(a => `<tr>
+      <td><span class="order-time">${a.openedAt}</span></td>
+      <td><div class="order-item-name">${escapeHtml(a.project)}</div><div class="micro muted">开单金额 ${fmtMoney(a.amount)} · ${escapeHtml(a.opener)}</div></td>
+      <td class="num">${a.total} 次</td>
+      <td class="num">${a.used || 0} 次</td>
+      <td class="num">${a.reserved || 0} 次</td>
+      <td class="num" style="font-weight:600;color:var(--brand-strong)">${assetAvailable(a)} 次</td>
+      <td>${badge(assetStateText(a), assetStateText(a) === '可用' ? 'green' : assetStateText(a) === '待服务' ? 'amber' : '')}</td>
+      <td><button class="link-btn" data-action="client-asset-book" data-asset="${a.id}">创建预约</button></td>
+    </tr>`).join('') : `<tr><td colspan="8">${emptyState('暂无未核销项目', '该档案暂无可使用的服务项目资产。', 'ticket', true)}</td></tr>`}</tbody>
+  </table></div></div>`}
+  ${activeAssets.length && c.familyRole === '主档案' && clientFamilyMembers(c).length ? `<div class="stat-note mt-16">${icon('users', 12)} 家庭档案可用：创建预约时可选择资产由主档案或子档案成员使用。</div>` : ''}`;
+}
+
+function cdConsultTab(c, projectGroups, activeProject, canView, sessions) {
+  const projectBlock = activeProject ? (() => {
+    const g = activeProject;
+    const signed = !!g.consent && !!g.consent.signedAt;
+    return `<section class="cd-project-block">
+      <div class="cd-project-head"><div class="cd-project-title"><span class="cd-project-name">${escapeHtml(g.project)}</span>${badge(g.status, signed ? 'green' : 'amber')}</div><div class="cd-project-meta">${signed ? '知情同意书签署于 ' + escapeHtml(g.consent.signedAt) : '尚未签署知情同意书'}${g.available > 0 ? ' · 资产可用 ' + g.available + ' 次' : ''} · ${g.sessions.length} 次咨询</div><div class="cd-project-actions">${signed ? `<button class="link-btn" data-action="client-consent-view" data-project="${escapeHtml(g.project)}">查看同意书</button>` : `<button class="btn btn-sm" data-action="client-consent-sign" data-project="${escapeHtml(g.project)}">${icon('file-text', 12)} 签署同意书</button>`}</div></div>
+      <div class="cd-project-consent ${signed ? 'signed' : 'unsigned'}">${icon('file-text', 13)}<span>${signed ? '知情同意书已签署 · 版本 ' + escapeHtml(CONSENT_TEMPLATE.version) : '该项目尚未签署知情同意书，签署后方可开始咨询服务'}</span></div>
+      ${g.sessions.length ? `<div class="cd-consult-scroll"><table class="table cd-consult-table"><thead><tr><th style="width:118px">时间</th><th style="width:86px">咨询师</th><th style="width:180px">预约备注</th><th style="width:120px">咨询目的</th><th>咨询记录</th></tr></thead><tbody>${g.sessions.map(s => `<tr><td><div class="cd-time">${s.date}</div><div class="dim">${s.time}</div></td><td>${escapeHtml(s.counselor)}</td><td><span class="cd-note">${escapeHtml(s.note)}</span></td><td><span class="cd-purpose">${escapeHtml(s.purpose)}</span></td><td>${canView ? `<div class="cd-record-excerpt">${escapeHtml(s.record.length > 46 ? s.record.slice(0, 46) + '…' : s.record)}</div><button class="link-btn cd-record-link" data-action="client-record-view" data-idx="${s._idx}">查看完整记录</button>` : `<span class="badge amber">受保护</span>`}</td></tr>`).join('')}</tbody></table></div>` : `<div class="cd-project-empty">该项目暂无咨询记录</div>`}
+    </section>`;
+  })() : `<div class="cd-project-empty">暂无咨询项目</div>`;
+  return `<div class="card">
+    <div class="ap-biz-bar cd-project-tabs" style="margin:0 18px">${projectGroups.map(g => `<div class="ap-biz-tab ${activeProject && activeProject.project === g.project ? 'active' : ''}" data-action="client-project-tab" data-project="${escapeHtml(g.project)}">${escapeHtml(g.project)}</div>`).join('')}</div>
+    <div class="card-body" style="padding:14px 18px"><div class="cd-perm">${icon('lock', 13)}<div>咨询记录属于高敏数据 · 共 ${sessions.length} 次咨询。当前账号：${escapeHtml(CURRENT_USER.role)}${canView ? ' · 已通过权限校验' : ' · 无查看权限'}。查看完整记录将写入审计日志。</div></div>${projectBlock}</div>
+  </div>`;
+}
+
+function cdGroupsTab(c, groups) {
+  return `<div class="card">
+    <div class="card-body" style="padding:6px 18px 10px">
+      ${groups.length ? groups.map(g => `<div class="list-row cd-group-row">
+        <span class="li-ico">${icon('users', 15)}</span>
+        <div class="li-main"><div class="li-title">${escapeHtml(g.name)} <span class="badge ${g.type === 'enterprise' ? 'blue' : 'green'}">${cdGroupTypeText(g)}</span></div><div class="li-sub">${escapeHtml(g.direction)} · 带团 ${escapeHtml(g.teacher)}${g.enterprise ? ' · ' + escapeHtml(g.enterprise) : ''}</div></div>
+        ${badge(g.status)}
+      </div>`).join('') : emptyState('暂无团体活动', '该来访者暂未参与团体活动。', 'users', true)}
+    </div>
+  </div>`;
+}
+
+function cdLogsTab(c) {
+  const logs = cdOperationLogs(c);
+  return `<div class="card"><div class="card-head bordered"><div><div class="card-title">操作日志</div><div class="card-sub">档案创建、购买、预约、知情同意及黑名单等操作记录</div></div></div><div class="table-wrap"><table class="table cd-log-table"><thead><tr><th>时间</th><th>类型</th><th>操作内容</th><th>操作人</th></tr></thead><tbody>${logs.length ? logs.map(l => `<tr><td><span class="order-time">${escapeHtml(l.time)}</span></td><td>${badge(l.type, l.type === '黑名单' ? 'red' : l.type === '购买资产' ? 'green' : 'blue')}</td><td>${escapeHtml(l.content)}</td><td>${escapeHtml(l.operator)}</td></tr>`).join('') : `<tr><td colspan="4">${emptyState('暂无操作日志', '档案操作后将在此留下记录。', 'clipboard', true)}</td></tr>`}</tbody></table></div></div>`;
+}
 
 function renderClientDetailPage() {
   const c = CLIENTS.find(x => x.id === uiState.clientDetailId);
@@ -11888,123 +12673,44 @@ function renderClientDetailPage() {
   const groups = cdGroups(c);
   const assets = cdAssets(c);
   const sessions = cdSessions(c);
+  const purchases = cdPurchaseRecords(c);
   const projectGroups = cdProjectGroups(c);
   let activeProject = projectGroups.find(g => g.project === uiState.clientProjectTab) || projectGroups[0] || null;
   if (activeProject) uiState.clientProjectTab = activeProject.project;
   const canView = cdCanViewRecords();
-  const fam = FAMILY_ARCHIVES[cdPhoneDigits(c.phone)] || { members: [] };
+  const famMembers = clientFamilyMembers(c);
+  const mainArchive = clientMainArchive(c);
+  const familyText = c.familyRole === '主档案' ? (c.familyRelation || '本人') : c.familyRole === '子档案' ? (c.familyRelation || '成员') : '—';
   const info = [
-    ['姓名', c.name], ['手机号', c.phone], ['性别', c.gender], ['年龄', c.age + ' 岁'],
-    ['档案编号', c.id], ['到店类型', c.status], ['来源', c.source]
+    ['档案编号', c.archiveNo], ['小程序账号', c.phone || c.archiveNo + '（档案号）'],
+    ['手机号', c.phone || '未留手机号'], ['性别 / 年龄', c.gender + ' · ' + c.age + ' 岁'],
+    ['建档日期', String(c.createdAt || c.first).slice(0, 10)], ['创建类型', c.createType || '—'],
+    ['渠道来源', c.channel || '—'], ['家庭关系', c.familyRole ? c.familyRole + ' · ' + familyText : '—']
   ];
-  const totalLeft = assets.reduce((n, a) => n + assetAvailable(a), 0);
+  const tabs = [['basic','基本信息'],['assets','资产信息'],['consult','咨询信息'],['groups','团体信息'],['logs','操作日志']];
+  let tab = uiState.clientDetailTab || 'basic';
+  if (!tabs.some(t => t[0] === tab)) tab = 'basic';
+  const body = tab === 'assets' ? cdAssetsTab(c, assets, purchases)
+    : tab === 'consult' ? cdConsultTab(c, projectGroups, activeProject, canView, sessions)
+    : tab === 'groups' ? cdGroupsTab(c, groups)
+    : tab === 'logs' ? cdLogsTab(c)
+    : cdBasicTab(c, info, famMembers, mainArchive);
   return `<div class="page page-enter client-detail-page">
     <div class="ga-back" data-action="client-back">${icon('arrow-left', 13)} 返回来访者列表</div>
     <div class="client-detail-hero">
       ${avatar(c.name, { size:'xl', tone:clientTone(c.name) })}
       <div class="cdh-main">
-        <div class="cdh-name">${escapeHtml(c.name)} ${c.status === '初诊' ? '<span class="badge clay">初诊</span>' : '<span class="badge green">复诊</span>'}</div>
-        <div class="cdh-sub">${c.id} · 建档于 ${c.first} · 累计 ${c.sessions} 次咨询</div>
+        <div class="cdh-name">${escapeHtml(c.name)} ${c.familyRole === '主档案' ? '<span class="badge green">主档案</span>' : c.familyRole === '子档案' ? '<span class="badge blue">子档案</span>' : ''}</div>
+        <div class="cdh-sub">${c.archiveNo} · 建档于 ${String(c.createdAt || c.first).slice(0, 10)} · 累计 ${c.sessions} 次咨询</div>
         <div class="tag-list mt-8">${c.tags.map(t => tag(t, 'green')).join('')}</div>
+        ${!c.phone ? `<div class="stat-note" style="margin-top:8px">${icon('info', 11)} 未成年档案使用档案号登录小程序：<b>${c.archiveNo}</b></div>` : ''}
       </div>
-      <div class="cdh-actions">
-        <button class="btn btn-primary" data-action="client-create-appointment" data-id="${c.id}">${icon('plus', 14)} 创建预约</button>
-      </div>
+      <div class="cdh-actions"><button class="btn btn-primary" data-action="client-create-appointment" data-id="${c.id}">${icon('plus', 14)} 创建预约</button></div>
     </div>
-
-    <div class="client-detail-grid">
-      <div class="card">
-        <div class="card-head bordered"><div class="card-title">基本信息</div><span class="badge green">${c.status}</span></div>
-        <div class="cd-info-grid">
-          ${info.map(([k, v]) => `<div class="cd-field"><span>${k}</span><b>${escapeHtml(String(v))}</b></div>`).join('')}
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-head bordered"><div class="card-title">家庭档案</div><span class="small muted">${fam.members.length} 位成员</span></div>
-        <div class="card-body" style="padding:8px 18px 14px">
-          ${fam.members.length ? fam.members.map(m => `<div class="list-row"><span class="li-ico">${icon('users', 15)}</span><div class="li-main"><div class="li-title">${escapeHtml(m.name)} <span class="badge">${escapeHtml(m.relation)}</span></div><div class="li-sub">${escapeHtml(m.phone)}</div></div></div>`).join('') : `<div class="cd-empty">暂无关联家庭成员</div>`}
-        </div>
-      </div>
+    <div class="ap-biz-bar cd-detail-tabs">
+      ${tabs.map(([k, l]) => `<div class="ap-biz-tab ${tab === k ? 'active' : ''}" data-action="client-detail-tab" data-tab="${k}">${l}</div>`).join('')}
     </div>
-
-    ${groups.length ? `<div class="card mt-16">
-      <div class="card-head bordered"><div><div class="card-title">团体信息</div><div class="card-sub">该来访者参与的团体活动</div></div><span class="badge blue">${groups.length} 个团体</span></div>
-      <div class="card-body" style="padding:8px 18px 14px">
-        ${groups.map(g => `<div class="list-row">
-          <span class="li-ico">${icon('users', 15)}</span>
-          <div class="li-main"><div class="li-title">${escapeHtml(g.name)} <span class="badge ${g.type === 'enterprise' ? 'blue' : 'green'}">${cdGroupTypeText(g)}</span></div><div class="li-sub">${escapeHtml(g.direction)} · 带团 ${escapeHtml(g.teacher)}${g.enterprise ? ' · ' + escapeHtml(g.enterprise) : ''}</div></div>
-          ${badge(g.status)}
-        </div>`).join('')}
-      </div>
-    </div>` : ''}
-
-    <div class="card mt-16">
-      <div class="card-head bordered"><div><div class="card-title">资产信息</div><div class="card-sub">累计消费、账户余额与项目资产</div></div></div>
-      <div class="card-body" style="padding:0">
-        <div class="cd-asset-summary">
-          <div class="cd-asset-stat"><div class="l">累计消费</div><div class="v">${fmtMoney(c.ltv)}</div><div class="s">共 ${c.sessions} 次咨询</div></div>
-          <div class="cd-asset-stat"><div class="l">账户余额</div><div class="v">${fmtMoney(c.balance)}</div><div class="s">可用于后续服务</div></div>
-          <div class="cd-asset-stat"><div class="l">资产项目</div><div class="v">${assets.length}<small>项</small></div><div class="s">剩余 ${totalLeft} 次</div></div>
-        </div>
-        <div class="table-wrap">
-          <table class="table cd-asset-table">
-            <thead><tr><th>项目名称</th><th>开单人</th><th>开单金额</th><th>总次数</th><th>已核销</th><th>待服务</th><th>可用</th><th>状态</th><th>开单时间</th></tr></thead>
-            <tbody>${assets.length ? assets.map(a => `<tr>
-              <td><b style="color:var(--ink)">${escapeHtml(a.project)}</b></td>
-              <td>${escapeHtml(a.opener)}</td>
-              <td class="num">${fmtMoney(a.amount)}</td>
-              <td>${a.total} 次</td>
-              <td>${a.used || 0} 次</td>
-              <td>${a.reserved || 0} 次</td>
-              <td><span class="badge ${assetAvailable(a) > 0 ? 'green' : ''}">${assetAvailable(a)} 次</span></td>
-              <td>${badge(assetStateText(a), assetStateText(a) === '可用' ? 'green' : assetStateText(a) === '待服务' ? 'amber' : '')}</td>
-              <td>${a.openedAt}</td>
-            </tr>`).join('') : `<tr><td colspan="9"><div class="cd-empty">暂无项目资产</div></td></tr>`}</tbody>
-          </table>
-        </div>
-        <div class="stat-note" style="margin:0 16px 14px">${icon('info', 12)} 资产状态：可用＝未被预约；待服务＝已被预约占用、尚未完成核销；已完成＝全部次数核销完毕。可用次数 = 总次数 − 已核销 − 待服务。</div>
-      </div>
-    </div>
-
-    <div class="card mt-16">
-      <div class="card-head bordered"><div><div class="card-title">咨询信息</div><div class="card-sub">按咨询项目分别查看 · 共 ${sessions.length} 次咨询</div></div><span class="badge ${canView ? 'green' : 'amber'}">${canView ? '已授权查看' : '无查看权限'}</span></div>
-      <div class="ap-biz-bar cd-project-tabs">
-        ${projectGroups.map(g => `<div class="ap-biz-tab ${activeProject && activeProject.project === g.project ? 'active' : ''}" data-action="client-project-tab" data-project="${escapeHtml(g.project)}">${escapeHtml(g.project)}</div>`).join('')}
-      </div>
-      <div class="card-body" style="padding:14px 18px">
-        <div class="cd-perm">${icon('lock', 13)}<div>咨询记录属于高敏数据。当前账号：${escapeHtml(CURRENT_USER.role)}${canView ? ' · 已通过权限校验' : ' · 无查看权限'}。查看完整记录将写入审计日志。</div></div>
-        ${activeProject ? (() => {
-          const g = activeProject;
-          const signed = !!g.consent && !!g.consent.signedAt;
-          return `<section class="cd-project-block">
-            <div class="cd-project-head">
-              <div class="cd-project-title"><span class="cd-project-name">${escapeHtml(g.project)}</span>${badge(g.status, signed ? 'green' : 'amber')}</div>
-              <div class="cd-project-meta">${signed ? '知情同意书签署于 ' + escapeHtml(g.consent.signedAt) : '尚未签署知情同意书'}${g.available > 0 ? ' · 资产可用 ' + g.available + ' 次' : ''} · ${g.sessions.length} 次咨询${g.counselors.length ? ' · ' + escapeHtml(g.counselors.join('、')) : ''}</div>
-              <div class="cd-project-actions">${signed
-                ? `<button class="link-btn" data-action="client-consent-view" data-project="${escapeHtml(g.project)}">查看同意书</button>`
-                : `<button class="btn btn-sm" data-action="client-consent-sign" data-project="${escapeHtml(g.project)}">${icon('file-text', 12)} 签署同意书</button>`}</div>
-            </div>
-            <div class="cd-project-consent ${signed ? 'signed' : 'unsigned'}">
-              ${icon('file-text', 13)}
-              <span>${signed ? '知情同意书已签署 · 版本 ' + escapeHtml(CONSENT_TEMPLATE.version) : '该项目尚未签署知情同意书，签署后方可开始咨询服务'}</span>
-              ${signed ? `<span class="cd-project-consent-date">签署于 ${escapeHtml(g.consent.signedAt)}</span>` : ''}
-            </div>
-            ${g.sessions.length ? `<div class="cd-consult-scroll">
-              <table class="table cd-consult-table">
-                <thead><tr><th style="width:118px">时间</th><th style="width:86px">咨询师</th><th style="width:180px">预约备注</th><th style="width:120px">咨询目的</th><th>咨询记录</th></tr></thead>
-                <tbody>${g.sessions.map(s => `<tr>
-                  <td><div class="cd-time">${s.date}</div><div class="dim">${s.time}</div></td>
-                  <td>${escapeHtml(s.counselor)}</td>
-                  <td><span class="cd-note">${escapeHtml(s.note)}</span></td>
-                  <td><span class="cd-purpose">${escapeHtml(s.purpose)}</span></td>
-                  <td>${canView ? `<div class="cd-record-excerpt">${escapeHtml(s.record.length > 46 ? s.record.slice(0, 46) + '…' : s.record)}</div><button class="link-btn cd-record-link" data-action="client-record-view" data-idx="${s._idx}">查看完整记录</button>` : `<span class="badge amber">受保护</span>`}</td>
-                </tr>`).join('')}</tbody>
-              </table>
-            </div>` : `<div class="cd-project-empty">该项目暂无咨询记录</div>`}
-          </section>`;
-        })() : `<div class="cd-project-empty">暂无咨询项目</div>`}
-      </div>
-    </div>
+    <div class="cd-tab-body">${body}</div>
   </div>`;
 }
 
@@ -15307,68 +16013,94 @@ function saveRoom(id) {
 /* ============================================================
    咨询师业绩
    ============================================================ */
-function perfRows() {
-  return COUNSELORS.map(c => Object.assign({}, c, COUNSELOR_PERF[c.name] || {
-    sessions:0, hours:0, revenue:0, refund:0, newClients:0, rebook:0, trend:[0,0,0,0,0,0,0]
-  })).sort((a, b) => b.revenue - a.revenue);
+function perfMonth() { return APP.today.slice(0, 7); }
+function perfNewVisitCount(counselor) {
+  return CLIENTS.filter(c => c.counselor === counselor && String(c.first || '').slice(0, 7) === perfMonth()).length;
+}
+function perfUnitText(n) { return Number.isInteger(n) ? String(n) : Number(n).toFixed(1); }
+function perfRows(tab) {
+  const mode = tab === 'enterprise' ? 'enterprise' : 'normal';
+  return COUNSELORS.map(c => {
+    if (mode === 'enterprise') {
+      const p = COUNSELOR_ENTERPRISE_PERF[c.name] || { sessions:0, hours:0, revenue:0, refund:0, enterprises:0, trend:[0,0,0,0,0,0,0] };
+      return Object.assign({}, c, {
+        units:p.sessions, newVisits:0,
+        enterpriseSessions:p.sessions, enterprises:p.enterprises,
+        hours:p.hours, revenue:p.revenue, refund:p.refund, trend:p.trend
+      });
+    }
+    const p = COUNSELOR_PERF[c.name] || { individualSessions:0, familySessions:0, groupSessions:0, hours:0, revenue:0, refund:0, trend:[0,0,0,0,0,0,0] };
+    return Object.assign({}, c, {
+      units:(p.individualSessions || 0) + (p.familySessions || 0) * 1.5 + (p.groupSessions || 0),
+      newVisits:perfNewVisitCount(c.name),
+      individualSessions:p.individualSessions || 0, familySessions:p.familySessions || 0, groupSessions:p.groupSessions || 0,
+      hours:p.hours, revenue:p.revenue, refund:p.refund, trend:p.trend
+    });
+  }).sort((a, b) => b.revenue - a.revenue);
 }
 
 function renderCounselorPerformancePage() {
-  const rows = perfRows();
+  const tab = uiState.perfTab || 'normal';
+  const isEnterprise = tab === 'enterprise';
+  const rows = perfRows(tab);
   const totalRevenue = rows.reduce((n, r) => n + r.revenue, 0);
-  const totalSessions = rows.reduce((n, r) => n + r.sessions, 0);
   const totalRefund = rows.reduce((n, r) => n + r.refund, 0);
-  const avg = totalSessions ? Math.round(totalRevenue / totalSessions) : 0;
-  const avgRebook = Math.round(rows.reduce((n, r) => n + r.rebook, 0) / Math.max(1, rows.length));
+  const totalUnits = rows.reduce((n, r) => n + r.units, 0);
   return `<div class="page page-enter">
-    ${pageHead('咨询师业绩', '按月查看咨询师的服务量、业绩、退款与复购表现，支撑绩效核算与经营决策。',
-      `<span class="badge green" style="height:32px;display:inline-flex;align-items:center">2026 年 11 月</span>
+    ${pageHead('咨询师业绩', '', `<span class="badge green" style="height:32px;display:inline-flex;align-items:center">2026 年 11 月</span>
        <button class="btn btn-sm" data-action="toast" data-msg="已导出咨询师业绩报表">${icon('download', 14)} 导出业绩</button>`)}
-        <div class="card">
-      <div class="card-head bordered"><div><div class="card-title">业绩排行</div><div class="card-sub">按本月业绩金额从高到低 · 退款 ${fmtMoney(totalRefund)}</div></div><span class="badge">${rows.length} 位咨询师</span></div>
+    <div class="ap-biz-bar" style="margin-bottom:14px">
+      <div class="ap-biz-tab ${!isEnterprise ? 'active' : ''}" data-action="perf-tab" data-tab="normal">普通咨询</div>
+      <div class="ap-biz-tab ${isEnterprise ? 'active' : ''}" data-action="perf-tab" data-tab="enterprise">企业咨询</div>
+    </div>
+    <div class="card">
+      <div class="card-head bordered"><div><div class="card-title">${isEnterprise ? '企业咨询业绩排行' : '普通咨询业绩排行'}</div><div class="card-sub">${isEnterprise ? '企业 EAP 团辅单列统计 · 一次活动计 1 节' : '个体 1 节 / 家庭 1.5 节 / 团体 1 节 · 按完成咨询统计'} · 退款 ${fmtMoney(totalRefund)}</div></div><span class="badge">${rows.length} 位咨询师</span></div>
       <div class="table-wrap">
         <table class="table perf-table">
-          <thead><tr><th>排名</th><th>咨询师</th><th>本月咨询</th><th>服务时长</th><th>业绩金额</th><th>退款</th><th>净业绩</th><th>新增来访</th><th>复购率</th><th style="width:90px">操作</th></tr></thead>
+          <thead><tr><th>排名</th><th>咨询师</th><th>咨询节数</th>${isEnterprise ? '<th>服务场次</th><th>服务企业</th>' : '<th>个体咨询</th><th>家庭咨询</th><th>团体咨询</th><th>新增来访</th>'}<th>业绩金额</th><th>退款</th><th>净业绩</th><th style="width:90px">操作</th></tr></thead>
           <tbody>
             ${rows.map((r, i) => `<tr>
               <td><span class="perf-rank ${i < 3 ? 'top' : ''}">${i + 1}</span></td>
               <td><div class="client-cell">${avatar(r.name, { tone:r.tone })}<div class="cc-main"><div class="cc-name">${r.name}</div><div class="cc-sub">${r.title}</div></div></div></td>
-              <td><b>${r.sessions}</b> <span class="small muted">节</span></td>
-              <td>${r.hours.toFixed(1)} 小时</td>
+              <td><b>${perfUnitText(r.units)}</b> <span class="small muted">节</span></td>
+              ${isEnterprise ? `<td><b>${r.enterpriseSessions}</b> <span class="small muted">场</span></td><td>${r.enterprises} 家</td>` : `<td><b>${r.individualSessions}</b> <span class="small muted">次</span></td><td><b>${r.familySessions}</b> <span class="small muted">次</span></td><td><b>${r.groupSessions}</b> <span class="small muted">次</span></td><td><b>${r.newVisits}</b> <span class="small muted">人</span></td>`}
               <td class="num">${fmtMoney(r.revenue)}</td>
               <td class="num" style="color:${r.refund ? 'var(--clay)' : 'var(--muted)'}">${r.refund ? fmtMoney(r.refund) : '—'}</td>
               <td class="num"><b style="color:var(--brand-strong)">${fmtMoney(r.revenue - r.refund)}</b></td>
-              <td>${r.newClients} 人</td>
-              <td><div class="perf-rebook">${progressBar(r.rebook)}<span>${r.rebook}%</span></div></td>
               <td><button class="link-btn" data-action="perf-detail" data-name="${r.name}">明细</button></td>
             </tr>`).join('')}
           </tbody>
         </table>
       </div>
-      <div class="pagination"><span>共 <b style="color:var(--ink)">${rows.length}</b> 位咨询师 · 业绩口径：已完成咨询实收</span><div class="pager"><button disabled>${icon('chevron-left', 13)}</button><button class="active">1</button><button disabled>${icon('chevron-right', 13)}</button></div></div>
-    </div>
-    <div class="grid grid-2 mt-16">
-      <div class="card card-pad"><div class="card-title">业绩构成</div><div class="perf-compose">${rows.map(r => `<div class="perf-compose-row"><span><i style="background:${['#0B7A3A','#6FB92E','#8CC63F','#B9825A','#5B7FA6'][rows.indexOf(r)] || '#ccc'}"></i>${r.name}</span><b>${fmtMoney(r.revenue)}</b><em>${Math.round(r.revenue / Math.max(1, totalRevenue) * 100)}%</em></div>`).join('')}</div></div>
-      <div class="card card-pad"><div class="card-title">绩效提示</div><div class="stat-note" style="margin-top:10px">${icon('info', 12)} 退款金额已从净业绩中扣除；复购率来自近 90 天到访客户中再次预约的比例。</div><div class="row mt-12" style="gap:8px"><span class="badge green">总业绩 ${fmtMoney(totalRevenue)}</span><span class="badge amber">退款 ${fmtMoney(totalRefund)}</span><span class="badge blue">平均客单 ${fmtMoney(avg)}</span></div></div>
+      <div class="stat-note" style="margin:10px 16px 0">${icon('info', 12)} 新增来访口径：当前门店首次预约，且首访时间在统计月份内。</div>
+      <div class="pagination"><span>共 <b style="color:var(--ink)">${rows.length}</b> 位咨询师 · ${isEnterprise ? '企业咨询业绩' : '普通咨询业绩'}：本月咨询 ${perfUnitText(totalUnits)} 节 · 实收 ${fmtMoney(totalRevenue)}</span><div class="pager"><button disabled>${icon('chevron-left', 13)}</button><button class="active">1</button><button disabled>${icon('chevron-right', 13)}</button></div></div>
     </div>
   </div>`;
 }
 
 function openPerfDetail(name) {
+  const tab = uiState.perfTab || 'normal';
+  const isEnterprise = tab === 'enterprise';
   const c = COUNSELORS.find(x => x.name === name);
-  const p = COUNSELOR_PERF[name];
+  const p = perfRows(tab).find(x => x.name === name);
   if (!c || !p) return;
   const max = Math.max(...p.trend, 1);
-  const recent = APPOINTMENTS.filter(a => a.counselor === name).sort((a, b) => parseMin(a.start) - parseMin(b.start)).slice(0, 4);
+  const recent = isEnterprise
+    ? GROUP_SESSIONS.filter(g => g.leader === name && (g.type === '企业员工' || g.enterprise)).slice(0, 4)
+    : APPOINTMENTS.filter(a => a.counselor === name && a.type !== '团体治疗').sort((a, b) => parseMin(a.start) - parseMin(b.start)).slice(0, 4);
   openModal({
-    title:'咨询师业绩明细',
+    title:isEnterprise ? '企业咨询业绩明细' : '普通咨询业绩明细',
     sub:`${name} · ${c.title} · 2026 年 11 月`,
     size:'wide',
     body:`<div class="profile-hero">${avatar(name, { tone:c.tone, size:'xl' })}<div class="ph-main"><div class="ph-name">${name} ${badge('在岗')} <span class="rating">${icon('star', 12)} ${c.rating}</span></div><div class="ph-sub">${c.title} · 执业 ${c.years} 年 · 擅长 ${c.tags.join(' / ')}</div></div></div>
-      <div class="profile-facts perf-facts"><div class="profile-fact"><div class="l">本月业绩</div><div class="v">${fmtMoney(p.revenue)}</div></div><div class="profile-fact"><div class="l">咨询节数</div><div class="v">${p.sessions} 节</div></div><div class="profile-fact"><div class="l">服务时长</div><div class="v">${p.hours.toFixed(1)} 小时</div></div><div class="profile-fact"><div class="l">复购率</div><div class="v">${p.rebook}%</div></div></div>
+      <div class="profile-facts perf-facts" style="${isEnterprise ? '' : 'grid-template-columns:repeat(3,minmax(0,1fr))'}">
+        <div class="profile-fact"><div class="l">本月业绩</div><div class="v">${fmtMoney(p.revenue)}</div></div>
+        <div class="profile-fact"><div class="l">咨询节数</div><div class="v">${perfUnitText(p.units)} 节</div></div>
+        ${isEnterprise ? `<div class="profile-fact"><div class="l">服务场次</div><div class="v">${p.enterpriseSessions} 场</div></div><div class="profile-fact"><div class="l">服务企业</div><div class="v">${p.enterprises} 家</div></div>` : `<div class="profile-fact"><div class="l">新增来访</div><div class="v">${p.newVisits} 人</div></div><div class="profile-fact"><div class="l">个体咨询完成</div><div class="v">${p.individualSessions} 次</div></div><div class="profile-fact"><div class="l">家庭咨询完成</div><div class="v">${p.familySessions} 次</div></div><div class="profile-fact"><div class="l">团体咨询完成</div><div class="v">${p.groupSessions} 次</div></div>`}
+      </div>
       <div class="card"><div class="card-head bordered"><div class="card-title">近 7 日业绩</div><span class="small muted">合计 ${fmtMoney(p.revenue)}</span></div><div class="card-body"><div class="perf-bars">${p.trend.map((v, i) => `<div class="perf-bar"><i style="height:${Math.max(8, Math.round(v / max * 130))}px"></i><span>${['10/29','10/30','10/31','11/01','11/02','11/03','11/04'][i]}</span><b>${fmtNum(v)}</b></div>`).join('')}</div></div></div>
-      <div class="card mt-16"><div class="card-head bordered"><div class="card-title">近期预约</div><a class="link-btn" href="#/admin/records">全部记录</a></div><div class="card-body" style="padding:6px 20px 12px">${recent.length ? recent.map(a => `<div class="list-row"><span class="li-ico">${icon('calendar', 15)}</span><div class="li-main"><div class="li-title">${escapeHtml(a.client)} · ${a.start}–${a.end} <span class="badge ${a.status === 'done' ? 'green' : a.status === 'wait' ? 'amber' : ''}">${a.status === 'done' ? '已完成' : a.status === 'wait' ? '待开始' : a.status === 'doing' ? '进行中' : '待分配'}</span></div><div class="li-sub">${escapeHtml(a.project || a.service)} · ${escapeHtml(a.room || '待安排房间')}</div></div><b class="small">${fmtMoney(a.amount)}</b></div>`).join('') : '<div class="stat-note">暂无近期预约</div>'}</div></div>
-      <div class="stat-note">${icon('info', 12)} 业绩按已完成咨询的实收金额统计，退款已从净业绩中扣除。</div>`,
+      <div class="card mt-16"><div class="card-head bordered"><div class="card-title">${isEnterprise ? '近期企业活动' : '近期预约'}</div><a class="link-btn" href="${isEnterprise ? '#/admin/groups' : '#/admin/records'}">全部记录</a></div><div class="card-body" style="padding:6px 20px 12px">${recent.length ? (isEnterprise ? recent.map(g => `<div class="list-row"><span class="li-ico">${icon('users', 15)}</span><div class="li-main"><div class="li-title">${escapeHtml(g.name)} <span class="badge green">${escapeHtml(g.enterprise || '企业活动')}</span></div><div class="li-sub">${g.date} ${g.start}–${g.end} · ${escapeHtml(g.room || '待安排')} · ${g.enrolled} 人</div></div></div>`).join('') : recent.map(a => `<div class="list-row"><span class="li-ico">${icon('calendar', 15)}</span><div class="li-main"><div class="li-title">${escapeHtml(a.client)} · ${a.start}–${a.end} <span class="badge ${a.status === 'done' ? 'green' : a.status === 'wait' ? 'amber' : ''}">${a.status === 'done' ? '已完成' : a.status === 'wait' ? '待开始' : a.status === 'doing' ? '进行中' : '待分配'}</span></div><div class="li-sub">${escapeHtml(a.project || a.service)} · ${escapeHtml(a.room || '待安排房间')}</div></div><b class="small">${fmtMoney(a.amount)}</b></div>`).join('')) : '<div class="stat-note">暂无近期记录</div>'}</div></div>
+      <div class="stat-note">${icon('info', 12)} ${isEnterprise ? '企业 EAP 团辅单独计入企业咨询；一次活动计 1 节。' : '个体咨询 1 节、家庭咨询 1.5 节、团体活动 1 节；以上为完成咨询统计。'}</div>`,
     footer:`<button class="btn btn-primary" data-action="close-modal">关闭</button>`
   });
 }
@@ -16604,6 +17336,7 @@ function renderShell(app, route) {
 
   let pageLabel = PAGE_LABELS[route] || '';
   if (route === 'admin/clients' && uiState.clientDetailId) pageLabel = '来访者档案';
+  if (route === 'admin/counselors' && uiState.coachDetailId) pageLabel = '咨询师档案';
   if (route === 'admin/consults' && uiState.consultRecordId) pageLabel = '咨询记录详情';
   if (route === 'admin/projects') {
     if (uiState.serviceEditMode) pageLabel = uiState.serviceDetailId === 'new' ? '新建服务项目' : '编辑服务项目';
@@ -16846,6 +17579,10 @@ document.addEventListener('click', function (e) {
     case 'new-service': startServiceEditor('new'); break;
     case 'service-edit': startServiceEditor(id); break;
     case 'service-editor-save': saveServiceEditor(); break;
+    case 'svc-counselor-toggle': toggleServiceCounselorDropdown(); break;
+    case 'svc-counselor-done': closeServiceCounselorDropdown(); updateServiceCounselorSummary(); break;
+    case 'svc-counselor-all': setAllServiceCounselors(true); break;
+    case 'svc-counselor-clear': setAllServiceCounselors(false); break;
     case 'service-editor-cancel': {
       const wasNew = uiState.serviceDetailId === 'new';
       uiState.serviceEditMode = false;
@@ -16883,6 +17620,7 @@ document.addEventListener('click', function (e) {
     case 'inventory-in': openInventoryIn(el.dataset.product || '', el.dataset.spec || ''); break;
     case 'inventory-in-save': saveInventoryIn(); break;
     case 'finance-tab': uiState.financeTab = el.dataset.tab; go('admin/finance'); break;
+    case 'perf-tab': uiState.perfTab = el.dataset.tab; go('admin/counselor-performance'); break;
     case 'finance-date-reset': uiState.financeStart = '2026-11-01'; uiState.financeEnd = '2026-11-30'; go('admin/finance'); break;
     case 'supervision-publish': openSupervisionPublish(); break;
     case 'supervision-publish-save': saveSupervisionPublish(); break;
@@ -16939,8 +17677,13 @@ document.addEventListener('click', function (e) {
     case 'new-client': openNewClient(); break;
     case 'save-client': closeModal(); toast('来访档案已创建'); break;
     case 'client-detail': openClientDetail(id); break;
-    case 'clients-tab': uiState.clientsTab = el.dataset.tab; handleRoute(); break;
+    case 'client-detail-tab': uiState.clientDetailTab = el.dataset.tab; go('admin/clients'); break;
+    case 'client-asset-tab': uiState.clientAssetTab = el.dataset.tab; go('admin/clients'); break;
+    case 'client-asset-book': clientAssetBook(el.dataset.asset); break;
+    case 'client-asset-book-confirm': confirmClientAssetBook(el.dataset.asset); break;
     case 'coach-detail': openCoachDetail(id); break;
+    case 'coach-detail-back': closeCoachDetail(); break;
+    case 'coach-detail-tab': uiState.coachDetailTab = el.dataset.tab; go('admin/counselors'); break;
     case 'stats-tab': uiState.statsTab = el.dataset.tab; handleRoute(); break;
 
     /* 平台 */
@@ -17239,6 +17982,12 @@ document.addEventListener('change', function (e) {
   if (t.id === 'financeStart') { uiState.financeStart = t.value; go('admin/finance'); }
   if (t.id === 'financeEnd') { uiState.financeEnd = t.value; go('admin/finance'); }
   if (t.id === 'settlementMonth') { uiState.settlementMonth = t.value; go('admin/settlements'); }
+});
+
+/* 关闭自定义下拉 */
+document.addEventListener('click', function (e) {
+  if (e.target.closest('.ms-dropdown')) return;
+  document.querySelectorAll('.ms-dropdown.open').forEach(x => x.classList.remove('open'));
 });
 
 /* ---------- 键盘 ---------- */
