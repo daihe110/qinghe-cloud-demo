@@ -3085,6 +3085,99 @@ button.nav-item{width:100%}
 .ga-verify-detail .ga-verify-table th:nth-child(6){width:100px}
 .ga-verify-detail .ga-v-members span{font-size:8px;padding:2px 5px}
 
+/* 查看逻辑：页面内入口 + 浅色逻辑页 */
+.page-logic-entry{display:flex;justify-content:flex-end;margin:0 0 10px}
+.page-logic-btn{display:inline-flex;align-items:center;gap:5px;height:28px;padding:0 10px;border:1px solid var(--brand-line);border-radius:7px;background:var(--surface);color:var(--brand-strong);font-size:10px;cursor:pointer;box-shadow:0 1px 2px rgba(5,61,32,.04)}
+.page-logic-btn:hover{background:var(--brand-tint);border-color:var(--brand);}
+.page-logic-btn .ico{flex:none}
+.logic-page{background:#FBFAF4;color:#25372B;min-height:calc(100vh - 120px);padding:24px 28px 28px;border:1px solid #E8E2D2;border-radius:14px;font-family:var(--font-sans)}
+.logic-back{display:inline-flex;align-items:center;gap:5px;border:0;background:transparent;color:#7A8477;font-size:10px;cursor:pointer;margin-bottom:12px;padding:0}
+.logic-back:hover{color:#2F6D42}
+.logic-hero{padding:4px 2px 18px;border-bottom:1px solid #E8E2D2}
+.logic-kicker{font-size:9px;letter-spacing:.18em;color:#5B925F;font-weight:600}
+.logic-hero h1{font-family:var(--font-serif);font-size:29px;font-weight:600;margin:8px 0 8px;color:#173D25;line-height:1.25}
+.logic-hero p{max-width:880px;font-size:11.5px;line-height:1.9;color:#5E6B60;margin:0}
+.logic-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.logic-tags span{font-size:8.5px;padding:3px 8px;border-radius:4px;background:#EFF6E9;border:1px solid #D8E7CE;color:#3E7048}
+.logic-tags .logic-route{background:#F6F2E8;border-color:#E8E1CF;color:#8A846F;font-family:var(--font-mono,monospace)}
+.logic-layout{display:grid;grid-template-columns:minmax(0,1fr) 278px;gap:20px;margin-top:20px}
+.logic-main{min-width:0}
+.logic-block{background:#FFFEF9;border:1px solid #EAE4D5;border-radius:11px;padding:16px 18px 18px;margin-bottom:14px;box-shadow:0 8px 20px -20px rgba(38,58,44,.25)}
+.logic-block-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:13px}
+.logic-block-head h2{font-size:13.5px;font-weight:600;color:#213E2B;margin:0}
+.logic-block-head span{font-size:7.5px;letter-spacing:.14em;color:#88A487}
+.logic-flow{display:flex;flex-direction:column;gap:0}
+.logic-step{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;position:relative;padding-bottom:14px}
+.logic-step:not(:last-child)::before{content:"";position:absolute;left:14px;top:28px;bottom:-2px;width:1px;background:#E5EBDD}
+.logic-step-no{width:28px;height:28px;border-radius:8px;background:#F1F6EA;border:1px solid #DCE8D2;color:#4C7E50;display:flex;align-items:center;justify-content:center;font-family:var(--font-mono,monospace);font-size:9px;z-index:1}
+.logic-step-body b{display:block;font-size:10.5px;color:#253E2C;font-weight:600;margin-top:4px}
+.logic-step-body p{font-size:10px;line-height:1.75;color:#657166;margin:3px 0 0}
+.logic-data-flow{display:flex;flex-direction:column;gap:6px}
+.logic-data-row{display:grid;grid-template-columns:1fr 15px 1.25fr 15px .9fr 15px 1fr;gap:3px;align-items:center;padding:8px 10px;border-radius:7px;background:#F8F6ED;border:1px solid #EEE8D9;font-size:9px;color:#687368}
+.logic-data-row b{color:#34503C;font-weight:600}
+.logic-data-row em{font-style:normal;color:#3C7A4B;font-weight:500}
+.logic-data-row .ico{color:#A9BBA0}
+.logic-rules{margin:0;padding-left:17px;display:flex;flex-direction:column;gap:7px}
+.logic-rules li{font-size:10px;line-height:1.75;color:#59665A;padding-left:2px}
+.logic-rules li::marker{color:#7EAA80}
+.logic-aside{display:flex;flex-direction:column;gap:11px}
+.logic-side-block{background:#FFFEF9;border:1px solid #EAE4D5;border-radius:10px;padding:13px 14px}
+.logic-side-title{font-size:9px;letter-spacing:.08em;color:#6E936E;margin-bottom:8px;font-weight:600}
+.logic-chip-wrap{display:flex;flex-wrap:wrap;gap:5px}
+.logic-chip{font-size:8.5px;padding:3px 7px;border-radius:4px;background:#F3F8EE;border:1px solid #DFEBD4;color:#426E4B}
+.logic-chip.status{background:#FAF7EC;border-color:#EBE3CF;color:#7C7257}
+.logic-related{display:flex;flex-direction:column;gap:3px}
+.logic-related-link{display:flex;align-items:center;justify-content:space-between;padding:7px 8px;border-radius:6px;color:#385A41;text-decoration:none;font-size:9.5px;background:#F8F7EF}
+.logic-related-link:hover{background:#EFF6E8;color:#1F512E}
+.logic-muted{font-size:9px;color:#8B9487}
+.logic-foot{margin-top:8px;padding-top:11px;border-top:1px solid #EBE5D6;font-size:8.5px;color:#9A9F92}
+.logic-foot code{font-family:var(--font-mono,monospace);color:#7A8875}
+@media (max-width:900px){.logic-page{padding:18px}.logic-layout{grid-template-columns:1fr}.logic-aside{order:0}.logic-hero h1{font-size:24px}.logic-data-row{grid-template-columns:1fr}.logic-data-row .ico{display:none}.logic-data-row span,.logic-data-row b,.logic-data-row em{padding:2px 0}}
+
+/* 逻辑页：关键字段来源 */
+.logic-fields{display:flex;flex-direction:column;gap:0;border:1px solid #EEE8D9;border-radius:8px;overflow:hidden}
+.logic-field-row{display:grid;grid-template-columns:150px minmax(0,1.1fr) minmax(0,1.5fr) minmax(0,.9fr);gap:0;border-bottom:1px solid #EEE8D9;background:#FFFDF8}
+.logic-field-row:last-child{border-bottom:none}
+.logic-field-name{padding:10px 12px;background:#F8F6ED;border-right:1px solid #EEE8D9;display:flex;align-items:center}
+.logic-field-name b{font-size:9.5px;color:#2E5438;font-weight:600;line-height:1.5}
+.logic-field-desc{padding:10px 12px;font-size:9px;line-height:1.65;color:#5D6A5E;border-right:1px solid #F1ECDF}
+.logic-field-source{padding:10px 12px;font-size:9px;line-height:1.65;color:#3A5C42;border-right:1px solid #F1ECDF;background:#FCFBF4}
+.logic-field-timing{padding:10px 12px;font-size:9px;line-height:1.65;color:#7A836F}
+.logic-field-source em,.logic-field-timing em{display:block;font-style:normal;font-size:7.5px;letter-spacing:.05em;color:#9AAA93;margin-bottom:3px}
+@media (max-width:900px){.logic-field-row{grid-template-columns:1fr}.logic-field-name,.logic-field-desc,.logic-field-source{border-right:none;border-bottom:1px solid #F1ECDF}.logic-field-name{padding-bottom:4px}.logic-field-desc{padding-top:4px}}
+
+/* 逻辑页作为简版 PRD */
+.logic-tags .logic-version{background:#173D25;border-color:#173D25;color:#F2F8E8;font-weight:600;letter-spacing:.03em}
+.logic-doc-meta{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:16px;border:1px solid #E8E2D2;border-radius:8px;overflow:hidden;background:#FFFDF8}
+.logic-doc-meta > div{padding:9px 12px;border-right:1px solid #EEE8D9}
+.logic-doc-meta > div:last-child{border-right:none}
+.logic-doc-meta span{display:block;font-size:7.5px;color:#96A08F;letter-spacing:.03em}
+.logic-doc-meta b{display:block;margin-top:3px;font-size:9.5px;color:#36533E;font-weight:600}
+.logic-acceptance{margin:0;padding-left:17px;display:flex;flex-direction:column;gap:6px}
+.logic-acceptance li{font-size:10px;line-height:1.7;color:#59665A;padding-left:2px}
+.logic-acceptance li::marker{color:#5F9B69}
+.logic-changelog .logic-block-head{margin-bottom:10px}
+.logic-version-table{border:1px solid #EEE8D9;border-radius:8px;overflow:hidden}
+.logic-version-row{display:grid;grid-template-columns:62px 92px 76px minmax(0,1fr);align-items:center;border-bottom:1px solid #EEE8D9}
+.logic-version-row:last-child{border-bottom:none}
+.logic-version-row.head{background:#F8F6ED;font-size:8px;color:#8B9588;letter-spacing:.04em}
+.logic-version-row > *{padding:8px 10px;text-align:left;margin:0}
+.logic-version-row b{font-size:9px;color:#244B30;font-weight:600}
+.logic-version-row > span{font-size:8.5px;color:#7B8678}
+.logic-version-row em{font-style:normal;font-size:8px;color:#8A6B3F;background:#FBF3E3;border:1px solid #EFE1C8;border-radius:4px;padding:2px 5px;justify-self:start;margin-left:10px}
+.logic-version-row em.base{color:#6E7C6A;background:#F3F2E9;border-color:#E6E2D2}
+.logic-version-row p{font-size:9px;line-height:1.65;color:#5B675C}
+.logic-version-policy{margin-top:9px;padding:8px 10px;border-radius:6px;background:#F7F5EC;border:1px dashed #E3DCC8;font-size:8.5px;line-height:1.7;color:#8A846F}
+@media (max-width:900px){.logic-doc-meta{grid-template-columns:1fr 1fr}.logic-doc-meta > div:nth-child(2n){border-right:none}.logic-version-row{grid-template-columns:52px 78px 64px minmax(0,1fr)}.logic-version-row p{font-size:8.5px}}
+
+/* 待完善标记：督导活动 */
+.pending-banner{display:flex;align-items:flex-start;gap:9px;padding:10px 13px;margin-bottom:12px;border:1px solid #E9D9BA;border-radius:9px;background:#FBF5E8;color:#7A5B2D}
+.pending-tag{flex:none;font-size:8px;font-weight:600;padding:3px 7px;border-radius:4px;background:#F2DFB8;border:1px solid #E4CDA0;color:#7D5A28}
+.pending-banner b{display:block;font-size:10px;font-weight:600;color:#6E4E20;margin-bottom:2px}
+.pending-banner span:not(.pending-tag){display:block;font-size:9px;line-height:1.65;color:#8B7047}
+.logic-pending-banner{display:flex;align-items:center;gap:8px;margin-top:14px;padding:9px 11px;border:1px solid #E9D9BA;border-radius:7px;background:#FBF5E8;font-size:9px;color:#7A5B2D;line-height:1.6}
+.logic-pending-banner span{flex:none;font-size:8px;font-weight:600;padding:2px 6px;border-radius:4px;background:#F2DFB8;border:1px solid #E4CDA0;color:#7D5A28}
+
 /* ============================================================
    服务市场 / 服务商品 / 订单 / 履约工单
    ============================================================ */
@@ -6887,6 +6980,7 @@ const uiState = {
   clientDetailTab: 'basic',
   coachDetailId: null,
   coachDetailTab: 'fee',
+  logicFrom: 'admin/dashboard',
   clientAssetTab: 'projects',
   miniPatient: 'home',
   miniCoach: 'work',
@@ -8725,17 +8819,23 @@ function supervisionSignups(activityId) {
 function supervisionFeeText(a) {
   return a.fee > 0 ? fmtMoney(a.fee) : '免费';
 }
+function supervisionPendingBanner() {
+  return `<div class="pending-banner"><span class="pending-tag">待完善</span><div><b>督导活动功能待完善</b><span>当前为演示版本，后续将重新补充完整业务流程、权限规则和数据口径。</span></div></div>`;
+}
+
 function renderSupervisionPage() {
   const services = supervisionServices();
   const activity = supervisionActive() || SUPERVISION_ACTIVITIES.slice().sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt)))[0];
   if (!services.length) {
     return `<div class="page page-enter">
+      ${supervisionPendingBanner()}
       ${pageHead('督导活动', '', `<button class="btn btn-sm" data-action="toast" data-msg="请先在服务项目中新建咨询督导项目">${icon('plus', 14)} 发布督导活动</button>`)}
       <div class="card">${emptyState('请先设置咨询督导项目', '督导活动需要关联服务项目中的「咨询督导」项目，设置后才能发布活动。', 'award', true)}</div>
     </div>`;
   }
   if (!activity) {
     return `<div class="page page-enter">
+      ${supervisionPendingBanner()}
       ${pageHead('督导活动', '', `<button class="btn btn-primary btn-sm" data-action="supervision-publish">${icon('plus', 14)} 发布督导活动</button>`)}
       <div class="card">${emptyState('暂无督导活动', '发布一次督导活动，本门店咨询师和外部咨询师均可报名。', 'award', true)}</div>
     </div>`;
@@ -8747,6 +8847,7 @@ function renderSupervisionPage() {
   const canEnd = activity.status === '已开始';
   const svc = SERVICES.find(x => x.id === activity.serviceId);
   return `<div class="page page-enter">
+    ${supervisionPendingBanner()}
     ${pageHead('督导活动', '', `${canSignup ? `<button class="btn btn-primary btn-sm" data-action="supervision-signup" data-id="${activity.id}">${icon('user-plus', 14)} 报名</button><button class="btn btn-sm" data-action="supervision-start" data-id="${activity.id}">${icon('play', 14)} 开始督导</button>` : canEnd ? `<button class="btn btn-primary btn-sm" data-action="supervision-end" data-id="${activity.id}">${icon('check', 14)} 结束督导</button>` : `<button class="btn btn-primary btn-sm" data-action="supervision-publish">${icon('plus', 14)} 发布督导活动</button>`}`)}
     <div class="card">
       <div class="card-head bordered"><div><div class="card-title">${escapeHtml(activity.title)}</div><div class="card-sub">单次督导 · 报名结束后线下开展，不支持一次发布多场</div></div>${badge(activity.status, activity.status === '报名中' ? 'green' : activity.status === '已开始' ? 'amber' : '')}</div>
@@ -17120,6 +17221,602 @@ function coachSheet() {
 }
 
 /* ============================================================
+   页面功能逻辑说明
+   ============================================================ */
+const LOGIC_PAGES = {
+  'admin/dashboard': {
+    title:'概览', summary:'机构管理员进入系统后的经营总览，聚合今日预约、待处理事项、排班与经营数据，作为日常工作的统一入口。',
+    roles:['机构管理员','前台'],
+    steps:[['进入概览','刷新页面默认进入概览，一级菜单全部收起。'],['读取今日预约','按日期聚合预约看板，展示今日咨询安排。'],['处理待办','对待确认、退款、核销等事项进入对应业务页面处理。'],['查看经营数据','跳转数据统计或财务页面查看经营结果。']],
+    data:[['预约数据','按当前日期聚合','今日咨询安排','概览时间轴'],['待办任务','按角色与状态汇总','待办中心','待处理卡片'],['排班数据','读取咨询师班次','今日排班咨询师','人员状态']],
+    rules:['概览只做聚合与入口，不直接修改业务数据。','今日安排按预约时间排序，默认显示当前时段附近。','待办数量与各业务页面保持一致，处理后自动减少。'],
+    entities:['预约','排班','待办'], statuses:['待开始','进行中','已完成'], related:[['预约看板','admin/board'],['数据统计','admin/stats'],['财务管理','admin/finance']]
+  },
+  'admin/checkout': {
+    title:'收银台', summary:'门店前台为到店客户完成服务项目和零售商品的统一收银，支持服务资产抵扣、零售发货开关与多种支付方式。',
+    roles:['前台','机构管理员'],
+    steps:[['选择客户','通过姓名或手机号定位客户档案。'],['添加项目','从服务项目或零售商品中加入购物车，选择规格与数量。'],['确认结算','选择资产抵扣或生成待支付订单，零售商品设置是否发货。'],['完成收款','生成主订单与子订单，完成支付后同步资产、核销、库存与财务数据。']],
+    data:[['收银明细','按服务/零售拆分并计算金额','主订单+子订单','订单管理/财务统计'],['档案资产','优先抵扣可用次数','核销记录','待核销资产'],['零售购买','扣减商品规格库存','库存流水','销售出库记录']],
+    rules:['服务项目与零售商品合并主订单、拆分不同业务子订单。','不选择资产时生成待支付订单，选择资产时生成核销记录。','零售商品未选择发货时按现场自提/已收货处理。','支付完成后按业务类型分别同步资产、库存或督导报名。'],
+    entities:['订单','子订单','资产','库存'], statuses:['待支付','已支付','已退款'], related:[['订单管理','admin/orders'],['库存管理','admin/inventory'],['核销记录','admin/verifications']]
+  },
+  'admin/board': {
+    title:'预约看板', summary:'按日期、咨询师和房间查看时段资源，支持从看板直接新建预约、分配咨询师与房间，并校验档案资产。',
+    roles:['前台','机构管理员'],
+    steps:[['选择日期与资源','切换日期、咨询师、房间查看可预约时段。'],['新建预约','填写客户、项目、咨询师与时间；项目可预约咨询师由服务项目配置决定。'],['校验资产','系统查询客户档案，自动带出初诊/复诊与可用项目资产。'],['保存预约','选择资产则占用资产并生成核销单；不使用资产则生成待支付订单。']],
+    data:[['预约时间','占用咨询师与房间时段','预约记录','看板卡片'],['客户档案','按手机号匹配历史与资产','客户档案','来访类型/可用资产'],['服务项目','读取可预约咨询师范围','咨询师选择项','预约归属']],
+    rules:['只有服务项目配置的可预约咨询师才能被选择。','同一咨询师同一时段不可重复预约。','编辑预约不会重复占用资产；取消预约会释放资产和关联单据。','家庭档案可选择资产使用人，预约记录实际使用人。'],
+    entities:['预约','咨询师','房间','资产'], statuses:['待开始','进行中','已完成','已取消'], related:[['预约记录','admin/records'],['服务项目','admin/projects'],['来访档案','admin/clients']]
+  },
+  'admin/records': {
+    title:'预约记录', summary:'查询全部个人、家庭与团体预约记录，查看预约详情、收款状态、到店状态与家庭档案完整性。',
+    roles:['前台','机构管理员'],
+    steps:[['筛选记录','按日期、咨询师、状态、到店或支付状态筛选。'],['打开详情','查看客户、项目、咨询师、房间与金额信息。'],['处理收款','待支付预约进入收银台完成收款。'],['补全档案','家庭咨询预约可补全家庭成员档案。']],
+    data:[['预约','按条件过滤','预约列表','记录明细'],['支付','读取订单/资产抵扣结果','收款状态','预约支付状态'],['家庭档案','读取关联成员','家庭关系','档案完整性']],
+    rules:['预约记录保留历史，不因资源释放而删除。','收款、取消、改期操作写回预约与订单。','初诊/复诊只在这里展示，不进入来访档案列表。'],
+    entities:['预约','订单','家庭档案'], statuses:['待开始','进行中','已完成','已取消'], related:[['预约看板','admin/board'],['来访档案','admin/clients']]
+  },
+  'admin/schedule': {
+    title:'排班管理', summary:'按咨询师维护月度班次，支持上午、下午、晚上、全天与休息，供预约看板和咨询师工作台读取。',
+    roles:['机构管理员','前台'],
+    steps:[['选择月份','切换排班月份查看咨询师班次。'],['编辑班次','按日期为咨询师设置班次。'],['保存排班','写入排班数据并同步到可用预约资源。'],['联动预约','预约看板按班次提示可约时间。']],
+    data:[['咨询师','读取档案与状态','排班表','可约时段'],['班次规则','按日期写入班次','排班数据','工作台班次展示']],
+    rules:['休息班次不进入可预约时段。','已经存在预约的时段需先处理预约再调整。','排班只影响后续预约，不改历史预约。'],
+    entities:['排班','咨询师'], statuses:['上午','下午','晚上','全天','休息'], related:[['预约看板','admin/board'],['咨询师列表','admin/counselors']]
+  },
+  'admin/rooms': {
+    title:'房间管理', summary:'维护咨询室与团体室的楼层、用途、状态和容量，停用房间不再进入预约资源。',
+    roles:['机构管理员','前台'],
+    steps:[['查看房间','按楼层和用途筛选房间。'],['新增/编辑房间','维护名称、楼层、用途、状态与容量。'],['停用房间','停用后从新建预约房间选择中移除。'],['保留历史','历史预约仍保留原房间记录。']],
+    data:[['房间信息','按条件筛选/编辑','房间主数据','房间列表'],['房间状态','停用过滤','可用房间池','预约房间选择']],
+    rules:['房间名称不可重复。','停用房间不删除历史预约记录。','房间容量用于团体活动与排期校验。'],
+    entities:['房间','预约','团体排期'], statuses:['启用','停用','维护中'], related:[['预约看板','admin/board'],['排班管理','admin/schedule']]
+  },
+  'admin/consults': {
+    title:'咨询记录', summary:'管理咨询师填写的咨询记录与跨咨询师访问权限。记录正文对非归属咨询师脱敏，需客户在小程序确认后临时开放。',
+    roles:['机构管理员','前台','咨询师'],
+    steps:[['选择身份查看','管理员可切换演示咨询师身份；只显示/编辑本人记录。'],['查看记录','当前记录优先展示，历史记录按时间轴排列；非本人记录正文脱敏。'],['发起授权申请','咨询师申请查看其他咨询师记录，提交到客户小程序。'],['客户确认','客户同意后生成 1 天有效授权，仅开放申请中的记录。'],['到期收回','授权过期自动恢复脱敏。']],
+    data:[['咨询记录','按客户/项目/咨询师归档','咨询记录','脱敏或完整正文'],['授权申请','提交客户小程序确认','授权记录','1 天临时访问'],['核销完成','同步生成咨询记录与结算基础数据','核销记录','已核销状态']],
+    rules:['只有本人咨询师可填写和修改记录。','跨咨询师查看必须走客户授权流程，默认 1 天。','前台默认无正文查看权限。','授权只覆盖申请中的记录，不改变其他记录权限。'],
+    entities:['咨询记录','授权申请','客户','核销'], statuses:['待填写','已填写','待客户确认','已通过','已拒绝'], related:[['核销记录','admin/verifications'],['来访档案','admin/clients'],['督导活动','admin/supervision']]
+  },
+  'admin/supervision': {
+    title:'督导活动', pending:true, summary:'（功能待完善）面向本门店与外部咨询师的单次督导活动：发布、报名、生成督导订单、开始与结束。活动必须关联服务项目中的咨询督导项目。',
+    roles:['机构管理员','前台'],
+    steps:[['配置督导项目','先在服务项目中设置咨询督导项目。'],['发布活动','设置单次活动的时间、地点、收费与人数；同一时间只允许一个未结束活动。'],['咨询师报名','内部选择本门店咨询师，外部填写姓名/手机/机构；重复与人数校验。'],['生成督导订单','收费报名生成督导订单；免费报名直接成功。'],['开始与结束','报名结束后线下开始，督导开始后可结束活动，结束后可发布下一场单次活动。']],
+    data:[['督导项目','服务项目读取','活动配置','关联项目'],['报名','支付/免费确认','报名名单','督导订单/已报名'],['督导订单','进入订单与财务','订单数据','财务管理交易统计']],
+    rules:['活动只支持单次，不支持一次发布多场。','同一时间只能有一个未结束的督导活动。','本门店和外部咨询师都可报名。','收费报名必须生成督导订单并可收款。'],
+    entities:['督导活动','报名','督导订单','服务项目'], statuses:['报名中','已开始','已结束','待支付','已报名'], related:[['服务项目','admin/projects'],['订单管理','admin/orders'],['财务管理','admin/finance']]
+  },
+  'admin/counselors': {
+    title:'咨询师列表', summary:'咨询师档案与执业状态入口，点击进入独立咨询师档案页，查看服务项目结算设置与近期评价。',
+    roles:['机构管理员'],
+    steps:[['浏览咨询师','查看在岗状态、标签、负荷与今日预约。'],['进入档案','打开独立详情页，不再使用抽屉。'],['配置结算','在服务项目结算设置中为已开通项目设置固定金额或比例。'],['查看评价','切换评价 Tab 查看星级、项目、时间与内容。']],
+    data:[['咨询师档案','读取执业信息与统计','咨询师主数据','列表与详情'],['服务项目','读取可预约服务项目','结算配置','固定/比例结算'],['客户评价','按咨询师汇总','评价信息','评价 Tab']],
+    rules:['固定金额不能超过项目价格。','比例范围为 0–100%。','结算规则保存后影响后续核销结算。'],
+    entities:['咨询师','服务项目','结算配置','评价'], statuses:['在岗','休息'], related:[['业绩信息','admin/counselor-performance'],['咨询师结算','admin/settlements'],['服务项目','admin/projects']]
+  },
+  'admin/counselor-performance': {
+    title:'业绩信息', summary:'按普通咨询与企业咨询分开统计咨询师业绩：普通咨询含个体、家庭、团体；企业咨询统计 EAP 团辅。',
+    roles:['机构管理员'],
+    steps:[['选择 Tab','默认普通咨询，可切换企业咨询。'],['统计节数','个体 1 节、家庭 1.5 节、团体 1 节加权。'],['统计来访','一次咨询记一次来访，新增来访按门店首次预约统计。'],['查看明细','进入咨询师明细，看三类咨询完成次数与近期记录。']],
+    data:[['预约/团体排期','按咨询师和月份汇总','业绩统计','节数/来访/新增来访'],['企业 EAP 活动','单独归类','企业咨询业绩','企业 Tab'],['退款','从净业绩扣除','业绩金额','净业绩']],
+    rules:['普通咨询与企业咨询不能混算。','家庭咨询按 1.5 节计。','复购率、业绩构成与绩效提示已移除。','新增来访以当前门店首次预约为准。'],
+    entities:['咨询师','预约','团体活动','订单'], statuses:['普通咨询','企业咨询'], related:[['咨询师列表','admin/counselors'],['咨询记录','admin/consults']]
+  },
+  'admin/groups': {
+    title:'团体活动', summary:'团体活动的完整闭环：活动发布、报名、测评、分组、每期记录与核销计划。',
+    roles:['机构管理员','前台'],
+    steps:[['发布活动','配置头图、基本信息、带队老师与活动介绍；头图和富文本用于小程序展示。'],['报名与测评','来访者报名后记录支付状态，完成测评后标记已通过。'],['建立小组','创建小组并设置活动时间，将测评通过者拉入小组。'],['按期记录','每期记录完成状态与出席情况。'],['核销计划','按活动价格÷期数计算单价，按小组期数展示预计核销时间、来访者与金额。']],
+    data:[['活动','发布/编辑富文本与头图','团体活动','列表/详情/小程序预览'],['报名测评','支付与测评状态流转','报名名单','可入组人员'],['小组排期','按期排期与完成记录','核销计划','已核销/预计核销'],['未入组','已支付且测评通过但未入组','未核销金额','总未核销金额卡片']],
+    rules:['未入组不计入预计核销，全部期数计入未核销。','入组后按已完成期数计算已核销，其余为预计核销。','全部小组活动完成后状态转为已核销。','核销计划按小组维度查看，不平铺所有小组。'],
+    entities:['团体活动','报名','测评','小组','核销计划'], statuses:['报名中','进行中','已结束','待入组','预计核销','已核销'], related:[['核销计划入口','admin/groups'],['交易统计','admin/finance'],['来访档案','admin/clients']]
+  },
+  'admin/eap': {
+    title:'企业EAP管理', summary:'企业客户、合同、服务与团辅活动的运营管理，串联企业合同、员工服务与结算。',
+    roles:['机构管理员','企业运营'],
+    steps:[['维护企业','建立企业客户与联系人。'],['维护合同','设置服务内容、合同金额与结算方式。'],['配置 EAP 服务','关联企业可使用的咨询/团辅服务。'],['执行与结算','活动执行后进入企业服务与财务结算。']],
+    data:[['企业','客户信息与合同','企业档案','合同列表'],['EAP服务','服务配置','企业服务','员工可用服务'],['团辅活动','活动执行','履约结果','企业结算']],
+    rules:['企业服务与个人服务分开管理。','合同结算与单次订单分开记录。'],
+    entities:['企业','合同','EAP服务','活动'], statuses:['进行中','已到期','筹备中','已完成'], related:[['企业服务','admin/eap-services'],['团体活动','admin/groups']]
+  },
+  'admin/eap-services': {
+    title:'企业服务', summary:'企业 EAP 服务项目与订单的管理入口，区分服务配置、企业采购与履约结果。',
+    roles:['机构管理员','企业运营'],
+    steps:[['配置服务','设置企业可采购的服务项目。'],['企业下单','企业选择服务并生成企业服务订单。'],['履约','按合同或订单开展咨询/团辅。'],['结算','履约完成后进入财务结算。']],
+    data:[['企业服务','配置','服务目录','企业可购'],['企业订单','采购','订单','履约单'],['履约','执行','履约结果','财务结算']],
+    rules:['企业订单与普通商城订单分开标识。','企业服务按合同/企业结算，不走个人资产。'],
+    entities:['企业','服务','订单','履约'], statuses:['待开始','进行中','已完成'], related:[['企业EAP管理','admin/eap'],['交易统计','admin/finance']]
+  },
+  'admin/projects': {
+    title:'服务项目', summary:'维护心理咨询、家庭、团体、督导等服务项目及商城展示；可预约咨询师决定项目在预约中的可选咨询师范围。',
+    roles:['机构管理员'],
+    steps:[['新建/编辑项目','维护名称、分类、形式、时长、价格与状态。'],['配置可预约咨询师','通过下拉多选选择允许预约该项目的咨询师。'],['配置商城展示','上传头图、介绍图、简介、用户须知与富文本知情同意书。'],['保存生效','预约与商城中按项目配置读取。']],
+    data:[['项目信息','基础配置','服务项目','预约/商城'],['可预约咨询师','服务项目 counselorIds','预约选项','咨询师过滤'],['知情同意','按项目独立富文本','同意书版本','客户签署']],
+    rules:['至少配置一位可预约咨询师。','未配置的咨询师不出现在该项目预约选择中。','服务项目可关联督导活动，督导活动发布前必须存在督导类项目。'],
+    entities:['服务项目','咨询师','知情同意'], statuses:['已上架','草稿','已下架'], related:[['预约看板','admin/board'],['零售商品','admin/mall'],['督导活动','admin/supervision']]
+  },
+  'admin/mall': {
+    title:'零售商品', summary:'零售商品的分类、规格、图片与库存入口；商品编辑页维护完整规格并统一保存，库存由库存管理记录出入库。',
+    roles:['机构管理员','商城运营'],
+    steps:[['维护分类','新增/重命名/删除商品分类，分类下有商品时不可删除。'],['新增/编辑商品','设置分类、简介（≤30字）、状态、多规格、图片和富文本用户须知。'],['保存商品','按规格校验价格与库存，计算商品售价和总库存。'],['查看库存','商品规格数量进入库存管理，支付订单自动出库。']],
+    data:[['分类','分类配置','商品分类','筛选/商品关联'],['规格','逐行价格与库存','商品规格','商城展示/库存'],['订单','购买后扣库存','库存流水','销售出库']],
+    rules:['商品分类通过下拉关联，不允许手动输入分类。','商品简介最多 30 字。','用户须知使用富文本。','商品管理页保存后进入商品详情。'],
+    entities:['商品','分类','规格','库存'], statuses:['在售','售罄','下架'], related:[['库存管理','admin/inventory'],['订单管理','admin/orders']]
+  },
+  'admin/inventory': {
+    title:'库存管理', summary:'按商品规格管理实时库存，记录每一次进货和零售订单销售出库，形成可追溯的库存流水。',
+    roles:['机构管理员','仓库'],
+    steps:[['查看库存','按商品规格展示售价、当前库存与库存状态。'],['商品入库','选择规格、数量与备注，增加库存并生成进货记录。'],['订单出库','零售订单支付后自动扣减对应规格库存并生成销售出库记录。'],['查看流水','按进货/销售出库查看变动前后、关联单号与操作人。']],
+    data:[['入库单','增加规格库存','库存主数据','进货记录'],['零售订单','支付后扣减库存','库存主数据','销售出库记录'],['库存流水','记录变动前后','INVENTORY_LOGS','库存审计']],
+    rules:['库存按商品规格维护，商品总库存为规格库存之和。','只有零售订单触发销售出库，服务/督导/团体订单不扣商品库存。','库存不足时不产生负数，按实际数量记录。'],
+    entities:['商品','规格','库存','订单'], statuses:['库存充足','库存偏低','缺货','进货','销售出库'], related:[['零售商品','admin/mall'],['订单管理','admin/orders']]
+  },
+  'admin/orders': {
+    title:'订单管理', summary:'统一管理服务、零售、督导、团体活动的交易与资金；订单只承载下单、支付、退款，业务履约分别由资产/发货/报名等模块承接。',
+    roles:['前台','财务','机构管理员'],
+    steps:[['筛选订单','按主/子订单、用户、商品、类型、状态与支付时间筛选。'],['查看详情','查看订单类型、业务信息与支付状态。'],['收款','待支付订单进入收银台；服务生成资产/核销，零售扣库存，督导同步报名。'],['退款','按子订单退款，保留主订单和其他子订单。']],
+    data:[['购物车/预约','生成主订单+子订单','订单主表/子表','订单列表'],['支付','收款状态回写','订单状态','财务交易统计'],['退款','子订单退款','退款金额','净业绩/财务退款']],
+    rules:['订单类型包含服务、零售、督导、团体。','只保留支付维度状态：待支付、已支付、已取消、已退款、部分退款。','服务订单支付生成资产与核销记录；零售支付出库；督导支付解锁报名。','退款按子订单维度处理。'],
+    entities:['主订单','子订单','支付','退款'], statuses:['待支付','已支付','已取消','已退款','部分退款'], related:[['收银台','admin/checkout'],['发货管理','admin/shipments'],['交易统计','admin/finance']]
+  },
+  'admin/shipments': {
+    title:'发货管理', summary:'零售订单的发货、物流与签收管理；服务/督导/团体订单不进入发货流程。',
+    roles:['前台','仓库'],
+    steps:[['筛选发货单','查看待发货、已发货、已签收、已收货。'],['填写物流','发货时录入承运商与物流单号。'],['签收','客户签收后更新为已签收。'],['现场自提','未开启发货的订单按现场自提/已收货处理。']],
+    data:[['零售订单','支付后进入发货','发货单','待发货'],['物流','承运商/单号','发货记录','已发货/已签收']],
+    rules:['只有零售订单进入发货列表。','发货状态独立于支付状态。','未选择发货的订单不进入待发货。'],
+    entities:['订单','发货单','物流'], statuses:['待发货','已发货','已签收','已收货'], related:[['订单管理','admin/orders'],['零售商品','admin/mall']]
+  },
+  'admin/verifications': {
+    title:'核销记录', summary:'管理服务项目资产的核销，核销完成后同步咨询记录、咨询师结算与财务已核销金额。',
+    roles:['前台','财务','机构管理员'],
+    steps:[['查询核销单','按客户/项目/状态筛选。'],['查看咨询记录','核销记录可查看关联咨询记录；本人/授权范围决定是否可见正文。'],['完成核销','确认核销后扣减资产次数并生成已核销状态。'],['同步结算','按核销项目与咨询师配置生成咨询师结算记录。']],
+    data:[['预约/资产','占用资产','核销单','待核销'],['客户确认','完成核销','资产次数','已核销'],['咨询师配置','读取结算规则','结算记录','财务咨询师结算']],
+    rules:['核销完成后资产次数才正式扣减。','核销记录与咨询记录、咨询师结算联动。','已核销状态写入财务已核销金额。'],
+    entities:['核销单','资产','咨询记录','结算记录'], statuses:['待核销','已核销'], related:[['咨询记录','admin/consults'],['咨询师结算','admin/settlements'],['交易统计','admin/finance']]
+  },
+  'admin/clients': {
+    title:'来访档案', summary:'来访者个人与家庭档案管理，支持档案号登录、家庭关系分组、项目资产、购买记录、咨询信息与操作日志。',
+    roles:['前台','咨询师','机构管理员'],
+    steps:[['搜索档案','姓名/手机号与档案号分开搜索；列表按家庭分组。'],['进入详情','查看基本信息、家庭档案、资产信息、咨询信息、团体信息与操作日志。'],['资产使用','按剩余项目创建预约；家庭档案可选择资产使用人。'],['查看购买','服务项目与零售商品的购买记录在资产信息中展示。']],
+    data:[['CLIENTS','档案主数据','来访档案','列表/详情'],['CLIENT_ASSETS','项目资产与剩余次数','资产信息','预约抵扣'],['订单/核销','购买与核销记录','购买记录/日志','资产与操作历史']],
+    rules:['主档案和子档案共用档案号，子档案追加 -1/-2。','未成年档案可使用档案号登录小程序。','家庭档案成员为独立档案，可按家庭分组展示。','列表不显示初诊/复诊，只在预约记录展示。','账户余额概念已移除。'],
+    entities:['来访者','家庭档案','资产','订单','核销'], statuses:['可用','待服务','已完成'], related:[['黑名单管理','admin/blacklist'],['预约看板','admin/board'],['核销记录','admin/verifications']]
+  },
+  'admin/blacklist': {
+    title:'黑名单管理', summary:'限制高风险用户在小程序端自主预约和服务项目购买；零售商品与门店人工预约不受影响。',
+    roles:['机构管理员','前台'],
+    steps:[['选择来访者','只可从已有来访档案选择或列表行直接拉黑。'],['填写原因','选择频繁取消、恶意破坏、需线下就医或其他并填写说明。'],['加入黑名单','写入黑名单并在小程序预约/服务购买入口拦截。'],['移出黑名单','解除后恢复自主预约与服务购买权限。']],
+    data:[['来访档案','选择客户','CLIENT_BLACKLIST','黑名单记录'],['小程序预约入口','按 clientId/手机号匹配','拦截结果','提示联系门店'],['零售商品入口','不受黑名单限制','可正常购买','零售订单']],
+    rules:['只有黑名单用户被限制小程序自主预约/服务购买。','零售商品购买不受限制。','门店人工预约不受影响。','黑名单按来访者 ID 或手机号匹配。'],
+    entities:['黑名单','来访者','预约','订单'], statuses:['生效中','已移出'], related:[['来访档案','admin/clients']]
+  },
+  'admin/stats': {
+    title:'数据统计', summary:'业务、绩效、客户与财务四类经营数据看板，帮助机构理解预约、咨询师、客户与收入结构。',
+    roles:['机构管理员','财务'],
+    steps:[['选择统计口径','在业务数据、绩效数据、客户数据、财务数据之间切换。'],['读取口径数据','按预约、订单、客户、咨询师聚合。'],['查看趋势','查看趋势图、构成与排行。'],['导出','导出报表用于经营复盘。']],
+    data:[['预约/订单','按日期聚合','统计口径','趋势与结构'],['客户','客户分层与消费','客户数据','客户经营'],['财务','收入/退款','财务口径','财务数据']],
+    rules:['统计口径与业务页面使用同一数据源。','数据统计不做业务写入。','财务口径与交易统计保持一致性。'],
+    entities:['预约','订单','客户','咨询师'], statuses:['业务数据','绩效数据','客户数据','财务数据'], related:[['财务管理','admin/finance'],['业绩信息','admin/counselor-performance']]
+  },
+  'admin/finance': {
+    title:'交易统计', summary:'按交易时间筛选门店应收、实收、待核销、已核销、已退款金额，并按业务类型查看订单明细。',
+    roles:['财务','机构管理员'],
+    steps:[['选择时间范围','默认当前月，可调整交易时间。'],['读取金额卡片','计算门店应收、实收、待核销、已核销、已退款。'],['切换业务 Tab','服务、督导、零售、团体活动、退款订单分别查看。'],['查看明细','按交易时间、订单、客户、项目、金额、核销与状态查看。']],
+    data:[['订单/子订单','按交易时间过滤','交易统计','金额卡片'],['支付/退款','计算实收与退款','财务口径','退款金额'],['核销字段','服务/团体订单汇总','核销口径','待核销/已核销']],
+    rules:['应收不含已取消订单；实收按支付减退款。','退款订单 Tab 汇总有退款金额或退款状态的订单。','督导、团体订单纳入交易统计。','时间筛选同时作用于卡片和业务明细。'],
+    entities:['订单','支付','退款','核销'], statuses:['服务订单','督导订单','零售订单','团体活动订单','退款订单'], related:[['订单管理','admin/orders'],['咨询师结算','admin/settlements']]
+  },
+  'admin/settlements': {
+    title:'咨询师结算', summary:'按年-月汇总咨询师结算金额，查看每位咨询师的结算明细，由财务审核并确认打款。',
+    roles:['财务','机构管理员'],
+    steps:[['选择月份','按年-月查看当月结算总额。'],['按咨询师汇总','展示结算笔数、总金额、待审核、已审核、已打款。'],['查看明细','打开某咨询师当月结算记录与规则。'],['审核/打款','财务审核通过后确认打款，记录打款渠道。']],
+    data:[['核销记录','按核销时间归属月份','结算记录','月度汇总'],['咨询师配置','读取固定/比例规则','结算金额','明细'],['财务操作','审核/打款','结算状态','打款记录']],
+    rules:['结算按核销时间归属月份。','固定金额不超过项目价格，比例用项目售价计算。','审核后进入已审核，打款后进入已打款。'],
+    entities:['结算记录','咨询师','核销','打款'], statuses:['待审核','已审核','已打款'], related:[['核销记录','admin/verifications'],['交易统计','admin/finance']]
+  },
+  'admin/accounts': { title:'帐号管理', summary:'员工账号、部门、角色与状态管理，支持重置密码与筛选。', roles:['机构管理员'], steps:[['筛选账号','按部门、角色、状态筛选。'],['新增/编辑','维护员工账号与角色。'],['重置密码','对指定账号执行密码重置。'],['停用','停用账号限制登录。']], data:[['员工','账号信息','账号表','列表'],['角色','角色绑定','权限','账号权限']], rules:['账号与员工档案关联。','停用账号不可登录。','重置密码需管理员操作。'], entities:['账号','员工','角色'], statuses:['启用','停用'], related:[['角色管理','admin/roles'],['部门管理','admin/departments']] },
+  'admin/roles': { title:'角色管理', summary:'配置机构内角色与权限范围，支撑账号权限分配。', roles:['机构管理员'], steps:[['查看角色','查看系统角色与成员数量。'],['配置权限','按功能模块勾选权限。'],['保存角色','保存后账号按角色继承权限。']], data:[['角色','权限配置','角色表','权限'],['账号','角色绑定','账号权限','功能访问']], rules:['系统角色不可删除。','权限按模块控制访问。'], entities:['角色','账号','权限'], statuses:['系统角色','自定义角色'], related:[['帐号管理','admin/accounts'],['部门管理','admin/departments']] },
+  'admin/departments': { title:'部门管理', summary:'维护机构组织架构与部门成员，供账号、排班与业绩归属使用。', roles:['机构管理员'], steps:[['查看部门','查看部门层级与人数。'],['新增/编辑','维护部门名称与负责人。'],['关联员工','员工归属部门影响账号列表。']], data:[['部门','组织架构','部门表','员工归属'],['员工','部门关联','组织树','账号筛选']], rules:['部门删除前需转移员工。','部门层级影响组织展示。'], entities:['部门','员工'], statuses:['启用','停用'], related:[['帐号管理','admin/accounts']] },
+  'admin/settings': { title:'基础配置', summary:'机构基础信息、预约规则、通知与业务参数配置。', roles:['机构管理员'], steps:[['维护机构信息','机构名称、地址、联系方式。'],['配置业务参数','预约规则、通知与展示配置。'],['保存配置','配置写入后影响前台展示和业务规则。']], data:[['机构信息','基础配置','机构设置','前台/小程序'],['业务规则','参数配置','系统配置','预约/通知']], rules:['配置变更影响所有前台业务。','关键配置需管理员权限。'], entities:['机构','配置'], statuses:['已保存'], related:[['小程序配置','admin/mini-config']] },
+  'admin/mini-config': { title:'小程序配置', summary:'配置患者端与咨询师端小程序的页面内容、模块开关和展示顺序。', roles:['机构管理员'], steps:[['选择端','切换患者端/咨询师端配置。'],['配置页面','维护首页模块、展示顺序与开关。'],['保存发布','保存后小程序预览同步。']], data:[['小程序页面','模块配置','页面配置','双端预览'],['服务/活动','读取业务数据','展示模块','用户端']], rules:['配置只影响展示，不改变业务数据。','双端配置相互独立。'], entities:['小程序页面','模块','服务'], statuses:['启用','停用'], related:[['小程序预览','mini'],['服务项目','admin/projects']] },
+  'admin/market': { title:'服务市场', summary:'机构采购平台服务商品的市场，查看服务详情并提交服务订单。', roles:['机构管理员'], steps:[['浏览服务','按分类查看平台服务。'],['查看详情','查看服务内容、价格与履约说明。'],['提交订单','选择服务并生成服务订单。'],['履约跟踪','平台/服务团队履约后进入验收核销。']], data:[['平台服务','浏览/选择','服务订单','机构服务订单'],['履约单','服务执行','履约结果','验收核销']], rules:['服务市场订单属于平台服务，不进入门店零售订单。','履约完成后才可验收。'], entities:['平台服务','服务订单','履约'], statuses:['待支付','待履约','已完成'], related:[['我的服务订单','admin/service-orders'],['平台服务','admin/market']] },
+  'admin/service-orders': { title:'我的服务订单', summary:'查看机构采购的平台服务订单与履约进度，支持支付、验收和售后。', roles:['机构管理员'], steps:[['查看订单','按状态查看平台服务订单。'],['支付','支付服务订单。'],['查看履约','查看平台服务团队履约进度。'],['验收','履约完成后验收核销。']], data:[['服务订单','支付/履约','订单状态','验收'],['履约单','服务执行','履约结果','完成']], rules:['服务订单状态与履约单状态分开。','验收后订单完成。'], entities:['服务订单','履约'], statuses:['待支付','待履约','已验收'], related:[['服务市场','admin/market'],['平台履约单','platform/fulfillments']] },
+  'platform/overview': { title:'平台概览', summary:'平台运营总览，聚合入驻机构、服务商品、履约与收入数据。', roles:['平台运营'], steps:[['查看总览','读取机构、商品、履约与收入指标。'],['进入业务','跳转机构管理、服务商品或履约单。'],['异常处理','处理待审核与待分派履约。']], data:[['机构/商品/履约','聚合统计','平台概览','运营指标']], rules:['平台视角跨机构展示。','运营操作写入审计日志。'], entities:['机构','服务商品','履约'], statuses:['正常','异常'], related:[['机构管理','platform/orgs'],['服务履约单','platform/fulfillments']] },
+  'platform/orgs': { title:'机构管理', summary:'平台管理入驻机构、套餐、功能授权与生命周期。', roles:['平台运营'], steps:[['查看机构','按状态/套餐筛选机构。'],['开通机构','设置机构信息、套餐与管理员。'],['功能授权','配置功能模块与灰度能力。'],['续期/停用','管理合同与账号状态。']], data:[['机构','开通/续期','机构主数据','机构列表'],['套餐/功能','功能授权','授权配置','机构可用功能']], rules:['功能授权按套餐与灰度配置。','停用机构影响登录与业务访问。'], entities:['机构','套餐','功能授权'], statuses:['运营中','停用','待开通'], related:[['产品套餐','platform/plans'],['权限与角色','platform/roles']] },
+  'platform/services': { title:'服务商品管理', summary:'平台服务商品的上架、审核、履约配置与价格管理。', roles:['平台运营'], steps:[['创建服务','配置服务内容、价格与履约方式。'],['提交审核','审核通过后上架服务市场。'],['配置履约','关联服务团队与服务流程。'],['管理状态','下架或调整服务。']], data:[['服务商品','创建/审核','服务主数据','服务市场'],['履约配置','关联团队/流程','履约模型','服务订单']], rules:['服务上架前需审核。','下架不影响历史订单履约。'], entities:['服务商品','履约配置'], statuses:['待审核','已上架','已下架'], related:[['服务订单','platform/service-orders'],['服务团队','platform/team']] },
+  'platform/service-orders': { title:'服务商品订单', summary:'平台服务商品订单管理，查看机构采购、支付与履约状态。', roles:['平台运营'], steps:[['查看订单','按机构、服务、状态筛选。'],['确认支付','查看支付状态。'],['生成履约','订单支付后生成履约单。'],['跟踪','跟踪履约完成与验收。']], data:[['服务订单','支付','订单','履约单'],['机构','采购方信息','机构订单','对账']], rules:['服务订单支付后才生成履约。','平台订单与机构门店订单分开。'], entities:['服务订单','履约','机构'], statuses:['待支付','待履约','已完成'], related:[['服务履约单','platform/fulfillments']] },
+  'platform/fulfillments': { title:'服务履约单', summary:'平台服务团队履约过程管理：分派、执行、凭证审核与机构验收。', roles:['平台运营','服务人员'], steps:[['查看履约单','按状态与团队筛选。'],['分派服务人员','将履约单分派给服务团队。'],['上传凭证','服务人员执行并上传凭证。'],['审核与验收','平台审核凭证，机构验收核销。']], data:[['服务订单','支付后生成','履约单','待分派'],['服务人员','接单/执行','履约记录','待审核'],['凭证','审核','验收结果','订单完成']], rules:['履约状态与订单状态分离。','凭证审核通过才可验收。','服务人员只能处理分配给自己的履约单。'], entities:['履约单','服务订单','服务人员','凭证'], statuses:['待分派','进行中','待审核','已验收'], related:[['服务商品订单','platform/service-orders'],['服务团队','platform/team']] },
+  'platform/team': { title:'服务团队', summary:'平台服务人员的团队、技能与履约能力管理。', roles:['平台运营'], steps:[['查看团队','按部门/技能查看服务人员。'],['维护人员','维护角色、技能与状态。'],['分配履约','将人员加入服务团队。'],['评估','查看履约数量与质量。']], data:[['服务人员','档案/技能','团队成员','履约分配'],['履约单','履约数据','绩效','评估']], rules:['服务人员需绑定团队才可接单。','停用人员不再接收新履约。'], entities:['服务人员','团队','履约'], statuses:['在岗','停用'], related:[['服务履约单','platform/fulfillments']] },
+  'platform/plans': { title:'产品套餐', summary:'平台 SaaS 套餐与功能包配置，控制机构可购买的能力。', roles:['平台运营'], steps:[['维护套餐','配置套餐名称、价格、周期与包含功能。'],['功能包','管理可单独售卖的功能模块。'],['机构绑定','机构开通时选择套餐。']], data:[['套餐','配置','套餐','机构订阅'],['功能','功能包','功能授权','机构可用']], rules:['套餐影响机构功能授权。','已购买套餐不因下架立即失效。'], entities:['套餐','功能包','机构'], statuses:['在售','下架'], related:[['机构管理','platform/orgs']] },
+  'platform/roles': { title:'权限与角色', summary:'平台内部角色、权限与审计范围配置。', roles:['平台管理员'], steps:[['查看角色','查看平台角色与成员。'],['配置权限','按模块配置权限。'],['绑定成员','为平台员工分配角色。']], data:[['角色','权限配置','角色','平台账号'],['平台员工','角色绑定','权限','功能访问']], rules:['超级管理员拥有全部权限。','权限变更记录审计日志。'], entities:['角色','平台账号','权限'], statuses:['系统角色','自定义'], related:[['平台审计','platform/audit']] },
+  'platform/site': { title:'官网配置', summary:'平台官网栏目、内容与 SEO 配置，用于对外展示。', roles:['平台运营'], steps:[['配置栏目','维护官网导航与栏目。'],['编辑内容','编辑页面文案与图片。'],['发布','发布后官网展示。']], data:[['栏目','配置','官网配置','站点'],['内容','编辑/发布','页面内容','官网']], rules:['内容发布前需审核。','官网与小程序内容独立。'], entities:['官网栏目','页面内容'], statuses:['草稿','已发布'], related:[['平台概览','platform/overview']] },
+  'platform/my-tasks': { title:'我的工单', summary:'服务人员处理分配给自己的履约工单，执行服务并上传凭证。', roles:['服务人员'], steps:[['查看工单','查看分配给本人的履约工单。'],['接单/执行','开始服务并记录过程。'],['上传凭证','上传服务完成凭证。'],['提交审核','平台审核后完成履约。']], data:[['履约单','分配给自己','我的工单','执行'],['凭证','上传','审核','完成']], rules:['只显示分配给自己或可接的工单。','凭证必须上传才能提交审核。'], entities:['履约单','服务人员','凭证'], statuses:['待接单','进行中','待审核','已完成'], related:[['服务履约单','platform/fulfillments']] },
+  'platform/audit': { title:'操作审计', summary:'记录平台与机构的敏感操作，支持按人员、模块、时间检索。', roles:['平台管理员'], steps:[['筛选日志','按人员、模块、时间筛选。'],['查看详情','查看操作前后数据与对象。'],['导出','导出审计记录。']], data:[['操作事件','写入审计','审计日志','查询'],['敏感操作','记录前后值','审计记录','合规']], rules:['审计日志不可修改。','敏感操作必须留痕。'], entities:['审计日志','操作人'], statuses:['成功','失败'], related:[['权限与角色','platform/roles']] },
+  'mini': { title:'小程序端预览', summary:'患者端与咨询师端双端预览：患者可预约/购买/查看资产，咨询师可查看来访与填写咨询记录。',
+    roles:['患者','咨询师'],
+    steps:[['患者预约','选择服务、时间与咨询师；黑名单用户被拦截，服务购买同入口。'],['支付/资产','按服务项目价格结算，已购资产可抵扣。'],['咨询与评价','咨询完成后查看记录、知情同意与评价。'],['咨询师工作台','查看来访、咨询记录，仅本人可填写；跨咨询师需客户授权。'],['零售购买','零售商品不限制黑名单用户。']],
+    data:[['服务/商品','浏览与下单','订单','我的订单'],['咨询记录','本人填写；他人脱敏','授权申请','客户确认'],['资产','剩余次数','预约抵扣','核销']],
+    rules:['患者端与服务端数据互通。','黑名单只限制预约与服务购买，不影响零售。','咨询记录授权默认 1 天。'],
+    entities:['患者','咨询师','预约','订单','咨询记录'], statuses:['待开始','待支付','已支付','已核销'], related:[['来访档案','admin/clients'],['服务项目','admin/projects']] }
+};
+const LOGIC_FIELDS = {
+  'admin/dashboard': [
+    ['今日预约', '当天需要到店或进行的咨询安排数量。', '预约表中 appointmentDate 等于今天的有效预约。', '预约新建/改期/取消后实时变化。'],
+    ['今日实收', '当天实际收到的款项。', '当天已支付订单金额 − 当天退款金额。', '支付或退款完成后更新。'],
+    ['待办数量', '当前需要处理的业务事项总数。', '待确认预约、待收款、退款、待核销等状态计数汇总。', '对应业务状态变化后同步。']
+  ],
+  'admin/checkout': [
+    ['应收金额', '本次收银客户需要支付的总额。', '服务项目/商品明细合计 − 可用资产抵扣金额。', '购物车内容或资产选择变化时重算。'],
+    ['实收金额', '本次实际入账金额。', '按支付方式记录的收款金额；资产抵扣不计入实收。', '确认收款后写入订单。'],
+    ['订单类型', '决定后续履约路径的业务分类。', '由明细中的服务、零售、督导、团体等业务类型决定。', '生成主订单/子订单时确定。'],
+    ['是否发货', '零售商品是否需要进入发货流程。', '收银时零售商品的开关键；服务类订单恒为否。', '生成零售子订单时写入。']
+  ],
+  'admin/board': [
+    ['可预约时段', '某个咨询师/房间当前可被预约的时间。', '排班班次 − 已被有效预约占用的时段。', '排班、预约新建/取消/改期后重算。'],
+    ['可预约咨询师', '当前服务项目允许选择的咨询师。', '服务项目配置的可预约咨询师集合。', '服务项目编辑保存后生效。'],
+    ['来访类型', '区分初诊与复诊。', '该客户是否存在本门店历史已完成预约。', '每次预约时基于档案历史判断。'],
+    ['可用资产', '客户可用于本次预约抵扣的项目次数。', 'CLIENT_ASSETS 中剩余次数大于 0 且项目匹配的资产。', '核销、退款、资产调整后变化。']
+  ],
+  'admin/records': [
+    ['到店状态', '客户是否已到店/服务是否正在进行。', '预约状态与前台到店操作共同决定。', '签到、开始、完成或取消时更新。'],
+    ['收款状态', '该预约对应的资金是否已经结清。', '关联订单的支付状态，或资产抵扣成功记录。', '收款、退款后同步。'],
+    ['家庭档案完整度', '家庭咨询预约所需的家庭成员信息是否齐全。', '主档案关联的子档案数量、关系与必要字段。', '补全家庭成员或修改关系后变化。']
+  ],
+  'admin/schedule': [
+    ['可约时段', '排班班次内仍可被预约的时间段。', '咨询师班次 − 已占用预约。', '排班保存、预约变动后更新。'],
+    ['班次类型', '某天的工作安排分类。', '管理员排班设置：上午、下午、晚上、全天或休息。', '编辑排班时写入。'],
+    ['剩余号源', '某班次还能安排的预约数量。', '班次设计容量 − 该时段已占用预约数量。', '预约新建/取消后更新。']
+  ],
+  'admin/rooms': [
+    ['可用房间', '新建预约或团体排期时可选中的房间。', '房间状态为启用且在当前时段未被占用。', '房间停用、维护或预约占用后重算。'],
+    ['房间状态', '房间当前是否可被业务使用。', '管理员维护的房间主数据状态。', '编辑房间时更新。'],
+    ['历史房间记录', '已完成/已取消预约上保留的房间。', '预约生成时写入的 roomId，不随房间状态变化删除。', '预约创建时固化。']
+  ],
+  'admin/consults': [
+    ['记录可见性', '当前身份能否看到咨询记录正文。', '记录归属咨询师 = 当前咨询师，或存在客户确认的有效授权。', '切换记录、授权通过/过期时判断。'],
+    ['授权有效期', '跨咨询师查看记录的开放截止时间。', '客户确认时间 + 1 天。', '客户同意时生成，到期自动失效。'],
+    ['脱敏状态', '记录正文是否以脱敏形式展示。', '不满足记录可见性时，正文转为脱敏摘要。', '按当前访问权限实时计算。']
+  ],
+  'admin/supervision': [
+    ['活动状态', '督导活动当前处于报名、进行中还是已结束。', '发布后的时间与“开始/结束”操作共同决定。', '开始督导、结束督导时更新。'],
+    ['有效报名人数', '当前可参加督导的人数。', '内部报名 + 外部报名中已支付/免费确认的有效记录；重复报名去重。', '报名、支付、取消后变化。'],
+    ['督导订单金额', '收费督导报名产生的订单金额。', '活动收费 × 有效报名人数（每人一单）。', '报名确认并生成督导订单时写入。']
+  ],
+  'admin/counselors': [
+    ['今日负荷', '咨询师当天已经安排的预约数量。', '当天该咨询师的有效预约计数。', '预约新建/取消后变化。'],
+    ['固定结算金额', '每个项目核销后给咨询师的固定报酬。', '服务项目结算设置中的固定金额，不得高于项目价格。', '保存结算配置后生效。'],
+    ['比例结算金额', '按项目售价比例计算咨询师报酬。', '核销项目售价 × 配置比例。', '核销完成生成结算时计算。']
+  ],
+  'admin/counselor-performance': [
+    ['业绩节数', '咨询师完成的折算节数。', '个体 1 节 + 家庭 1.5 节 + 团体 1 节。', '预约/团体记录完成后汇总。'],
+    ['新增来访', '统计期内首次在本门店预约的客户数。', '客户历史首次有效预约日期落在统计期内。', '新客首次预约后计入。'],
+    ['净业绩', '扣除退款后的业绩金额。', '已核销/已完成业绩金额 − 统计期内退款金额。', '核销完成或退款时更新。']
+  ],
+  'admin/groups': [
+    ['核销单价 / 期', '每位学员每一期团体活动的核销金额。', '团体活动价格 ÷ 总期数。', '活动价格或期数修改后重算。'],
+    ['已核销次数', '某位学员所在小组已经完成的期数。', '该小组 sessions 中 done=true 的期数。', '每期团体记录标记完成时更新。'],
+    ['预计核销金额', '当前小组尚未完成期数对应的预计核销金额。', '核销单价 × 小组实际成员数 × 未完成期数。', '小组排期/成员/完成状态变化后重算。'],
+    ['总未核销金额', '已支付且测评通过但尚未进入任何小组的金额。', '核销单价 × 总期数 × 未入组人数。', '入组、退组或报名状态变化后更新。']
+  ],
+  'admin/eap': [
+    ['合同金额', '企业客户签订的 EAP 合同总金额。', '企业合同录入的合同金额。', '合同新建/变更时写入。'],
+    ['合同服务余额', '合同内还可使用的服务额度。', '合同金额 − 已履约/已结算金额。', '企业服务履约和结算后扣减。'],
+    ['企业服务状态', '企业当前服务是否在执行。', '合同有效期、服务开通状态与履约进度共同判断。', '合同或服务状态变更后更新。']
+  ],
+  'admin/eap-services': [
+    ['服务订单金额', '企业采购某项 EAP 服务的金额。', '企业服务定价 × 采购数量。', '企业下单时写入。'],
+    ['履约进度', '企业服务订单的执行进度。', '已履约服务数量 ÷ 订单服务数量。', '履约记录提交/审核后更新。'],
+    ['结算状态', '企业服务是否完成财务结算。', '履约验收完成 + 财务确认结算。', '验收和结算操作后变化。']
+  ],
+  'admin/projects': [
+    ['可预约咨询师', '该项目在预约时允许选择的咨询师范围。', '服务项目 counselorIds 配置集合。', '编辑服务项目并保存后生效。'],
+    ['商城展示状态', '服务项目是否可在小程序商城购买。', '项目状态为上架且配置了商城展示信息。', '编辑项目/上下架时更新。'],
+    ['知情同意版本', '客户预约/购买该项目时展示的告知文本版本。', '服务项目下独立维护的富文本知情同意书及版本号。', '保存知情同意书时生成新版本。']
+  ],
+  'admin/mall': [
+    ['商品总库存', '商品所有规格库存的汇总。', '各规格库存数量之和。', '规格库存或入库/出库变化后重算。'],
+    ['商品售价', '商品在商城展示的起步价格。', '各规格售价中的最低价（有规格价时）。', '编辑规格价格后更新。'],
+    ['商品状态', '商品是否可被购买。', '管理员设置的在售/下架状态 + 总库存是否为 0。', '编辑状态或库存变化后判断。'],
+    ['销售出库', '零售订单支付后产生的库存扣减记录。', '零售子订单支付成功 → 按规格扣减库存。', '订单支付时写入。']
+  ],
+  'admin/inventory': [
+    ['当前库存', '某商品规格当前的可用数量。', '期初库存 + 累计入库 − 累计销售出库。', '入库、订单支付出库后实时更新。'],
+    ['库存状态', '库存是否充足。', '当前库存与规格预警阈值比较；0 为缺货。', '库存数量变化后重算。'],
+    ['变动前/后数量', '每条库存流水发生前后的库存值。', '流水生成时读取当前库存并写入快照。', '入库/出库时固化。']
+  ],
+  'admin/orders': [
+    ['订单状态', '订单当前资金状态。', '支付成功、退款金额和取消操作共同决定：待支付/已支付/已取消/已退款/部分退款。', '支付、退款、取消时更新。'],
+    ['实收金额', '订单实际收到的金额。', '已支付金额 − 已退款金额。', '支付/退款后更新。'],
+    ['待核销金额', '服务或团体订单中尚未核销的金额。', '已支付金额 − 已核销金额。', '核销完成或退款后减少。'],
+    ['订单类型', '决定订单走资产、发货、报名或履约的业务路径。', '由购买的服务/商品/督导/团体明细决定。', '下单拆单时固化。']
+  ],
+  'admin/shipments': [
+    ['发货状态', '零售订单的物流进度。', '发货操作、物流单号与签收状态决定。', '发货/签收时更新。'],
+    ['物流信息', '承运商与物流单号。', '发货时人工录入。', '发货操作时写入。'],
+    ['是否需要发货', '该订单是否进入发货流程。', '零售商品收银时“是否发货”开关。', '生成零售子订单时固化。']
+  ],
+  'admin/verifications': [
+    ['核销状态', '服务资产是否已经完成核销。', '核销操作完成且资产次数扣减成功。', '完成核销时更新。'],
+    ['已核销金额', '已核销服务对应的确认收入金额。', '核销项目对应订单金额/单次金额。', '核销完成时计入财务。'],
+    ['咨询师结算金额', '本次核销应结算给咨询师的金额。', '服务项目结算配置：固定金额或项目售价 × 比例。', '核销完成生成结算记录时计算。']
+  ],
+  'admin/clients': [
+    ['档案号', '客户在机构内的唯一档案编号，可用于登录。', '新建档案时生成；家庭成员共用主档案号并追加 -1/-2。', '建档/新增家庭成员时生成。'],
+    ['累计消费', '客户在本机构的累计消费金额。', '已支付服务订单 + 零售订单 − 退款金额。', '支付或退款后更新。'],
+    ['未核销项目', '客户已购买但尚未使用的服务资产。', 'CLIENT_ASSETS 中剩余次数大于 0 的项目。', '购买、核销、退款后变化。'],
+    ['家庭关系', '客户与家庭主档案/成员之间的关系。', '建档时选择的主档案与成员关系配置。', '家庭档案维护时更新。']
+  ],
+  'admin/blacklist': [
+    ['黑名单状态', '客户当前是否被限制小程序自主预约与服务购买。', 'CLIENT_BLACKLIST 中存在状态为生效中的记录。', '加入/移出黑名单时更新。'],
+    ['限制范围', '黑名单具体拦截哪些入口。', '预约入口与服务项目购买入口按客户 ID/手机号匹配；零售商品不限制。', '进入对应小程序入口时实时判断。'],
+    ['拉黑原因', '加入黑名单的业务原因。', '管理员选择的预设原因 + 补充说明。', '加入黑名单时写入。']
+  ],
+  'admin/stats': [
+    ['业务数据', '预约与咨询业务量指标。', '预约、咨询记录、团体排期按时间聚合。', '业务数据变化后按日更新。'],
+    ['绩效数据', '咨询师产出与业绩指标。', '业绩节数、新增来访、净业绩等口径汇总。', '与业绩信息页面同源。'],
+    ['财务数据', '收入、退款与核销指标。', '订单支付/退款/核销数据按财务口径聚合。', '与交易统计同源。']
+  ],
+  'admin/finance': [
+    ['门店应收金额', '门店交易口径下应收取的总额。', '有效订单应收金额汇总，不含已取消订单。', '订单生成、取消后更新。'],
+    ['实收金额', '门店实际收到的金额。', '已支付金额 − 退款金额。', '支付或退款后更新。'],
+    ['待核销金额', '服务/团体订单中尚未完成核销的金额。', '已支付金额 − 已核销金额。', '核销完成后减少。'],
+    ['已退款金额', '统计期内退还给客户的金额。', '退款订单的退款金额汇总（按退款时间归属）。', '退款完成后计入。']
+  ],
+  'admin/settlements': [
+    ['结算金额', '咨询师某笔核销对应的应结金额。', '固定金额，或核销项目售价 × 配置比例。', '核销完成生成结算记录时计算。'],
+    ['结算月份', '该笔结算归属的月份。', '按核销完成时间归属年-月。', '核销完成时确定。'],
+    ['打款状态', '结算是否已审核并打款。', '财务审核操作与打款确认操作。', '审核/打款时更新。']
+  ],
+  'admin/accounts': [
+    ['账号状态', '员工账号是否可登录。', '管理员启用/停用操作。', '编辑账号状态时更新。'],
+    ['角色权限', '账号可访问的功能范围。', '账号绑定角色 → 角色权限配置。', '角色或账号绑定变化后生效。'],
+    ['所属部门', '员工归属的组织单元。', '账号编辑时从部门主数据中选择。', '账号或部门调整时更新。']
+  ],
+  'admin/roles': [
+    ['权限范围', '角色可访问的功能模块集合。', '角色权限勾选配置。', '保存角色时写入。'],
+    ['成员数量', '绑定该角色的账号数。', '账号表中角色字段等于当前角色的账号计数。', '账号新增/角色调整后变化。']
+  ],
+  'admin/departments': [
+    ['部门人数', '当前部门下的员工数量。', '账号所属部门等于该部门的计数。', '账号部门调整后更新。'],
+    ['部门负责人', '部门的管理责任人。', '部门编辑时从员工中选择。', '编辑部门时写入。']
+  ],
+  'admin/settings': [
+    ['机构信息', '前台与小程序展示的机构基础资料。', '管理员在基础配置中维护。', '保存配置后全局生效。'],
+    ['业务参数', '预约、通知等规则参数。', '管理员在基础配置中设置。', '保存后影响后续业务。']
+  ],
+  'admin/mini-config': [
+    ['页面模块', '小程序某页面展示的模块及顺序。', '管理员在配置中启用的模块和排序。', '保存发布后生效。'],
+    ['展示内容', '模块中展示的服务/活动数据。', '模块配置 + 对应业务数据（服务项目、团体活动等）。', '业务数据变化后随页面刷新。']
+  ],
+  'admin/market': [
+    ['服务价格', '平台服务商品的销售价格。', '平台服务商品配置价格。', '平台调整价格后同步。'],
+    ['服务订单金额', '机构采购服务的订单金额。', '服务价格 × 购买数量/周期。', '下单时写入。'],
+    ['履约进度', '服务订单的履约完成情况。', '履约单状态与验收结果。', '履约/验收操作后更新。']
+  ],
+  'admin/service-orders': [
+    ['服务订单状态', '机构采购服务订单的资金与履约阶段。', '支付状态 + 履约单状态 + 验收状态。', '支付、履约、验收后更新。'],
+    ['待验收金额', '履约完成但尚未验收的订单金额。', '已支付金额中履约完成且未验收的部分。', '验收后减少。']
+  ],
+  'platform/overview': [
+    ['入驻机构数', '平台当前有效入驻机构数量。', '机构表中状态为运营中的机构计数。', '机构开通/停用后变化。'],
+    ['在途履约单', '尚未完成验收的服务履约单数量。', '履约单状态为待分派/进行中/待审核的计数。', '履约流转后更新。'],
+    ['平台收入', '平台服务商品与SaaS订阅收入。', '服务订单已支付金额 + 套餐订阅金额。', '支付/续费后统计。']
+  ],
+  'platform/orgs': [
+    ['机构状态', '机构是否可正常使用平台。', '开通、停用、到期等平台操作共同决定。', '机构生命周期操作后更新。'],
+    ['可用功能', '机构当前可访问的功能模块。', '套餐功能包 + 单独授权 + 灰度配置。', '套餐或授权变更后生效。'],
+    ['套餐到期时间', '机构当前套餐的有效截止时间。', '开通/续费时写入的订阅周期。', '续费后顺延。']
+  ],
+  'platform/services': [
+    ['服务状态', '服务商品是否可在服务市场上架。', '创建后提交审核，审核通过才上架。', '审核/上下架操作后更新。'],
+    ['服务价格', '服务商品在市场上的售价。', '平台运营配置的服务定价。', '编辑服务时更新。'],
+    ['履约配置', '该服务由哪个团队、按什么流程履约。', '服务关联的服务团队与履约步骤配置。', '配置保存后生效。']
+  ],
+  'platform/service-orders': [
+    ['订单状态', '机构采购服务订单所处阶段。', '支付状态与履约单状态共同决定。', '支付/履约/验收后更新。'],
+    ['履约单号', '订单对应的履约执行单号。', '订单支付成功后生成。', '生成履约单时写入。']
+  ],
+  'platform/fulfillments': [
+    ['履约状态', '履约单当前处理和验收阶段。', '分派、服务执行、凭证审核、机构验收操作共同决定。', '各节点操作后更新。'],
+    ['服务人员', '实际执行该履约单的人员。', '平台运营分派或服务人员接单。', '分派/接单时写入。'],
+    ['验收结果', '机构对履约结果的最终确认。', '机构验收操作。', '验收时写入并结束履约。']
+  ],
+  'platform/team': [
+    ['可接单状态', '服务人员是否可以被分派履约。', '人员状态为在岗且已绑定服务团队。', '人员/团队状态变化后更新。'],
+    ['履约数量', '服务人员已完成/进行中的履约单数量。', '履约单中服务人员字段的计数。', '履约分派/完成后更新。']
+  ],
+  'platform/plans': [
+    ['套餐价格', 'SaaS 套餐的订阅价格。', '平台套餐配置。', '套餐编辑后生效。'],
+    ['包含功能', '套餐覆盖的功能模块。', '套餐与功能包的关联配置。', '套餐配置后同步到机构授权。']
+  ],
+  'platform/roles': [
+    ['角色权限', '平台员工可访问的模块。', '平台角色权限配置。', '角色保存后生效。'],
+    ['成员数量', '绑定该角色的平台员工数。', '平台账号角色字段计数。', '成员调整后更新。']
+  ],
+  'platform/site': [
+    ['发布状态', '官网内容是否对外展示。', '编辑内容后执行发布操作。', '发布时更新。'],
+    ['栏目内容', '官网各栏目的文案与图片。', '运营在官网配置中编辑。', '保存/发布后生效。']
+  ],
+  'platform/my-tasks': [
+    ['任务状态', '分配给服务人员的工单进度。', '接单、执行、上传凭证、提交审核操作决定。', '各节点操作后更新。'],
+    ['凭证完整性', '履约凭证是否满足提交审核条件。', '上传的凭证数量与必填项校验。', '上传/删除凭证后判断。']
+  ],
+  'platform/audit': [
+    ['操作类型', '审计日志记录的业务动作。', '敏感操作发生时由系统写入操作类型。', '操作发生时固化。'],
+    ['操作对象', '被操作的业务实体。', '操作事件中记录的对象类型与对象 ID。', '操作发生时写入。'],
+    ['变更前后值', '敏感字段修改前后的快照。', '编辑操作提交时对比原值和新值。', '操作成功时写入。']
+  ],
+  'mini': [
+    ['可预约时间', '患者端当前可选择的服务时间。', '预约看板可约时段 + 服务项目可预约咨询师。', '排班/预约变化后更新。'],
+    ['是否被黑名单限制', '患者能否自主预约或购买服务。', 'CLIENT_BLACKLIST 生效记录匹配。', '进入预约/服务购买时判断。'],
+    ['咨询记录可见性', '咨询师端能否看到记录正文。', '记录归属本人，或客户授权的有效期限内。', '查看记录时实时判断。'],
+    ['可用资产', '患者可用来抵扣预约的项目次数。', '已购买服务资产剩余次数。', '核销/退款后更新。']
+  ]
+};
+
+/* ============================================================
+   页面 PRD 版本维护
+   - 每页独立版本，默认 v1.0 基线版本；
+   - 定版后发生较大业务逻辑、字段口径、状态机或权限边界变更时：
+     1. version 次位 +0.1；2. 更新 updated；3. 在 history 顶部追加记录。
+   - 纯文案、样式修正不单独升版，合并进最近一次版本说明。
+   ============================================================ */
+const LOGIC_DOC_META = {
+  'admin/groups': {
+    version:'v1.4', status:'已定版', updated:'2026-11-23', owner:'产品 / 研发',
+    acceptance:['活动可保存头图与富文本，小程序预览与详情展示一致。','已支付且测评通过的来访者可加入小组，入组后生成预计核销计划。','核销计划按小组维度展示预计核销时间、每期来访者、核销金额与预计核销金额。','未入组金额只计入总未核销金额，不展示人员明细。'],
+    history:[
+      {version:'v1.4',date:'2026-11-23',type:'逻辑变更',note:'核销计划改为按小组维度展示，新增预计核销时间与总未核销金额。'},
+      {version:'v1.3',date:'2026-11-22',type:'逻辑变更',note:'新增活动头图、小程序预览与基本信息活动介绍展示。'},
+      {version:'v1.2',date:'2026-11-21',type:'逻辑变更',note:'带队老师改为下拉多选，活动介绍升级为富文本编辑器。'},
+      {version:'v1.0',date:'2026-10-28',type:'基线版本',note:'团体活动发布、报名、测评、分组与活动记录首版。'}
+    ]
+  },
+  'admin/finance': {
+    version:'v1.2', status:'已定版', updated:'2026-11-23', owner:'财务 / 产品',
+    acceptance:['金额卡片与各业务 Tab 明细使用同一交易时间口径。','实收金额按已支付减退款计算，退款订单可单独追溯。','服务、督导、零售、团体活动订单均纳入交易统计。'],
+    history:[
+      {version:'v1.2',date:'2026-11-22',type:'逻辑变更',note:'新增督导/团体订单口径与退款订单 Tab，明确金额计算规则。'},
+      {version:'v1.1',date:'2026-11-15',type:'逻辑变更',note:'金额卡片改为应收/实收/待核销/已核销/已退款。'},
+      {version:'v1.0',date:'2026-10-20',type:'基线版本',note:'按交易时间统计门店收入与业务明细首版。'}
+    ]
+  },
+  'admin/checkout': {
+    version:'v1.2', status:'已定版', updated:'2026-11-22', owner:'前台 / 产品',
+    acceptance:['服务项目与零售商品可合并为一个主订单并按业务拆分不同子订单。','使用资产抵扣时不重复生成待支付金额，并写入核销记录。','零售商品支付后生成库存出库，是否发货按收银开关决定。'],
+    history:[
+      {version:'v1.2',date:'2026-11-22',type:'逻辑变更',note:'明确主/子订单拆分、资产抵扣、零售发货与库存联动规则。'},
+      {version:'v1.0',date:'2026-10-18',type:'基线版本',note:'门店统一收银与资产抵扣首版。'}
+    ]
+  },
+  'admin/orders': {
+    version:'v1.2', status:'已定版', updated:'2026-11-22', owner:'产品 / 财务',
+    acceptance:['订单状态只表达支付维度：待支付/已支付/已取消/已退款/部分退款。','服务、零售、督导、团体订单在支付后分别触达资产、库存、报名等业务。','退款按子订单处理，不影响同主订单下其他子订单。'],
+    history:[
+      {version:'v1.2',date:'2026-11-22',type:'逻辑变更',note:'统一订单类型与支付状态口径，补充退款和业务履约分流说明。'},
+      {version:'v1.0',date:'2026-10-16',type:'基线版本',note:'主订单/子订单与订单列表首版。'}
+    ]
+  },
+  'admin/clients': {
+    version:'v1.2', status:'已定版', updated:'2026-11-21', owner:'产品 / 前台',
+    acceptance:['主档案与子档案共用档案号，列表按家庭连续分组。','档案号可作为小程序登录账号，家庭成员的资产使用人可选择。','资产、购买记录、咨询信息与操作日志与订单/核销数据一致。'],
+    history:[
+      {version:'v1.2',date:'2026-11-21',type:'逻辑变更',note:'家庭档案合并展示、档案号规则、资产使用人与列表字段调整。'},
+      {version:'v1.1',date:'2026-11-12',type:'逻辑变更',note:'详情改为基本信息/资产/咨询/团体/操作日志五 Tab。'},
+      {version:'v1.0',date:'2026-10-10',type:'基线版本',note:'来访档案与资产信息首版。'}
+    ]
+  },
+  'admin/consults': {
+    version:'v1.2', status:'已定版', updated:'2026-11-19', owner:'产品 / 咨询管理',
+    acceptance:['咨询师仅可编辑本人记录，非本人记录正文脱敏。','跨咨询师查看必须发起授权并经客户小程序确认。','授权默认 1 天，过期后自动收回正文访问权限。'],
+    history:[
+      {version:'v1.2',date:'2026-11-19',type:'逻辑变更',note:'新增客户授权临时访问与到期收回规则。'},
+      {version:'v1.0',date:'2026-10-15',type:'基线版本',note:'咨询记录与历史时间轴首版。'}
+    ]
+  },
+  'admin/blacklist': {
+    version:'v1.1', status:'已定版', updated:'2026-11-20', owner:'产品 / 运营',
+    acceptance:['黑名单只拦截小程序自主预约和服务项目购买。','零售商品购买与门店人工预约不受黑名单影响。','加入/移出黑名单均保留原因和操作记录。'],
+    history:[
+      {version:'v1.1',date:'2026-11-20',type:'逻辑变更',note:'明确黑名单限制范围仅覆盖预约与服务购买。'},
+      {version:'v1.0',date:'2026-11-18',type:'基线版本',note:'来访者黑名单管理首版。'}
+    ]
+  },
+  'admin/counselors': {
+    version:'v1.1', status:'已定版', updated:'2026-11-18', owner:'产品 / 运营',
+    acceptance:['咨询师详情使用独立页面展示，不再以抽屉叠加弹窗。','固定金额结算不超过项目价格，比例结算范围 0–100%。','评价信息按咨询师维度汇总并展示星级、项目、时间与内容。'],
+    history:[
+      {version:'v1.1',date:'2026-11-18',type:'逻辑变更',note:'详情改为独立页面，新增服务项目结算设置与评价信息。'},
+      {version:'v1.0',date:'2026-10-22',type:'基线版本',note:'咨询师列表与档案首版。'}
+    ]
+  },
+  'admin/mall': {
+    version:'v1.1', status:'已定版', updated:'2026-11-20', owner:'商城 / 产品',
+    acceptance:['商品分类通过下拉选择，不使用手写分类。','商品简介不超过 30 字，用户须知使用富文本。','商品售价与总库存由规格价格/库存计算。'],
+    history:[
+      {version:'v1.1',date:'2026-11-20',type:'逻辑变更',note:'明确分类锁定、简介字数、富文本用户须知与规格库存口径。'},
+      {version:'v1.0',date:'2026-11-02',type:'基线版本',note:'零售商品与规格管理首版。'}
+    ]
+  },
+  'admin/inventory': {
+    version:'v1.1', status:'已定版', updated:'2026-11-20', owner:'仓库 / 产品',
+    acceptance:['库存按商品规格维护，商品总库存为规格库存之和。','入库与零售出库均生成库存流水，记录变动前后数量。','服务/督导/团体订单不扣减商品库存。'],
+    history:[
+      {version:'v1.1',date:'2026-11-20',type:'逻辑变更',note:'补充规格库存口径、入库/出库流水与订单触发规则。'},
+      {version:'v1.0',date:'2026-11-02',type:'基线版本',note:'库存列表与流水平台首版。'}
+    ]
+  },
+  'admin/settlements': {
+    version:'v1.1', status:'已定版', updated:'2026-11-19', owner:'财务 / 产品',
+    acceptance:['结算记录按核销完成时间归属年-月。','固定结算金额不大于项目价格，比例结算按项目售价计算。','审核后才能打款，打款状态与金额可追溯。'],
+    history:[
+      {version:'v1.1',date:'2026-11-19',type:'逻辑变更',note:'明确结算月份口径、固定/比例规则与审核打款流程。'},
+      {version:'v1.0',date:'2026-10-30',type:'基线版本',note:'咨询师月度结算首版。'}
+    ]
+  },
+  'admin/supervision': {
+    version:'v0.9', status:'待完善', updated:'2026-11-23', owner:'产品 / 研发',
+    acceptance:['功能待完善，当前版本不作为最终验收基线。','后续重新梳理督导发布、报名、订单与结算的完整流程。'],
+    history:[{version:'v0.9',date:'2026-11-23',type:'待完善',note:'标记为待完善：当前为演示版本，后续重新补充完整业务流程与数据口径。'}]
+  },
+  'mini': {
+    version:'v1.1', status:'已定版', updated:'2026-11-20', owner:'产品 / 小程序',
+    acceptance:['患者端预约与服务购买入口按黑名单规则拦截。','咨询师端仅允许本人填写记录，跨咨询师需客户授权。','患者端与机构后台的预约、资产、订单数据实时一致。'],
+    history:[
+      {version:'v1.1',date:'2026-11-20',type:'逻辑变更',note:'补充黑名单拦截范围、咨询记录授权与小程序的业务联动。'},
+      {version:'v1.0',date:'2026-10-25',type:'基线版本',note:'患者端与咨询师端高保真预览首版。'}
+    ]
+  }
+};
+const LOGIC_DOC_DEFAULT = {
+  version:'v1.0', status:'已定版', updated:'2026-11-23', owner:'产品 / 研发',
+  acceptance:['页面主流程可完整走通，业务状态与数据落点符合本文档描述。','关键字段的计算口径与「关键字段来源」一致。','规则边界生效，异常操作有拦截或明确提示。'],
+  history:[{version:'v1.0',date:'2026-11-23',type:'基线版本',note:'沉淀当前页面业务逻辑、数据流转与关键字段口径。'}]
+};
+function logicDocMeta(route) {
+  const custom = LOGIC_DOC_META[route] || {};
+  return Object.assign({}, LOGIC_DOC_DEFAULT, custom, {
+    acceptance: custom.acceptance || LOGIC_DOC_DEFAULT.acceptance,
+    history: custom.history || LOGIC_DOC_DEFAULT.history
+  });
+}
+
+function renderLogicPage(route) {
+  const meta = logicDocMeta(route);
+  const data = LOGIC_PAGES[route] || { title:'功能逻辑', summary:'该页面暂未补充逻辑说明。', roles:['—'], steps:[], data:[], rules:[], entities:[], statuses:[], related:[] };
+  const related = data.related && data.related.length ? data.related.map(([label, r]) => `<a class="logic-related-link" href="#/${r}">${escapeHtml(label)}<span>${icon('chevron-right', 12)}</span></a>`).join('') : '<span class="logic-muted">暂无相关页面</span>';
+  return `<div class="logic-page">
+    <button class="logic-back" data-action="logic-back">${icon('arrow-left', 13)} 返回页面</button>
+    <section class="logic-hero">
+      <div class="logic-kicker">PAGE PRD · 页面需求文档</div>
+      <h1>${escapeHtml(data.title)}</h1>
+      <p>${escapeHtml(data.summary)}</p>
+      <div class="logic-tags">${(data.roles || []).map(r => `<span>${escapeHtml(r)}</span>`).join('')}<span class="logic-version">${escapeHtml(meta.version)} · ${escapeHtml(meta.status)}</span><span class="logic-route">${escapeHtml(route)}</span></div>
+      ${data.pending ? `<div class="logic-pending-banner"><span>待完善</span>该页面功能尚未定稿，后续将重新补充完整业务流程、权限规则与数据口径。</div>` : ''}
+      <div class="logic-doc-meta"><div><span>文档版本</span><b>${escapeHtml(meta.version)}</b></div><div><span>文档状态</span><b>${escapeHtml(meta.status)}</b></div><div><span>最后更新</span><b>${escapeHtml(meta.updated)}</b></div><div><span>维护人</span><b>${escapeHtml(meta.owner)}</b></div><div><span>适用页面</span><b>${escapeHtml(route)}</b></div></div>
+    </section>
+    <div class="logic-layout">
+      <main class="logic-main">
+        <section class="logic-block"><div class="logic-block-head"><h2>业务流转</h2><span>BUSINESS FLOW</span></div><div class="logic-flow">${(data.steps || []).map((s, i) => `<div class="logic-step"><div class="logic-step-no">${String(i + 1).padStart(2, '0')}</div><div class="logic-step-body"><b>${escapeHtml(s[0])}</b><p>${escapeHtml(s[1])}</p></div></div>`).join('')}</div></section>
+        <section class="logic-block"><div class="logic-block-head"><h2>数据流转</h2><span>DATA FLOW</span></div><div class="logic-data-flow">${(data.data || []).map(d => `<div class="logic-data-row"><span>${escapeHtml(d[0])}</span><i>${icon('arrow-right', 12)}</i><span>${escapeHtml(d[1])}</span><i>${icon('arrow-right', 12)}</i><b>${escapeHtml(d[2])}</b><i>${icon('arrow-right', 12)}</i><em>${escapeHtml(d[3])}</em></div>`).join('')}</div></section>
+        <section class="logic-block"><div class="logic-block-head"><h2>关键字段来源</h2><span>FIELD LINEAGE</span></div><div class="logic-fields">${(LOGIC_FIELDS[route] || []).map(f => `<div class="logic-field-row"><div class="logic-field-name"><b>${escapeHtml(f[0])}</b></div><div class="logic-field-desc">${escapeHtml(f[1])}</div><div class="logic-field-source"><em>来源与计算</em>${escapeHtml(f[2])}</div><div class="logic-field-timing"><em>更新时机</em>${escapeHtml(f[3])}</div></div>`).join('') || `<div class="logic-muted">本页暂未补充核心字段。</div>`}</div></section>
+        <section class="logic-block"><div class="logic-block-head"><h2>功能规则</h2><span>RULES & BOUNDARIES</span></div><ul class="logic-rules">${(data.rules || []).map(r => `<li>${escapeHtml(r)}</li>`).join('')}</ul></section>
+        <section class="logic-block"><div class="logic-block-head"><h2>验收要点</h2><span>ACCEPTANCE</span></div><ul class="logic-acceptance">${(meta.acceptance || []).map(a => `<li>${escapeHtml(a)}</li>`).join('')}</ul></section>
+        <section class="logic-block logic-changelog"><div class="logic-block-head"><h2>版本记录</h2><span>CHANGELOG</span></div><div class="logic-version-table"><div class="logic-version-row head"><span>版本</span><span>日期</span><span>类型</span><span>变更说明</span></div>${(meta.history || []).map(h => `<div class="logic-version-row"><b>${escapeHtml(h.version)}</b><span>${escapeHtml(h.date)}</span><em class="${h.type === '基线版本' ? 'base' : ''}">${escapeHtml(h.type)}</em><p>${escapeHtml(h.note)}</p></div>`).join('')}</div><div class="logic-version-policy">定版后，涉及流程、字段口径、状态机或权限边界的较大变更，版本号次位 +0.1；纯文案或样式修正不单独升版，随最近一次版本记录。</div></section>
+      </main>
+      <aside class="logic-aside">
+        <div class="logic-side-block"><div class="logic-side-title">涉及数据</div><div class="logic-chip-wrap">${(data.entities || []).map(e => `<span class="logic-chip">${escapeHtml(e)}</span>`).join('')}</div></div>
+        <div class="logic-side-block"><div class="logic-side-title">关键状态</div><div class="logic-chip-wrap">${(data.statuses || []).map(s => `<span class="logic-chip status">${escapeHtml(s)}</span>`).join('')}</div></div>
+        <div class="logic-side-block"><div class="logic-side-title">相关页面</div><div class="logic-related">${related}</div></div>
+      </aside>
+    </div>
+    <div class="logic-foot">逻辑说明基于当前原型业务规则整理 · 页面路径 <code>${escapeHtml(route)}</code></div>
+  </div>`;
+}
+
+/* ============================================================
    应用启动 / 路由 / 导航 / 交互
    ============================================================ */
 const NAV_TREE = {
@@ -17138,7 +17835,7 @@ const NAV_TREE = {
     ]},
     { label:'咨询管理', icon:'file-text', key:'consult', children:[
       { label:'咨询记录', route:'admin/consults' },
-      { label:'督导活动', route:'admin/supervision' },
+      { label:'督导活动', route:'admin/supervision', pending:true },
       { label:'咨询师列表', route:'admin/counselors' },
       { label:'业绩信息', route:'admin/counselor-performance' }
     ]},
@@ -17235,6 +17932,17 @@ function handleRoute() {
   if (route === 'portal' || route === '') { showPortal(); return; }
   if (route === 'login') { showLogin(); return; }
   showApp();
+  if (route === 'logic') {
+    const source = uiState.logicFrom || 'admin/dashboard';
+    const app = appOf(source);
+    renderShell(app, source);
+    const content = $('#content');
+    if (content) content.innerHTML = renderLogicPage(source);
+    const crumb = $('#crumb');
+    if (crumb) crumb.innerHTML = `<span>${app === 'platform' ? '平台管理后台' : app === 'mini' ? '小程序预览' : '机构管理后台'}</span><i>/</i><b>功能逻辑 · ${escapeHtml((LOGIC_PAGES[source] || {}).title || '页面')}</b>`;
+    if (content) content.scrollTop = 0;
+    return;
+  }
   const app = appOf(route);
   renderShell(app, route);
   renderContent(app, route);
@@ -17382,7 +18090,7 @@ function standardNavHTML(app, route) {
         </div>
         <div class="nav-sub ${open ? 'open' : ''}">
           <div class="nav-sub-inner">
-            ${item.children.map(c => `<a class="nav-sub-item ${c.route === route ? 'active' : ''}" href="#/${c.route}">${c.label}${c.soon ? '<span class="badge amber" style="position:absolute;right:8px;height:16px;padding:0 4px;font-size:8px">预留</span>' : ''}</a>`).join('')}
+            ${item.children.map(c => `<a class="nav-sub-item ${c.route === route ? 'active' : ''}" href="#/${c.route}">${c.label}${c.pending ? '<span class="badge amber" style="position:absolute;right:8px;height:16px;padding:0 4px;font-size:8px">待完善</span>' : ''}${c.soon ? '<span class="badge amber" style="position:absolute;right:8px;height:16px;padding:0 4px;font-size:8px">预留</span>' : ''}</a>`).join('')}
           </div>
         </div>
       </div>`;
@@ -17457,6 +18165,16 @@ function integratePageActions() {
   head.remove();
 }
 
+function injectPageLogic() {
+  const content = document.getElementById('content');
+  if (!content || !content.firstElementChild) return;
+  if (content.querySelector('.page-logic-entry')) return;
+  const bar = document.createElement('div');
+  bar.className = 'page-logic-entry';
+  bar.innerHTML = `<button type="button" class="page-logic-btn" data-action="open-logic">${icon('clipboard', 13)}<span>查看逻辑</span></button>`;
+  content.firstElementChild.insertBefore(bar, content.firstElementChild.firstChild);
+}
+
 function renderContent(app, route) {
   const content = $('#content');
   let html = '';
@@ -17516,6 +18234,7 @@ function renderContent(app, route) {
     html = renderMiniPage();
   }
   content.innerHTML = html;
+  injectPageLogic();
   integratePageActions();
   if (route === 'admin/board') renderBoardColumns();
 }
@@ -17683,6 +18402,13 @@ document.addEventListener('click', function (e) {
     case 'client-asset-book-confirm': confirmClientAssetBook(el.dataset.asset); break;
     case 'coach-detail': openCoachDetail(id); break;
     case 'coach-detail-back': closeCoachDetail(); break;
+    case 'open-logic': {
+      const current = getRoute();
+      if (current === 'logic') { go(uiState.logicFrom || 'admin/dashboard'); }
+      else { uiState.logicFrom = current; go('logic'); }
+      break;
+    }
+    case 'logic-back': go(uiState.logicFrom || 'admin/dashboard'); break;
     case 'coach-detail-tab': uiState.coachDetailTab = el.dataset.tab; go('admin/counselors'); break;
     case 'stats-tab': uiState.statsTab = el.dataset.tab; handleRoute(); break;
 
