@@ -6055,6 +6055,43 @@ body.portal-mode{
   .emp-gallery-note{grid-column:1/-1!important;height:auto;min-height:280px}
 }
 
+
+/* ================= 业务流程演示 / Guided Tour ================= */
+body.tour-active .modal,body.tour-active .overlay.show,body.tour-active .page,body.tour-active .page-enter{animation:none!important}
+#tourLayer{position:fixed;inset:0;z-index:10000;display:none;pointer-events:none}
+#tourLayer.on{display:block}
+.tour-spot{position:fixed;border:2px solid #C9E98F;border-radius:9px;pointer-events:none;z-index:10001;
+  box-shadow:0 0 0 9999px rgba(6,15,10,.62),0 0 0 4px rgba(201,233,143,.18),0 12px 36px rgba(0,0,0,.25);
+  transition:left .28s ease,top .28s ease,width .28s ease,height .28s ease}
+.tour-card{position:fixed;right:20px;bottom:20px;width:min(600px,calc(100vw - 36px));
+  background:#0B1A12;border:1px solid rgba(201,233,143,.25);border-radius:14px;color:#F4F0E5;
+  padding:13px 16px 12px;z-index:10002;pointer-events:auto;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.tour-top{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.tour-badge{font-family:var(--mono);font-size:7px;letter-spacing:.1em;background:var(--lime);color:#0B3A20;padding:3px 6px;border-radius:3px;font-weight:600}
+.tour-count{font-family:var(--mono);font-size:7px;letter-spacing:.1em;color:rgba(244,240,229,.4)}
+.tour-role{font-size:7.5px;color:var(--lime);border:1px solid rgba(201,233,143,.25);background:rgba(201,233,143,.08);padding:2px 6px;border-radius:3px}
+.tour-exit{margin-left:auto;width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:rgba(244,240,229,.7);display:grid;place-items:center;font-size:12px;cursor:pointer}
+.tour-card h3{font-size:13px;line-height:1.35;font-weight:600;margin:0;color:#F4F0E5}
+.tour-card p{font-size:9px;line-height:1.65;color:rgba(244,240,229,.58);margin:4px 0 9px;max-width:700px}
+.tour-controls{display:flex;align-items:center;gap:6px}
+.tour-btn{height:27px;border:1px solid rgba(255,255,255,.14);border-radius:5px;background:rgba(255,255,255,.05);color:rgba(244,240,229,.8);font-size:8px;padding:0 10px;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:4px}
+.tour-btn:hover{background:rgba(255,255,255,.1);color:#fff}
+.tour-btn.primary{background:var(--lime);border-color:var(--lime);color:#0B3A20;font-weight:600}
+.tour-btn:disabled{opacity:.35;cursor:not-allowed}
+.tour-dots{display:flex;align-items:center;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.tour-dot{width:13px;height:13px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:transparent;color:rgba(244,240,229,.35);font-family:var(--mono);font-size:5.5px;display:grid;place-items:center;cursor:pointer;padding:0}
+.tour-dot.on{background:var(--lime);border-color:var(--lime);color:#0B3A20}
+.tour-dot.done{background:rgba(201,233,143,.35);border-color:rgba(201,233,143,.5);color:#0B3A20}
+.tour-progress{height:2px;background:rgba(255,255,255,.08);border-radius:2px;margin-top:9px;overflow:hidden}
+.tour-progress i{display:block;height:100%;width:0;background:var(--lime);transition:width .12s linear}
+.tour-hint{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:10002;font-size:8px;color:rgba(244,240,229,.62);background:rgba(11,26,18,.82);border:1px solid rgba(201,233,143,.18);padding:5px 10px;border-radius:99px;pointer-events:none;display:none}
+#tourLayer.on .tour-hint{display:block;animation:tourHint 4s ease forwards}
+@keyframes tourHint{0%,80%{opacity:1}100%{opacity:0}}
+@media(max-width:760px){
+  .tour-card{bottom:10px;width:calc(100vw - 18px);padding:11px 12px}
+  .tour-card p{font-size:8.5px}
+  .tour-dots{display:none}
+}
 </style>
 </head>
 <body>
@@ -18212,6 +18249,7 @@ function renderAdminDashboard() {
 
   return `<div class="page page-enter">
     <div class="ov-page-actions">
+      <button class="btn btn-sm btn-soft" data-action="tour-start">${icon('sparkles', 13)} 业务流程演示</button>
       <a class="btn btn-sm" href="business-flow.html" target="_blank" rel="noopener">${icon('clipboard', 13)} 心理咨询流程说明</a>
     </div>
     <div class="ov-first-row">
@@ -19308,6 +19346,7 @@ function patientPage() {
     case 'me': return patientMe();
     case 'intake': return patientIntake();
     case 'intakeForm': return patientIntakeForm();
+    case 'review': return patientReview();
     case 'booking': return patientBooking();
     case 'appointments': return patientAppointments();
     case 'orders': return patientOrders();
@@ -19626,6 +19665,22 @@ function patientIntakeForm() {
   </div>`;
 }
 
+
+function patientReview() {
+  if (uiState.tourReviewDone) {
+    return `<div class="mp-navbar"><button class="mp-back" data-action="mp-back">${icon('arrow-left',15)}</button><div><div class="mp-nav-title">满意度评价</div><div class="mp-nav-sub">感谢你的反馈</div></div></div>
+      <div class="mp-section" style="margin-top:14px"><div class="mp-card" style="text-align:center;padding:24px 18px"><div class="mp-success-ico">${icon('check',26)}</div><h4 style="font-size:15px;margin-top:8px">评价已提交</h4><p style="margin-top:5px">你的反馈会帮助机构持续改进服务。</p><div class="mp-status-pill" style="margin-top:12px">已评价 · 5 星</div></div></div>`;
+  }
+  return `<div class="mp-navbar"><button class="mp-back" data-action="mp-back">${icon('arrow-left',15)}</button><div><div class="mp-nav-title">满意度评价</div><div class="mp-nav-sub">本次咨询 · 11-07 14:00</div></div></div>
+    <div class="mp-section" style="margin-top:12px">
+      <div class="mp-card" style="text-align:center;padding:18px 14px"><div style="font-size:11px;font-weight:600;color:var(--ink)">这次咨询体验如何？</div><div class="small muted" style="margin-top:4px">你的反馈会帮助机构持续改进服务</div><div style="font-size:25px;letter-spacing:2px;color:#D9B25D;margin:10px 0 2px;white-space:nowrap">★ ★ ★ ★ ★</div><div class="micro muted">非常满意</div></div>
+      <div class="mp-card"><div class="mp-card-title">你愿意推荐给朋友吗？ <span class="micro muted">可选</span></div><div style="display:flex;gap:6px"><span class="mp-time on" style="width:auto;padding:0 12px">愿意</span><span class="mp-time" style="width:auto;padding:0 12px">一般</span><span class="mp-time" style="width:auto;padding:0 12px">不愿意</span></div></div>
+      <div class="mp-card"><div class="mp-card-title">评价标签</div><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="mp-time on" style="width:auto;padding:0 10px">耐心倾听</span><span class="mp-time on" style="width:auto;padding:0 10px">专业</span><span class="mp-time" style="width:auto;padding:0 10px">环境舒适</span><span class="mp-time" style="width:auto;padding:0 10px">有帮助</span></div></div>
+      <div class="mp-card"><div class="mp-card-title">补充评价 <span class="micro muted">选填</span></div><textarea class="textarea" style="min-height:64px;font-size:10.5px" placeholder="说说这次咨询的感受">林老师很耐心，帮我梳理了睡眠和工作焦虑，给了可执行的练习。</textarea></div>
+      <div class="small muted" style="line-height:1.6;padding:0 2px">评价提交后进入机构满意度统计；差评会进入回访流程。</div>
+      <button class="btn btn-primary btn-block" style="margin-top:14px" data-action="mp-review-submit">提交评价</button>
+    </div>`;
+}
 
 function patientBooking() {
   if (uiState.miniNewClient) return patientIntake();
@@ -22479,6 +22534,7 @@ document.addEventListener('click', function (e) {
 
     /* 客户 / 咨询师 */
     case 'new-client': openNewClient(); break;
+    case 'tour-start': startTour(); break;
     case 'save-client': closeModal(); toast('来访档案已创建'); break;
     case 'client-detail': openClientDetail(id); break;
     case 'client-detail-tab': uiState.clientDetailTab = el.dataset.tab; go('admin/clients'); break;
@@ -22791,6 +22847,7 @@ document.addEventListener('click', function (e) {
       break;
     }
     case 'mp-intake-success-close': uiState.miniSheet = null; go('mini'); break;
+    case 'mp-review-submit': uiState.tourReviewDone = true; go('mini'); toast('感谢你的评价'); break;
     case 'mp-intake-assessed': {
       if (!uiState.miniIntake) break;
       uiState.miniIntake.status = '待确认';
@@ -23019,6 +23076,242 @@ function openFeatureAuth(id) {
 }
 
 /* ============================================================
+   业务流程演示 · 真实页面引导
+   ============================================================ */
+const TOUR_STEPS = [
+  {
+    route:'admin/clients', role:'前台', title:'建立来访档案',
+    desc:'前台在真实来访档案页新建客户；系统根据历史记录判断初诊/复诊，新客需要先做初次评估。',
+    target:'[data-action="new-client"]'
+  },
+  {
+    route:'admin/intake', role:'前台', title:'创建初次评估预约',
+    desc:'初次评估固定 25 分钟 / ¥300；这里不是普通咨询，而是独立的评估预约。',
+    target:'[data-action="intake-new"]'
+  },
+  {
+    route:'mini', role:'来访者', title:'小程序选择评估方式与时间',
+    desc:'新客在小程序只看到初次评估：线上/线下、日期与时段；咨询师由系统自动分配。',
+    prepare(){ uiState.miniFocus='patient'; uiState.miniNewClient=true; uiState.miniPatient='intake'; uiState.miniSheet=null; },
+    target:'#patientDevice'
+  },
+  {
+    route:'mini', role:'来访者', title:'支付成功后填写评估信息',
+    desc:'先支付并锁定评估时段，再填写主诉、持续时间、影响与期待；提交后进入待评估。',
+    prepare(){ uiState.miniFocus='patient'; uiState.miniNewClient=true; uiState.miniPatient='intakeForm'; uiState.miniSheet=null; },
+    target:'#patientDevice'
+  },
+  {
+    route:'admin/intake', role:'评估师', title:'评估师完成评估并签名',
+    desc:'这是真实初次评估详情页：客户预填、功能影响、风险、结论；签名后进入待确认。',
+    prepare(){ uiState.intakeId='ia-lin'; uiState.intakeSigned=false; uiState.intakeConclusion=''; uiState.intakeMode='线上咨询'; },
+    target:'.ia-top-card'
+  },
+  {
+    route:'mini', role:'来访者', title:'查看结果并确认预约',
+    desc:'评估师出具结果后，小程序状态变为待确认；来访者确认后，评估结果才真正生效。',
+    prepare(){
+      uiState.miniFocus='patient'; uiState.miniPatient='appointments'; uiState.miniSheet=null;
+      uiState.miniIntake={ intakeId:'ia-lin', appointmentId:'TOUR-A1', status:'待确认', infoFilled:true, project:'初次评估', mode:'线上评估', date:'2026-11-28', time:'14:00–14:25', counselor:'周岚', amount:300 };
+    },
+    target:'#patientDevice'
+  },
+  {
+    route:'admin/intake', role:'咨询师', title:'创建咨询疗程',
+    desc:'评估通过、客户确认后，由最终接诊咨询师创建疗程；单疗程一般不超过 5 次。',
+    prepare(){
+      const r=INTAKE_ROWS.find(x=>x.id==='ia-lin');
+      if(r){ r.signed=true; r.status='待开疗程'; r.conclusion='建议在本机构继续'; }
+      uiState.intakeId='ia-lin'; uiState.intakeSigned=true; uiState.intakeConclusion='建议在本机构继续';
+    },
+    target:'[data-action="intake-package"]'
+  },
+  {
+    route:'admin/intake', role:'咨询师', title:'确认疗程模板与次数',
+    desc:'真实创建疗程弹窗：来访者、最终接诊咨询师、疗程模板、有效期与价格都在这里确认。',
+    prepare(){
+      const r=INTAKE_ROWS.find(x=>x.id==='ia-lin');
+      if(r){ r.signed=true; r.status='待开疗程'; r.conclusion='建议在本机构继续'; }
+      uiState.intakeId='ia-lin'; uiState.intakeSigned=true; uiState.intakeConclusion='建议在本机构继续';
+    },
+    after(){ setTimeout(()=>{ const b=document.querySelector('[data-action="intake-package"]'); if(b) b.click(); }, 240); },
+    target:'#modal .modal-body'
+  },
+  {
+    route:'admin/board', role:'前台 / 咨询师', title:'预约首次心理咨询',
+    desc:'真实预约看板上，评估卡与咨询卡有不同标识；咨询预约占用咨询师与房间资源，疗程次数被冻结。',
+    target:'.board-card'
+  },
+  {
+    route:'admin/records', role:'前台', title:'咨询记录与履约状态',
+    desc:'在真实预约记录中查看客户、咨询师、到店、支付与家庭档案；前台在这里确认服务完成。',
+    target:'.table tbody tr'
+  },
+  {
+    route:'admin/consults', role:'咨询师', title:'咨询师补填咨询记录',
+    desc:'真实咨询记录列表；归属咨询师填写正文，前台只读，跨咨询师查看需要客户授权。',
+    prepare(){ uiState.consultViewAs='郑清和'; },
+    target:'.consult-table tbody tr'
+  },
+  {
+    route:'mini', role:'来访者', title:'提交满意度评价',
+    desc:'真实小程序评价页：星级、推荐意愿、标签与文字反馈；评价不等待咨询记录填写。',
+    prepare(){ uiState.miniFocus='patient'; uiState.miniPatient='review'; uiState.tourReviewDone=false; uiState.miniSheet=null; },
+    target:'#patientDevice'
+  },
+  {
+    route:'admin/dashboard', role:'机构', title:'回到概览，查看闭环状态',
+    desc:'从建档、评估、疗程、预约、核销、记录到评价，所有真实页面串成一条可追踪的服务闭环。',
+    target:'.ov-quick-card'
+  }
+];
+
+const tourState = { active:false, index:0, playing:true, timer:null, tick:null, startedAt:0, elapsed:0, backup:null };
+let tourFocusToken = 0;
+
+function ensureTourLayer(){
+  if(document.getElementById('tourLayer')) return;
+  document.body.insertAdjacentHTML('beforeend', `
+    <div id="tourLayer">
+      <div class="tour-hint">业务流程演示 · 点击高亮区域或使用下方控制</div>
+      <div class="tour-spot" id="tourSpot"></div>
+      <div class="tour-card" id="tourCard">
+        <div class="tour-top">
+          <span class="tour-badge">LIVE TOUR</span>
+          <span class="tour-count" id="tourCount">01 / ${pad2(TOUR_STEPS.length)}</span>
+          <span class="tour-role" id="tourRole">前台</span>
+          <button class="tour-exit" id="tourExit" type="button" aria-label="退出演示">×</button>
+        </div>
+        <h3 id="tourTitle"></h3>
+        <p id="tourDesc"></p>
+        <div class="tour-controls">
+          <button class="tour-btn" id="tourPrev" type="button">‹ 上一步</button>
+          <button class="tour-btn primary" id="tourPlay" type="button">暂停</button>
+          <button class="tour-btn" id="tourNext" type="button">下一步 ›</button>
+          <div class="tour-dots" id="tourDots"></div>
+        </div>
+        <div class="tour-progress"><i id="tourProgress"></i></div>
+      </div>
+    </div>`);
+  const dots=document.getElementById('tourDots');
+  TOUR_STEPS.forEach((s,i)=>{ const b=document.createElement('button'); b.type='button'; b.className='tour-dot'; b.textContent=String(i+1); b.title=s.title; b.onclick=()=>{ if(tourState.active) goTourStep(i); }; dots.appendChild(b); });
+  document.getElementById('tourExit').onclick=()=>exitTour();
+  document.getElementById('tourPrev').onclick=()=>prevTour();
+  document.getElementById('tourNext').onclick=()=>nextTour();
+  document.getElementById('tourPlay').onclick=()=>setTourPlaying(!tourState.playing);
+}
+
+function startTour(){
+  if(tourState.active) return;
+  closeModal(); closeDrawer();
+  const row=INTAKE_ROWS.find(x=>x.id==='ia-lin');
+  tourState.backup={
+    row: row ? Object.assign({}, row) : null,
+    intakeId: uiState.intakeId, intakeSigned: uiState.intakeSigned, intakeConclusion: uiState.intakeConclusion, intakeMode: uiState.intakeMode,
+    miniPatient: uiState.miniPatient, miniFocus: uiState.miniFocus, miniNewClient: uiState.miniNewClient,
+    miniIntake: uiState.miniIntake ? Object.assign({}, uiState.miniIntake) : null, miniSheet: uiState.miniSheet,
+    tourReviewDone: uiState.tourReviewDone, consultViewAs: uiState.consultViewAs
+  };
+  ensureTourLayer();
+  tourState.active=true; tourState.index=0; tourState.playing=true; tourState.elapsed=0;
+  document.getElementById('tourLayer').classList.add('on');
+  document.body.classList.add('tour-active');
+  goTourStep(0);
+}
+
+function exitTour(){
+  if(!tourState.active) return;
+  tourState.active=false;
+  clearTimeout(tourState.timer); clearInterval(tourState.tick);
+  const layer=document.getElementById('tourLayer'); if(layer) layer.classList.remove('on');
+  document.body.classList.remove('tour-active');
+  closeModal();
+  const b=tourState.backup;
+  if(b){
+    const row=INTAKE_ROWS.find(x=>x.id==='ia-lin');
+    if(row && b.row) Object.assign(row,b.row);
+    uiState.intakeId=b.intakeId; uiState.intakeSigned=b.intakeSigned; uiState.intakeConclusion=b.intakeConclusion; uiState.intakeMode=b.intakeMode;
+    uiState.miniPatient=b.miniPatient; uiState.miniFocus=b.miniFocus; uiState.miniNewClient=b.miniNewClient;
+    uiState.miniIntake=b.miniIntake; uiState.miniSheet=b.miniSheet; uiState.tourReviewDone=b.tourReviewDone; uiState.consultViewAs=b.consultViewAs;
+  }
+  tourState.backup=null;
+  handleRoute();
+}
+
+function goTourStep(index){
+  if(!tourState.active) return;
+  if(index<0 || index>=TOUR_STEPS.length) return;
+  clearTimeout(tourState.timer); clearInterval(tourState.tick);
+  tourState.index=index; tourState.elapsed=0; tourFocusToken++;
+  const s=TOUR_STEPS[index];
+  if(s.prepare) s.prepare();
+  document.getElementById('tourRole').textContent=s.role;
+  document.getElementById('tourTitle').textContent=s.title;
+  document.getElementById('tourDesc').textContent=s.desc;
+  document.getElementById('tourCount').textContent=`${pad2(index+1)} / ${pad2(TOUR_STEPS.length)}`;
+  document.getElementById('tourProgress').style.width=(index+1)/TOUR_STEPS.length*100+'%';
+  [...document.querySelectorAll('.tour-dot')].forEach((d,i)=>{ d.classList.toggle('on',i===index); d.classList.toggle('done',i<index); });
+  document.getElementById('tourPrev').disabled=index===0;
+  document.getElementById('tourNext').textContent=index===TOUR_STEPS.length-1?'结束演示':'下一步 ›';
+  const route=s.route;
+  go(route);
+  setTimeout(()=>{
+    if(!tourState.active) return;
+    if(s.after) s.after();
+    const token=tourFocusToken;
+    setTimeout(()=>{ if(tourState.active) focusTourTarget(s.target, 0, token); }, 260);
+  }, 180);
+  armTourTimer();
+}
+
+function focusTourTarget(selector, attempt, token){
+  if(!tourState.active || (token !== undefined && token !== tourFocusToken)) return;
+  const tries = attempt || 0;
+  let el=null;
+  try { el=selector ? document.querySelector(selector) : null; } catch(e){}
+  if(!el && selector && tries < 10) { setTimeout(()=>focusTourTarget(selector, tries+1, token), 120); return; }
+  if(!el) el=document.getElementById('content') || document.body;
+  if(el.getBoundingClientRect().width===0 || el.getBoundingClientRect().height===0) el=document.getElementById('content') || document.body;
+  try { el.scrollIntoView({ block:'center', inline:'center', behavior:'auto' }); } catch(e){}
+  setTimeout(()=>{
+    if(!tourState.active || (token !== undefined && token !== tourFocusToken)) return;
+    const r=el.getBoundingClientRect();
+    const pad=8;
+    const spot=document.getElementById('tourSpot');
+    if(!spot) return;
+    spot.style.left=Math.max(4,r.left-pad)+'px';
+    spot.style.top=Math.max(4,r.top-pad)+'px';
+    spot.style.width=Math.max(24,r.width+pad*2)+'px';
+    spot.style.height=Math.max(24,r.height+pad*2)+'px';
+  }, 120);
+}
+
+function armTourTimer(){
+  clearTimeout(tourState.timer); clearInterval(tourState.tick);
+  if(!tourState.playing) return;
+  tourState.startedAt=Date.now();
+  tourState.tick=setInterval(()=>{
+    if(!tourState.active || !tourState.playing) return;
+    const pct=Math.min(100,(Date.now()-tourState.startedAt)/6200*100);
+    const el=document.getElementById('tourProgress');
+    if(el) el.style.width=(tourState.index+1)/TOUR_STEPS.length*100 + pct/TOUR_STEPS.length + '%';
+  },100);
+  tourState.timer=setTimeout(()=>{ if(tourState.active && tourState.playing) nextTour(); },6200);
+}
+
+function setTourPlaying(v){
+  tourState.playing=v;
+  const b=document.getElementById('tourPlay'); if(b) b.textContent=v?'暂停':'播放';
+  if(v) armTourTimer(); else { clearTimeout(tourState.timer); clearInterval(tourState.tick); }
+}
+function nextTour(){
+  if(tourState.index>=TOUR_STEPS.length-1){ exitTour(); toast('业务流程演示结束'); return; }
+  goTourStep(tourState.index+1);
+}
+function prevTour(){ if(tourState.index>0) goTourStep(tourState.index-1); }
+
+
+/* ============================================================
    启动
    ============================================================ */
 let appBooted = false;
@@ -23042,6 +23335,7 @@ function bootDefaultPage() {
     try { history.replaceState(null, '', '#/mini'); } catch (e) { location.hash = '#/mini'; }
   }
   handleRoute();
+  if (new URLSearchParams(location.search).get('tour') === '1') setTimeout(() => { startTour(); const ts = Number(new URLSearchParams(location.search).get('tourStep')); if (ts >= 1 && ts <= TOUR_STEPS.length) goTourStep(ts - 1); }, 450);
   if (new URLSearchParams(location.search).get('apNew') === '1') {
     const qp = new URLSearchParams(location.search).get('phone') || '';
     setTimeout(() => { openApptEditor({ phone: qp }); if (qp) setTimeout(apQueryArchive, 120); }, 180);
