@@ -6067,8 +6067,8 @@ body.tour-active .modal,body.tour-active .overlay.show,body.tour-active .page,bo
   background:#0B1A12;border:1px solid rgba(201,233,143,.25);border-radius:14px;color:#F4F0E5;
   padding:13px 16px 12px;z-index:10002;pointer-events:auto;box-shadow:0 20px 60px rgba(0,0,0,.45)}
 .tour-top{display:flex;align-items:center;gap:8px;margin-bottom:5px}
-.tour-badge{font-family:var(--mono);font-size:7px;letter-spacing:.1em;background:var(--lime);color:#0B3A20;padding:3px 6px;border-radius:3px;font-weight:600}
-.tour-count{font-family:var(--mono);font-size:7px;letter-spacing:.1em;color:rgba(244,240,229,.4)}
+.tour-badge{font-family:var(--font-mono);font-size:7px;letter-spacing:.1em;background:var(--lime);color:#0B3A20;padding:3px 6px;border-radius:3px;font-weight:600}
+.tour-count{font-family:var(--font-mono);font-size:7px;letter-spacing:.1em;color:rgba(244,240,229,.4)}
 .tour-role{font-size:7.5px;color:var(--lime);border:1px solid rgba(201,233,143,.25);background:rgba(201,233,143,.08);padding:2px 6px;border-radius:3px}
 .tour-exit{margin-left:auto;width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:rgba(244,240,229,.7);display:grid;place-items:center;font-size:12px;cursor:pointer}
 .tour-card h3{font-size:13px;line-height:1.35;font-weight:600;margin:0;color:#F4F0E5}
@@ -6079,7 +6079,7 @@ body.tour-active .modal,body.tour-active .overlay.show,body.tour-active .page,bo
 .tour-btn.primary{background:var(--lime);border-color:var(--lime);color:#0B3A20;font-weight:600}
 .tour-btn:disabled{opacity:.35;cursor:not-allowed}
 .tour-dots{display:flex;align-items:center;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
-.tour-dot{width:13px;height:13px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:transparent;color:rgba(244,240,229,.35);font-family:var(--mono);font-size:5.5px;display:grid;place-items:center;cursor:pointer;padding:0}
+.tour-dot{width:13px;height:13px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:transparent;color:rgba(244,240,229,.35);font-family:var(--font-mono);font-size:5.5px;display:grid;place-items:center;cursor:pointer;padding:0}
 .tour-dot.on{background:var(--lime);border-color:var(--lime);color:#0B3A20}
 .tour-dot.done{background:rgba(201,233,143,.35);border-color:rgba(201,233,143,.5);color:#0B3A20}
 .tour-progress{height:2px;background:rgba(255,255,255,.08);border-radius:2px;margin-top:9px;overflow:hidden}
@@ -6092,6 +6092,121 @@ body.tour-active .modal,body.tour-active .overlay.show,body.tour-active .page,bo
   .tour-card p{font-size:8.5px}
   .tour-dots{display:none}
 }
+
+/* ---------- 患者端 · 企业服务（EAP） ---------- */
+.mp-eap{min-height:100%;background:var(--bg);padding-bottom:6px;color:var(--ink)}
+.mp-eap .meap-nav{display:flex;align-items:center;gap:8px;padding:7px 15px 10px;position:sticky;top:0;z-index:6;background:rgba(252,250,243,.94);border-bottom:1px solid rgba(120,105,80,.08);backdrop-filter:blur(10px)}
+.meap-nav .meap-back{width:27px;height:27px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;font-size:13px;color:var(--ink-2);flex:none;cursor:pointer;font-family:inherit}
+.meap-nav .meap-nt{font-size:13px;font-weight:600;line-height:1.2}
+.meap-nav .meap-ns{font-size:8px;color:var(--muted);margin-top:1px}
+.meap-nav .meap-nav-right{margin-left:auto;font-size:8px;color:var(--brand-strong);white-space:nowrap;cursor:pointer}
+.meap-badge{display:inline-flex;align-items:center;border-radius:99px;padding:3px 6px;font-size:6.5px;background:var(--brand-soft);color:var(--brand-strong);white-space:nowrap}
+/* native intro/login */
+.meap-native-hero{margin:11px 14px 0;border-radius:15px;padding:18px 16px 16px;background:linear-gradient(145deg,#0A4D2A,#11804A);color:#F7F3E7;position:relative;overflow:hidden}
+.meap-native-hero:after{content:"";position:absolute;right:-42px;top:-48px;width:150px;height:150px;border-radius:50%;border:1px solid rgba(255,255,255,.16)}
+.meap-native-hero .k{font-family:var(--font-mono);font-size:6px;letter-spacing:.15em;color:rgba(247,243,231,.52);position:relative;z-index:1}
+.meap-native-hero h2{font-family:var(--font-serif);font-size:20px;line-height:1.35;font-weight:500;margin:6px 0 5px;max-width:230px;position:relative;z-index:1}
+.meap-native-hero p{font-size:8px;line-height:1.65;color:rgba(247,243,231,.68);margin:0;max-width:230px;position:relative;z-index:1}
+.meap-native-hero .meap-cta{margin-top:12px;height:29px;border-radius:15px;border:0;background:#F7F3E7;color:#0A4D2A;font-family:inherit;font-size:9px;font-weight:600;padding:0 12px;position:relative;z-index:1;cursor:pointer}
+.meap-native-hero .chips{display:flex;gap:4px;margin-top:9px;position:relative;z-index:1}
+.meap-native-hero .chips span{font-size:6px;color:rgba(247,243,231,.7);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:2px 5px}
+.meap-sec{margin:13px 14px 0}
+.meap-sec-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:7px}
+.meap-sec-head h3{font-size:10px;margin:0;font-weight:600}.meap-sec-head p{font-size:6.5px;color:var(--muted);margin:2px 0 0}
+.meap-points{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}
+.meap-point{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 6px;text-align:center}
+.meap-point i{width:21px;height:21px;border-radius:50%;background:var(--brand-soft);color:var(--brand-strong);display:grid;place-items:center;font-style:normal;font-size:8px;margin:0 auto 4px}
+.meap-point b{display:block;font-size:7.5px}.meap-point span{display:block;font-size:6px;color:var(--muted);line-height:1.45;margin-top:1px}
+.meap-flow{background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 10px}
+.meap-flow-row{display:flex;gap:7px;align-items:flex-start;padding:4px 0}
+.meap-flow-row .n{width:16px;height:16px;border-radius:50%;background:var(--brand-soft);color:var(--brand-strong);display:grid;place-items:center;font-family:var(--font-mono);font-size:6px;flex:none}
+.meap-flow-row b{display:block;font-size:7.5px}.meap-flow-row span{display:block;font-size:6.2px;color:var(--muted);line-height:1.45;margin-top:1px}
+.meap-native-note{margin:10px 14px 0;background:#EDF5E0;border:1px solid #DCE8CE;border-radius:7px;padding:7px 9px;font-size:6.3px;line-height:1.55;color:#5F6D60}
+/* login */
+.meap-login{padding:15px 16px 0}
+.meap-login-brand{text-align:center;padding:8px 0 12px}
+.meap-login-brand .logo{width:42px;height:42px;border-radius:12px;background:var(--brand-strong);color:#F7F3E7;display:grid;place-items:center;font-family:var(--font-serif);font-size:20px;margin:0 auto 8px;box-shadow:0 7px 18px rgba(11,122,58,.2)}
+.meap-login-brand h2{font-family:var(--font-serif);font-size:18px;font-weight:500;margin:0}
+.meap-login-brand p{font-size:7.2px;color:var(--muted);line-height:1.55;margin:4px 0 0}
+.meap-login-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.meap-login-field{margin-bottom:8px}.meap-login-field label{display:block;font-size:7px;color:var(--muted);margin-bottom:3px}
+.meap-login-input{height:32px;border:1px solid var(--line);background:#FBFAF5;border-radius:5px;padding:0 8px;display:flex;align-items:center;gap:6px}
+.meap-login-input input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:inherit;font-size:9px;color:var(--ink)}
+.meap-login-input .send{border:0;background:var(--brand-soft);color:var(--brand-strong);border-radius:3px;padding:4px 5px;font-family:inherit;font-size:6.5px;white-space:nowrap;cursor:pointer}
+.meap-login-btn{width:100%;height:34px;border:0;border-radius:6px;background:var(--brand-strong);color:#fff;font-family:inherit;font-size:9px;font-weight:600;margin-top:3px;cursor:pointer}
+.meap-login-hint{font-size:6.2px;line-height:1.55;color:var(--muted);text-align:center;margin-top:7px}
+.meap-demo{margin-top:9px;background:#F6F2E8;border-radius:5px;padding:6px 7px;font-size:6px;line-height:1.6;color:#8B897C;text-align:center}
+/* H5 store */
+.meap-h5{background:#F8F4E8;min-height:100%;--ebrand:#0E6B38;--edeep:#0A4D2A;--esoft:#EDF5E0;--eaccent:#C9E98F}
+.meap-h5 .meap-nav{background:rgba(248,244,232,.94);border-bottom-color:rgba(120,90,70,.1)}
+.meap-h5 .meap-nt{color:#17251C}.meap-h5 .meap-ns{color:#8A9387}
+.meap-h5 .meap-nav-right{color:var(--ebrand)}
+.meap-h5 .meap-back{border-color:#E4DCCB;color:#657065}
+.meap-store-user{display:flex;align-items:center;gap:7px;padding:10px 14px 0}
+.meap-store-avatar{width:25px;height:25px;border-radius:50%;background:var(--esoft);color:var(--ebrand);display:grid;place-items:center;font-size:9px;flex:none}
+.meap-store-user b{display:block;font-size:7.5px}.meap-store-user span{display:block;font-size:6.2px;color:#8A9387;margin-top:1px}
+.meap-store-tag{margin-left:auto;font-size:5.8px;color:var(--ebrand);background:var(--esoft);border-radius:99px;padding:3px 5px}
+.meap-h5-hero{margin:9px 14px 0;border-radius:12px;padding:13px 12px 11px;background:linear-gradient(145deg,var(--edeep),var(--ebrand));color:#fff;position:relative;overflow:hidden}
+.meap-h5-hero:after{content:"";position:absolute;right:-35px;top:-40px;width:130px;height:130px;border-radius:50%;border:1px solid rgba(255,255,255,.18)}
+.meap-h5-hero .k{font-family:var(--font-mono);font-size:5.5px;letter-spacing:.14em;color:rgba(255,255,255,.55)}
+.meap-h5-hero h2{font-family:var(--font-serif);font-size:17px;line-height:1.3;font-weight:400;margin:4px 0 2px;position:relative;z-index:1}
+.meap-h5-hero p{font-size:6.5px;line-height:1.5;color:rgba(255,255,255,.64);margin:0}
+.meap-benefits{display:flex;gap:4px;margin-top:9px;position:relative;z-index:1}
+.meap-benefits div{flex:1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.13);border-radius:5px;padding:4px 5px}
+.meap-benefits b{display:block;font-size:9px;font-weight:500}.meap-benefits span{display:block;font-size:5.2px;color:rgba(255,255,255,.55);margin-top:1px}
+.meap-cats{display:flex;gap:4px;overflow-x:auto;margin:9px 14px 0;padding-bottom:1px;scrollbar-width:none}.meap-cats::-webkit-scrollbar{display:none}
+.meap-cat{border:1px solid #E4DCCB;background:#fff;border-radius:99px;padding:4px 7px;font-family:inherit;font-size:6.3px;color:#6F7A6F;white-space:nowrap;cursor:pointer}
+.meap-cat.on{background:var(--ebrand);border-color:var(--ebrand);color:#fff}
+.meap-services{margin:8px 14px 0;display:flex;flex-direction:column;gap:6px}
+.meap-svc{background:#fff;border:1px solid #E8E0D0;border-radius:8px;padding:8px;display:flex;gap:7px;cursor:pointer}
+.meap-svc:active{border-color:var(--ebrand)}
+.meap-svc-ico{width:32px;height:32px;border-radius:7px;background:var(--esoft);color:var(--ebrand);display:grid;place-items:center;font-size:12px;flex:none}
+.meap-svc-main{min-width:0;flex:1}
+.meap-svc-top{display:flex;gap:4px;align-items:flex-start}.meap-svc-top b{font-size:8.2px;line-height:1.3;flex:1}
+.meap-cov{font-size:5.2px;border-radius:2px;padding:1px 3px;background:var(--esoft);color:var(--ebrand);white-space:nowrap}
+.meap-cov.points{background:#FBF3E1;color:#A87525}.meap-cov.self{background:#F9ECE8;color:#B34B3F}
+.meap-svc-desc{font-size:6px;line-height:1.45;color:#8A9387;margin:2px 0 3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meap-svc-meta{display:flex;gap:3px;flex-wrap:wrap}.meap-svc-meta span{font-size:5.3px;color:#8A9387;background:#F6F2E8;border-radius:2px;padding:1px 3px}
+.meap-svc-price{margin-left:auto;text-align:right;flex:none}.meap-svc-price b{display:block;font-size:8px;color:var(--ebrand);font-weight:600}.meap-svc-price span{display:block;font-size:5px;color:#8A9387;margin-top:1px}
+.meap-empty{text-align:center;padding:24px 8px;font-size:7px;color:#8A9387}
+.meap-h5-note{margin:9px 14px 0;background:var(--esoft);border:1px solid rgba(120,80,80,.12);border-radius:6px;padding:6px 8px;font-size:5.8px;line-height:1.55;color:#756A64}
+/* H5 detail/booking/success/orders */
+.meap-h5 .meap-detail-card{margin:9px 14px 0;background:#fff;border:1px solid #E8E0D0;border-radius:9px;padding:11px}
+.meap-h5 .meap-detail-cat{display:inline-block;font-size:5.5px;color:var(--ebrand);background:var(--esoft);border-radius:2px;padding:2px 4px}
+.meap-h5 .meap-detail-card h2{font-family:var(--font-serif);font-size:17px;font-weight:500;line-height:1.3;margin:5px 0 3px}
+.meap-h5 .meap-detail-card p{font-size:6.5px;line-height:1.6;color:#8A9387;margin:0}
+.meap-facts{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:7px}
+.meap-fact{background:#FBFAF5;border:1px solid #EEE7D8;border-radius:4px;padding:4px 5px}.meap-fact span{display:block;font-size:5px;color:#8A9387}.meap-fact b{display:block;font-size:6.3px;margin-top:1px;font-weight:500}
+.meap-price-box{margin:7px 14px 0;background:#fff;border:1px solid #E8E0D0;border-radius:7px;padding:8px 9px}
+.meap-price-row{display:flex;justify-content:space-between;gap:6px;padding:3px 0;font-size:6.3px;color:#7B8579}.meap-price-row b{color:#17251C;font-weight:500}
+.meap-price-total{border-top:1px dashed #EEE7D8;margin-top:4px;padding-top:6px;display:flex;justify-content:space-between;align-items:flex-end}.meap-price-total span{font-size:6px;color:#8A9387}.meap-price-total b{font-family:var(--font-serif);font-size:17px;color:var(--ebrand);font-weight:500}
+.meap-detail-note{margin:7px 14px 0;background:var(--esoft);border-radius:6px;padding:6px 8px;font-size:5.8px;line-height:1.55;color:#756A64}
+.meap-cta{position:sticky;bottom:0;margin-top:9px;background:rgba(248,244,232,.96);border-top:1px solid #E8E0D0;padding:7px 14px;display:flex;align-items:center;gap:7px;backdrop-filter:blur(8px);z-index:7}
+.meap-cta .price{flex:1}.meap-cta .price small{display:block;font-size:5.5px;color:#8A9387}.meap-cta .price b{font-size:11px;color:var(--ebrand)}
+.meap-cta .btn-main{height:31px;border:0;border-radius:5px;background:var(--ebrand);color:#fff;font-family:inherit;font-size:8px;font-weight:600;padding:0 12px;cursor:pointer}
+/* booking */
+.meap-book{padding:9px 14px 0}
+.meap-book-card{background:#fff;border:1px solid #E8E0D0;border-radius:8px;padding:9px;margin-bottom:6px}
+.meap-book-card h3{font-size:8px;margin:0 0 6px;font-weight:600}
+.meap-modes{display:flex;gap:4px;flex-wrap:wrap}.meap-mode{border:1px solid #E8E0D0;background:#fff;border-radius:4px;padding:5px 6px;font-family:inherit;font-size:6px;color:#6F7A6F;cursor:pointer}.meap-mode.on{background:var(--esoft);border-color:var(--ebrand);color:var(--ebrand);font-weight:600}
+.meap-slots{display:grid;grid-template-columns:1fr 1fr;gap:4px}.meap-slot{border:1px solid #E8E0D0;background:#fff;border-radius:4px;padding:5px;text-align:left;font-family:inherit;font-size:5.8px;color:#6F7A6F;cursor:pointer}.meap-slot b{display:block;font-size:6.5px;color:#17251C;margin-bottom:1px}.meap-slot.on{background:var(--esoft);border-color:var(--ebrand);color:var(--ebrand)}.meap-slot.on b{color:var(--ebrand)}
+.meap-book-note{background:var(--esoft);border-radius:5px;padding:6px 7px;font-size:5.8px;line-height:1.55;color:#746862}
+/* success / orders */
+.meap-success{padding:22px 16px 0;text-align:center}
+.meap-success .ok{width:46px;height:46px;border-radius:50%;background:var(--esoft);color:var(--ebrand);display:grid;place-items:center;font-size:20px;margin:0 auto 8px}
+.meap-success h2{font-family:var(--font-serif);font-size:18px;font-weight:500;margin:0}
+.meap-success p{font-size:7px;line-height:1.6;color:#8A9387;margin:4px 0 0}
+.meap-order-card{margin-top:10px;background:#fff;border:1px solid #E8E0D0;border-radius:8px;padding:9px;text-align:left}
+.meap-order-card .top{display:flex;justify-content:space-between;gap:6px}.meap-order-card b{font-size:7.5px}.meap-order-card .status{font-size:5.5px;color:#A87525;background:#FBF3E1;border-radius:2px;padding:2px 3px}
+.meap-order-card .row{display:flex;justify-content:space-between;gap:6px;border-top:1px dashed #EEE7D8;margin-top:5px;padding-top:4px;font-size:6px;color:#7B8579}.meap-order-card .row strong{color:#17251C;font-weight:500}
+.meap-qr{width:104px;height:104px;margin:10px auto 0;border:1px solid #E8E0D0;border-radius:6px;background:#fff;padding:6px;display:grid;grid-template-columns:repeat(9,1fr);gap:2px}.meap-qr i{background:#2B3A2F;border-radius:1px}.meap-qr i:nth-child(3n){background:var(--ebrand)}.meap-qr i:nth-child(5n){background:#8A9387}
+.meap-qr-hint{font-size:5.8px;color:#8A9387;margin-top:4px}
+.meap-success-actions{display:flex;gap:5px;margin-top:10px}.meap-success-actions button{flex:1;height:29px;border-radius:5px;font-family:inherit;font-size:7px;cursor:pointer}.meap-success-actions .sec{background:#fff;border:1px solid #E8E0D0;color:#6F7A6F}.meap-success-actions .main{background:var(--ebrand);border:0;color:#fff;font-weight:600}
+.meap-orders{padding:9px 14px 0}
+.meap-order-tabs{display:flex;gap:4px;margin-bottom:7px}.meap-otab{border:1px solid #E8E0D0;background:#fff;border-radius:99px;padding:3px 6px;font-family:inherit;font-size:5.8px;color:#6F7A6F}.meap-otab.on{background:var(--ebrand);border-color:var(--ebrand);color:#fff}
+.meap-order-item{background:#fff;border:1px solid #E8E0D0;border-radius:7px;padding:8px;margin-bottom:5px}.meap-order-item .top{display:flex;justify-content:space-between;gap:5px}.meap-order-item b{font-size:7px}.meap-order-item .status{font-size:5.3px;color:#A87525;background:#FBF3E1;border-radius:2px;padding:1px 3px}.meap-order-item .status.done{background:var(--esoft);color:var(--ebrand)}.meap-order-item p{font-size:5.8px;color:#8A9387;line-height:1.45;margin:3px 0 0}.meap-order-item .bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed #EEE7D8;margin-top:4px;padding-top:4px;font-size:5.6px;color:#8A9387}.meap-order-item .bottom button{border:0;background:transparent;color:var(--ebrand);font-family:inherit;font-size:5.8px;cursor:pointer}
+.meap-h5 .meap-native-note{display:none}
+.mp-tabbar .mp-tab .meap-eap-dot{position:absolute;top:5px;right:11px;width:4px;height:4px;border-radius:50%;background:var(--clay)}
 </style>
 </head>
 <body>
@@ -8462,6 +8577,14 @@ const uiState = {
   logicFrom: 'admin/dashboard',
   clientAssetTab: 'projects',
   miniPatient: 'home',
+  eapAuthed: false,
+  eapEnterprise: 'fnu',
+  eapScreen: 'intro',
+  eapProduct: null,
+  eapCategory: '全部',
+  eapMode: '线上',
+  eapSlot: null,
+  eapOrder: null,
   miniCoach: 'work',
   miniFocus: 'patient',
   miniAuthDismissedId: '',
@@ -13752,7 +13875,10 @@ function renderEapListPage() {
     <div class="card eap-list-card">
       <div class="card-head bordered">
         <div><div class="card-title">企业福利账户</div><div class="card-sub">每家企业一套独立的预算、覆盖规则与商品货架</div></div>
-        <button class="btn btn-primary btn-sm" data-action="eap-create">${icon('plus', 14)} 创建企业</button>
+        <div class="row" style="gap:6px">
+          <button class="btn btn-sm" data-action="eap-shop-config">${icon('smartphone', 13)} 企业服务装修</button>
+          <button class="btn btn-primary btn-sm" data-action="eap-create">${icon('plus', 14)} 创建企业</button>
+        </div>
       </div>
       <div class="ga-filter-bar eap-filter-bar">
         <div class="search-wrap">${icon('search', 14)}<input class="input" id="eapKeyword" placeholder="搜索企业 / 联系人" value="${escapeHtml(uiState.eapKeyword)}"></div>
@@ -14304,6 +14430,43 @@ function openEapPlanEditor(ent) {
   });
 }
 
+function openMpEapShopEditor(entId) {
+  const id = MP_EAP_ENTERPRISES[entId] ? entId : 'fnu';
+  const e = MP_EAP_ENTERPRISES[id];
+  const cats = Array.from(new Set(e.services.map(s => s.cat)));
+  const enabled = e.enabledCats || cats;
+  const themes = [
+    ['rose', '妇联 · 温暖玫红'], ['green', '科技 · 青绿'], ['blue', '教育 · 沉静蓝']
+  ];
+  openModal({
+    title:'企业服务装修',
+    sub:'仅作用于登录后的「企业服务」H5 页面；小程序首页、商城、疗愈、我的与底部 Tab 保持青禾默认主题。',
+    body:`<div class="field"><label>选择企业</label><select class="select" id="mpEapShopEnt" onchange="openMpEapShopEditor(this.value)">${Object.values(MP_EAP_ENTERPRISES).map(x => `<option value="${x.id}" ${x.id === id ? 'selected' : ''}>${escapeHtml(x.name)}</option>`).join('')}</select></div>
+      <div class="field"><label>企业主题色</label><select class="select" id="mpEapShopTheme">${themes.map(([k, t]) => `<option value="${k}" ${e.theme === k ? 'selected' : ''}>${t}</option>`).join('')}</select></div>
+      <div class="field"><label>服务首页标题</label><input class="input" id="mpEapShopTitle" value="${escapeHtml(e.heroTitle)}"></div>
+      <div class="field"><label>首页副标题</label><input class="input" id="mpEapShopSub" value="${escapeHtml(e.heroSub)}"></div>
+      <div class="field"><label>服务范围</label><div id="mpEapShopServices" style="display:flex;flex-wrap:wrap;gap:8px 14px">${cats.map(c => `<label class="eap-inline-check"><input type="checkbox" value="${c}" ${enabled.includes(c) ? 'checked' : ''}> ${c}</label>`).join('')}</div></div>
+      <div class="eap-employee-notice" style="margin-top:4px"><span>${icon('shield', 14)}</span><div><b>主题隔离</b><p>企业主题只改变登录后的 H5 内容区，不会改变小程序原生导航、底部 Tab 与未登录介绍页。</p></div></div>`,
+    footer:`<button class="btn" data-action="close-modal">取消</button><button class="btn btn-primary" data-action="eap-shop-save" data-id="${id}">保存并同步员工端</button>`
+  });
+}
+
+function saveMpEapShopEditor() {
+  const id = ($('#mpEapShopEnt') || {}).value || 'fnu';
+  const e = MP_EAP_ENTERPRISES[id];
+  if (!e) return;
+  const theme = ($('#mpEapShopTheme') || {}).value || 'green';
+  const title = ($('#mpEapShopTitle') || {}).value.trim();
+  const sub = ($('#mpEapShopSub') || {}).value.trim();
+  const enabled = Array.from(document.querySelectorAll('#mpEapShopServices input:checked')).map(x => x.value);
+  if (!title) return toast('请填写服务首页标题', 'warn');
+  if (!enabled.length) return toast('至少保留一个服务范围', 'warn');
+  e.theme = theme; e.heroTitle = title; e.heroSub = sub; e.enabledCats = enabled;
+  closeModal();
+  toast('企业服务装修已保存，员工端立即生效');
+  if (getRoute() === 'admin/eap') go('admin/eap');
+}
+
 function openEapProductEditor(ent, entitlementId) {
   const en = entitlementId ? EAP_ENTITLEMENTS.find(x => x.id === entitlementId) : null;
   const existing = eapEntitlements(ent.id).map(x => x.catalogId);
@@ -14506,6 +14669,8 @@ document.addEventListener('click', function (e) {
     }
     case 'eap-check': el.classList.toggle('on'); break;
     case 'eap-settle-detail': openEapSettlementDetail(eapEnterpriseById(el.dataset.ent), el.dataset.id); break;
+    case 'eap-shop-config': openMpEapShopEditor(el.dataset.id || uiState.eapEnterprise || 'fnu'); break;
+    case 'eap-shop-save': saveMpEapShopEditor(); break;
     case 'eap-toast': toast(el.dataset.msg || '操作成功（演示）'); break;
     case 'eap-preview': {
       const ent = eapEnterpriseById(el.dataset.id);
@@ -14723,7 +14888,7 @@ function renderIntakePage() {
     .ia-sec{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
     .ia-sec-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:9px}
     .ia-sec-title{display:flex;align-items:center;gap:8px}
-    .ia-sec-num{font-family:var(--mono);font-size:8px;color:var(--brand);border:1px solid var(--brand-line);background:var(--brand-soft);border-radius:4px;padding:2px 5px}
+    .ia-sec-num{font-family:var(--font-mono);font-size:8px;color:var(--brand);border:1px solid var(--brand-line);background:var(--brand-soft);border-radius:4px;padding:2px 5px}
     .ia-sec h3{font-size:12px;margin:0;font-weight:600}
     .ia-sec-sub{font-size:9px;color:var(--muted);margin:3px 0 0;line-height:1.6}
     .ia-chips{display:flex;gap:5px;flex-wrap:wrap;margin:2px 0 9px}
@@ -14731,7 +14896,7 @@ function renderIntakePage() {
     .ia-chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
     .ia-chip.on:after{content:'✓';font-size:7px;margin-left:4px}
     .ia-scale{display:flex;gap:2px;flex-wrap:wrap}
-    .ia-scale button{width:23px;height:23px;border-radius:4px;border:1px solid var(--line);background:#fff;font-family:var(--mono);font-size:8px;color:var(--muted)}
+    .ia-scale button{width:23px;height:23px;border-radius:4px;border:1px solid var(--line);background:#fff;font-family:var(--font-mono);font-size:8px;color:var(--muted)}
     .ia-scale button.on{background:var(--brand);border-color:var(--brand);color:#fff}
     .ia-risk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-bottom:8px}
     .ia-risk{border:1px solid var(--line);border-radius:6px;padding:7px;background:#fff;text-align:left}
@@ -14739,7 +14904,7 @@ function renderIntakePage() {
     .ia-risk.on{border-color:var(--brand);background:var(--brand-soft)}
     .ia-summary{position:sticky;top:74px}
     .ia-summary-head{background:linear-gradient(145deg,var(--brand-strong),var(--brand));border-radius:9px;padding:13px;color:#F5F1E2}
-    .ia-summary-head .k{font-family:var(--mono);font-size:7px;letter-spacing:.12em;color:rgba(245,241,226,.55)}
+    .ia-summary-head .k{font-family:var(--font-mono);font-size:7px;letter-spacing:.12em;color:rgba(245,241,226,.55)}
     .ia-summary-head h3{font-family:var(--serif);font-size:20px;font-weight:500;margin:5px 0 2px}
     .ia-summary-head p{font-size:9px;color:rgba(245,241,226,.7);margin:0}
     .ia-summary-body{background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 9px 9px;padding:11px 12px}
@@ -14814,7 +14979,7 @@ function renderIntakeDetailPage() {
     .ia-top-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #EEE8DA;margin-top:14px;padding-top:13px}
     .ia-top-hint{margin-left:auto;font-size:9.5px;color:var(--muted);line-height:1.5;text-align:right}
     .ia-detail-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;margin:2px 0 14px}
-    .ia-detail-kicker{font-family:var(--mono);font-size:8px;letter-spacing:.13em;color:var(--muted);margin-bottom:5px}
+    .ia-detail-kicker{font-family:var(--font-mono);font-size:8px;letter-spacing:.13em;color:var(--muted);margin-bottom:5px}
     .ia-detail-title{font-family:var(--serif);font-size:25px;font-weight:500;color:var(--ink);line-height:1.2}
     .ia-detail-title span{font-family:var(--sans);font-size:12px;color:var(--muted);font-weight:400;margin-left:4px}
     .ia-detail-meta{font-size:11px;color:var(--muted);margin-top:5px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
@@ -14825,7 +14990,7 @@ function renderIntakeDetailPage() {
     .ia-block{padding:20px 26px;border-bottom:1px solid #EEE8DA}
     .ia-block:last-child{border-bottom:0}
     .ia-block-head{display:flex;align-items:flex-start;gap:9px;margin-bottom:15px}
-    .ia-block-num{width:22px;height:22px;border-radius:6px;background:#EAF1F8;color:#4A5E7A;font-family:var(--mono);font-size:10px;display:grid;place-items:center;font-weight:600;flex:none}
+    .ia-block-num{width:22px;height:22px;border-radius:6px;background:#EAF1F8;color:#4A5E7A;font-family:var(--font-mono);font-size:10px;display:grid;place-items:center;font-weight:600;flex:none}
     .ia-block-head h3{font-size:14px;line-height:1.3;margin:0;font-weight:600;color:var(--ink)}
     .ia-block-head p{font-size:10.5px;line-height:1.6;color:var(--muted);margin:2px 0 0}
     .ia-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}
@@ -14842,7 +15007,7 @@ function renderIntakeDetailPage() {
     .ia-chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
     .ia-chip.on:after{content:'✓';font-size:8px;margin-left:4px}
     .ia-scale{display:flex;gap:3px;flex-wrap:wrap}
-    .ia-scale button{width:27px;height:27px;border-radius:5px;border:1px solid var(--line);background:#fff;font-family:var(--mono);font-size:9px;color:var(--muted)}
+    .ia-scale button{width:27px;height:27px;border-radius:5px;border:1px solid var(--line);background:#fff;font-family:var(--font-mono);font-size:9px;color:var(--muted)}
     .ia-scale button.on{background:var(--brand);border-color:var(--brand);color:#fff}
     .ia-scale-row{display:flex;align-items:center;gap:12px;padding:5px 0}
     .ia-scale-row > span{width:72px;flex:none;font-size:10.5px;color:var(--muted)}
@@ -19284,7 +19449,7 @@ function mpStatus() {
 
 function mpTabbar(who) {
   const tabs = who === 'patient'
-    ? [['home','首页','home'],['mall','商城','bag'],['heal','疗愈','wind'],['me','我的','user']]
+    ? [['home','首页','home'],['mall','商城','bag'],['eap','企业服务','building'],['heal','疗愈','wind'],['me','我的','user']]
     : [['work','工作台','grid'],['clients','来访','users'],['growth','提升','book'],['me','我的','user']];
   const active = who === 'patient' ? uiState.miniPatient : uiState.miniCoach;
   return `<div class="mp-tabbar">${tabs.map(([k, l, ic]) => `
@@ -19315,7 +19480,7 @@ function renderMiniPage() {
         <p>患者与咨询师两端，与机构后台数据实时互通。下方为可点击的高保真预览，试试切换底部标签与预约流程。</p>
       </div>
       <div class="mini-chips">
-        <span class="mini-chip"><i></i> 患者端 · 4 个主页面</span>
+        <span class="mini-chip"><i></i> 患者端 · 5 个主页面</span>
         <span class="mini-chip"><i style="background:var(--clay)"></i> 咨询师端 · 4 个主页面</span>
         <span class="mini-chip">${icon('sparkles',12)} 可交互演示</span>
       </div>
@@ -19336,12 +19501,206 @@ function renderMiniPage() {
 }
 
 function patientTabVisible() {
-  return ['home', 'mall', 'heal', 'me'].includes(uiState.miniPatient);
+  return ['home', 'mall', 'eap', 'heal', 'me'].includes(uiState.miniPatient);
+}
+
+/* ============================================================
+   患者端 · 企业服务（EAP）数据与页面
+   - 小程序原生壳保持青禾默认主题
+   - 登录后企业服务 H5 内容使用企业主题
+   ============================================================ */
+const MP_EAP_THEMES = {
+  rose: { brand:'#B04B6B', deep:'#762E46', soft:'#FBEDF1', accent:'#E7B5C4' },
+  green:{ brand:'#0E6B38', deep:'#0A4D2A', soft:'#EDF5E0', accent:'#C9E98F' },
+  blue: { brand:'#466A96', deep:'#2C496D', soft:'#EEF3FA', accent:'#B9D0EA' }
+};
+
+const MP_EAP_ENTERPRISES = {
+  fnu: {
+    id:'fnu', name:'杭州市西湖区妇女联合会', short:'西湖妇联', logo:'妇', employee:'林女士', dept:'权益部',
+    theme:'rose', heroTitle:'她的力量，值得被好好照顾',
+    heroSub:'为妇联系统员工与家庭提供心理关怀、亲子沟通与压力支持。',
+    balance:'¥1,280', points:680, consultLeft:2, groupLeft:4,
+    services:[
+      { id:'fnu-assess', cat:'心理评估', name:'女性情绪与压力评估', desc:'由评估师完成一次结构化初评，了解情绪、睡眠、压力与家庭角色负荷。', duration:'50 分钟', mode:'线上 / 妇联场地', coverage:'企业全额', price:'免费', type:'assessment', tone:'评估', priceNote:'企业福利支付 ¥300' },
+      { id:'fnu-consult', cat:'心理咨询', name:'一对一心理咨询', desc:'围绕情绪、婚姻家庭、亲子关系或职场压力，与咨询师进行一对一谈话。', duration:'50 分钟', mode:'到店 / 线上', coverage:'企业 80% + 自付', price:'自付 ¥120', type:'counseling', tone:'咨询', priceNote:'企业支付 ¥480 · 员工自付 ¥120' },
+      { id:'fnu-training', cat:'培训讲座', name:'家庭沟通与亲子教育', desc:'面向妇联员工的家庭沟通讲座，涵盖作业冲突、青春期对话与家庭情绪。', duration:'90 分钟', mode:'妇联场地', coverage:'企业全额', price:'免费', type:'training', tone:'培训', priceNote:'企业全额支付 · 每人 1 个名额' },
+      { id:'fnu-group', cat:'团体工作坊', name:'女性压力复原小组', desc:'四次连续团体，从压力识别、边界练习到支持网络，适合想轻量开始的同事。', duration:'4 次 × 90 分钟', mode:'妇联场地', coverage:'积分抵扣', price:'600 积分', type:'group', tone:'团体', priceNote:'积分 600 · 企业福利承担' },
+      { id:'fnu-self', cat:'自助课程', name:'7 天睡眠与情绪修复', desc:'每天 12 分钟的自助练习，包含睡眠日志、呼吸练习与睡前放松。', duration:'7 天 · 每天 12 分钟', mode:'随时开始', coverage:'免费', price:'免费', type:'self', tone:'自助', priceNote:'企业全额 · 无需预约' },
+      { id:'fnu-crisis', cat:'危机支持', name:'24 小时心理支持热线', desc:'当情绪突然失控或遇到危机事件时，可直接拨打企业心理支持热线。', duration:'24 小时', mode:'电话', coverage:'免费', price:'免费', type:'crisis', tone:'热线', priceNote:'企业全额 · 无需下单' },
+      { id:'fnu-leadership', cat:'培训讲座', name:'女性管理者沟通与压力', desc:'面向妇联系统管理者的沟通与压力管理讲座，练习边界、反馈与团队支持。', duration:'120 分钟', mode:'妇联场地 / 直播', coverage:'企业全额', price:'免费', type:'training', tone:'培训', priceNote:'企业全额 · 每场限 25 人' },
+      { id:'fnu-parent', cat:'培训讲座', name:'亲子沟通训练营', desc:'四次连续的家庭沟通练习，覆盖作业冲突、青春期对话与家庭情绪。', duration:'4 次 × 120 分钟', mode:'妇联场地', coverage:'企业 80% + 自付', price:'自付 ¥99', type:'training', tone:'培训', priceNote:'企业支付 ¥400 · 员工自付 ¥99' },
+      { id:'fnu-mind', cat:'自助课程', name:'正念减压入门', desc:'每天 10 分钟的正念练习，适合在工作间隙重新安顿注意力。', duration:'7 天 · 每天 10 分钟', mode:'随时开始', coverage:'免费', price:'免费', type:'self', tone:'自助', priceNote:'企业全额 · 无需预约' },
+      { id:'fnu-care', cat:'团体工作坊', name:'家庭照护者支持小组', desc:'面向承担家庭照护责任的员工，四次小组支持与压力释放。', duration:'4 次 × 90 分钟', mode:'妇联场地', coverage:'积分抵扣', price:'400 积分', type:'group', tone:'团体', priceNote:'积分 400 · 企业福利承担' },
+      { id:'fnu-couple', cat:'团体工作坊', name:'伴侣沟通工作坊', desc:'以非暴力沟通为基础的伴侣对话练习，可携带伴侣共同参加。', duration:'2 次 × 150 分钟', mode:'妇联场地', coverage:'员工自付', price:'¥199', type:'group', tone:'团体', priceNote:'企业福利不覆盖 · 员工自付 ¥199' }
+    ]
+  },
+  tech: {
+    id:'tech', name:'远山科技有限公司', short:'远山科技', logo:'远', employee:'沈知微', dept:'产品设计',
+    theme:'green', heroTitle:'把状态照顾好，才能走得更远',
+    heroSub:'为远山科技员工提供的睡眠、压力、职业倦怠与管理者支持。',
+    balance:'¥1,280', points:680, consultLeft:3, groupLeft:4,
+    services:[
+      { id:'tech-assess', cat:'心理评估', name:'睡眠与压力初评', desc:'由评估师完成一次结构化初评，了解睡眠、压力与工作状态，评估后给出建议。', duration:'50 分钟', mode:'线上 / 企业场地', coverage:'企业全额', price:'免费', type:'assessment', tone:'评估', priceNote:'企业福利支付 ¥300' },
+      { id:'tech-consult', cat:'心理咨询', name:'一对一心理咨询', desc:'围绕睡眠、焦虑、职业倦怠或职场关系，与咨询师进行一对一谈话。', duration:'50 分钟', mode:'企业现场 / 到店 / 线上', coverage:'企业 80% + 自付', price:'自付 ¥120', type:'counseling', tone:'咨询', priceNote:'企业支付 ¥480 · 员工自付 ¥120' },
+      { id:'tech-training', cat:'培训讲座', name:'高压团队的睡眠与情绪管理', desc:'面向团队负责人的 90 分钟讲座，识别压力信号、睡眠修复与团队支持。', duration:'90 分钟', mode:'企业场地 / 直播', coverage:'企业全额', price:'免费', type:'training', tone:'培训', priceNote:'企业全额 · 每场限 30 人' },
+      { id:'tech-group', cat:'团体工作坊', name:'睡眠修复工作坊 · 第 3 期', desc:'四次连续团体，从睡眠日志、刺激控制到睡前放松，适合想先轻量尝试的同事。', duration:'4 次 × 90 分钟', mode:'企业场地', coverage:'积分抵扣', price:'600 积分', type:'group', tone:'团体', priceNote:'积分 600 · 企业福利承担' },
+      { id:'tech-self', cat:'自助课程', name:'情绪急救工具包', desc:'五个 3 分钟练习，在情绪突然上来时随时使用。', duration:'5 个练习', mode:'随时使用', coverage:'免费', price:'免费', type:'self', tone:'自助', priceNote:'企业全额 · 无需预约' },
+      { id:'tech-crisis', cat:'危机支持', name:'EAP 危机响应', desc:'遇到自伤、伤人风险或突发危机事件时，启动企业 EAP 危机响应流程。', duration:'24 小时', mode:'电话 / 现场', coverage:'免费', price:'免费', type:'crisis', tone:'热线', priceNote:'企业全额 · 机构负责人联动' },
+      { id:'tech-manager', cat:'培训讲座', name:'管理者沟通与团队支持', desc:'面向团队负责人的沟通与支持培训，识别成员压力信号并建立转介路径。', duration:'120 分钟', mode:'企业场地 / 直播', coverage:'企业全额', price:'免费', type:'training', tone:'培训', priceNote:'企业全额 · 每场限 30 人' },
+      { id:'tech-parent', cat:'培训讲座', name:'亲子沟通训练营', desc:'四次连续的家庭沟通练习，覆盖作业冲突、青春期对话与家庭情绪。', duration:'4 次 × 120 分钟', mode:'企业场地', coverage:'企业 80% + 自付', price:'自付 ¥99', type:'training', tone:'培训', priceNote:'企业支付 ¥400 · 员工自付 ¥99' },
+      { id:'tech-mind', cat:'团体工作坊', name:'正念减压 8 周课', desc:'八周正念减压课程，适合长期高压、注意力分散或睡眠不稳的员工。', duration:'8 次 × 90 分钟', mode:'企业场地 / 线上', coverage:'积分抵扣', price:'800 积分', type:'group', tone:'团体', priceNote:'积分 800 · 企业福利承担' },
+      { id:'tech-new', cat:'团体工作坊', name:'新员工适应小组', desc:'入职 6 个月内员工的同伴支持小组，聊适应、协作与期待。', duration:'4 次 × 60 分钟', mode:'企业场地', coverage:'免费', price:'免费', type:'group', tone:'团体', priceNote:'企业全额 · 每期限 12 人' },
+      { id:'tech-couple', cat:'团体工作坊', name:'伴侣沟通工作坊', desc:'以非暴力沟通为基础的伴侣对话练习，可携带伴侣共同参加。', duration:'2 次 × 150 分钟', mode:'线下', coverage:'员工自付', price:'¥299', type:'group', tone:'团体', priceNote:'企业福利不覆盖 · 员工自付 ¥299' }
+    ]
+  }
+};
+
+function mpEapEnt(){ return MP_EAP_ENTERPRISES[uiState.eapEnterprise] || MP_EAP_ENTERPRISES.fnu; }
+function mpEapTheme(){ return MP_EAP_THEMES[mpEapEnt().theme] || MP_EAP_THEMES.green; }
+function mpEapVars(){ const t=mpEapTheme(); return `--ebrand:${t.brand};--edeep:${t.deep};--esoft:${t.soft};--eaccent:${t.accent};`; }
+function mpEapVisibleServices(){
+  const e=mpEapEnt();
+  const allowed=e.enabledCats;
+  return e.services.filter(s=>!allowed || allowed.includes(s.cat));
+}
+function mpEapProduct(){ const list=mpEapVisibleServices(); return list.find(x=>x.id===uiState.eapProduct) || list[0]; }
+function mpEapServices(){
+  const all=mpEapVisibleServices();
+  return uiState.eapCategory==='全部' ? all : all.filter(s=>s.cat===uiState.eapCategory);
+}
+function mpEapIcon(tone){ return tone==='评估'?'评':tone==='咨询'?'咨':tone==='培训'?'讲':tone==='团体'?'团':tone==='自助'?'自':'热'; }
+function mpEapCovClass(coverage){ return coverage.includes('积分')?'points':coverage.includes('自付')?'self':''; }
+function mpEapSlots(){ return [['12-12','14:00–14:50'],['12-13','10:00–10:50'],['12-15','19:00–19:50']]; }
+
+function mpEapNav(title, sub, back, right){
+  return `<div class="meap-nav">${back?`<button class="meap-back" data-action="mp-eap-back" data-back="${back}">‹</button>`:''}<div><div class="meap-nt">${title}</div><div class="meap-ns">${sub}</div></div>${right?`<div class="meap-nav-right">${right}</div>`:''}</div>`;
+}
+
+function mpEapIntro(){
+  return `<div class="mp-eap meap-native">
+    ${mpEapNav('企业服务','EAP · 员工心理关怀','','企业专属')}
+    <div class="meap-native-hero">
+      <div class="k">EMPLOYEE ASSISTANCE PROGRAM</div>
+      <h2>不是等你撑不住了才来</h2>
+      <p>企业为员工准备了一份心理关怀：心理评估、一对一咨询、培训讲座、团体工作坊与自助课程。</p>
+      <button class="meap-cta" data-action="mp-eap-login-start">企业员工登录 →</button>
+      <div class="chips"><span>匿名使用</span><span>企业福利支付</span><span>专业咨询师</span></div>
+    </div>
+    <div class="meap-sec"><div class="meap-sec-head"><h3>企业为你准备了什么</h3><p>先了解自己的状态</p></div><div class="meap-points">
+      <div class="meap-point"><i>评</i><b>心理评估</b><span>评估师一对一</span></div>
+      <div class="meap-point"><i>咨</i><b>一对一咨询</b><span>企业 / 到店 / 线上</span></div>
+      <div class="meap-point"><i>讲</i><b>培训与团体</b><span>睡眠、压力、沟通</span></div>
+    </div></div>
+    <div class="meap-sec"><div class="meap-sec-head"><h3>怎么使用</h3><p>员工自主选择，企业只看汇总</p></div><div class="meap-flow">
+      <div class="meap-flow-row"><span class="n">1</span><div><b>手机号登录</b><span>验证手机号并自动匹配企业</span></div></div>
+      <div class="meap-flow-row"><span class="n">2</span><div><b>进入企业服务</b><span>只展示你所在企业采买的服务</span></div></div>
+      <div class="meap-flow-row"><span class="n">3</span><div><b>选择服务</b><span>免费 / 积分抵扣 / 员工自付，价格透明</span></div></div>
+      <div class="meap-flow-row"><span class="n">4</span><div><b>预约或领取</b><span>培训、评估、咨询、团体、自助课程</span></div></div>
+    </div></div>
+    <div class="meap-native-note">隐私说明：你的咨询内容、评估结果与参与记录不会进入企业报表；企业只能看到福利使用汇总与匿名参与人数。</div>
+  </div>`;
+}
+
+function mpEapLogin(){
+  return `<div class="mp-eap meap-native">
+    ${mpEapNav('企业员工登录','验证手机号后进入企业服务','intro')}
+    <div class="meap-login">
+      <div class="meap-login-brand"><div class="logo">禾</div><h2>欢迎回到企业心理关怀</h2><p>登录后仅展示你所在企业采买的服务</p></div>
+      <div class="meap-login-card">
+        <div class="meap-login-field"><label>手机号</label><div class="meap-login-input"><input id="mpEapPhone" maxlength="11" value="13800002068" placeholder="请输入企业登记手机号"></div></div>
+        <div class="meap-login-field"><label>验证码</label><div class="meap-login-input"><input id="mpEapCode" maxlength="4" placeholder="请输入 4 位验证码"><button class="send" data-action="mp-eap-send-code">获取验证码</button></div></div>
+        <button class="meap-login-btn" data-action="mp-eap-login">登录并进入企业服务</button>
+        <div class="meap-login-hint">登录即代表你同意企业 EAP 服务使用规则与隐私说明</div>
+      </div>
+      <div class="meap-demo">演示：妇联员工 13800002068 · 远山科技员工 13800001234<br>验证码：8888</div>
+    </div>
+  </div>`;
+}
+
+function mpEapStore(){
+  const e=mpEapEnt();
+  const cats=['全部',...Array.from(new Set(mpEapVisibleServices().map(s=>s.cat)))];
+  const list=mpEapServices();
+  return `<div class="mp-eap meap-h5" style="${mpEapVars()}">
+    ${mpEapNav('企业服务',`${e.short} · 员工专属`,'','我的预约 ›')}
+    <div class="meap-store-user"><span class="meap-store-avatar">${e.employee.slice(0,1)}</span><div><b>${e.employee}</b><span>${e.dept} · 已认证员工</span></div><span class="meap-store-tag">${e.short}</span></div>
+    <div class="meap-h5-hero"><div class="k">YOUR BENEFITS · 企业福利</div><h2>${e.heroTitle}</h2><p>${e.heroSub}</p><div class="meap-benefits"><div><b>${e.balance}</b><span>福利余额</span></div><div><b>${e.points}</b><span>积分</span></div><div><b>${e.consultLeft} 次</b><span>咨询额度</span></div><div><b>${e.groupLeft} 次</b><span>团体额度</span></div></div></div>
+    <div class="meap-cats">${cats.map(c=>`<button class="meap-cat ${uiState.eapCategory===c?'on':''}" data-action="mp-eap-cat" data-cat="${c}">${c}</button>`).join('')}</div>
+    <div class="meap-services">${list.length?list.map(s=>`<div class="meap-svc" data-action="mp-eap-product" data-id="${s.id}"><span class="meap-svc-ico">${mpEapIcon(s.tone)}</span><div class="meap-svc-main"><div class="meap-svc-top"><b>${escapeHtml(s.name)}</b><span class="meap-cov ${mpEapCovClass(s.coverage)}">${s.coverage}</span></div><div class="meap-svc-desc">${escapeHtml(s.desc)}</div><div class="meap-svc-meta"><span>${s.duration}</span><span>${s.mode}</span></div></div><div class="meap-svc-price"><b>${s.price}</b><span>${s.priceNote.includes('企业全额')?'企业福利':'查看规则'}</span></div></div>`).join(''):'<div class="meap-empty">该分类暂无服务</div>'}</div>
+    <div class="meap-h5-note">企业仅看到福利使用汇总与匿名参与人数，不会看到你的咨询内容、评估结果或具体参与记录。</div>
+  </div>`;
+}
+
+function mpEapDetail(){
+  const s=mpEapProduct();
+  if(!s) return mpEapStore();
+  const cta = s.type==='crisis'?'拨打支持热线':s.type==='self'?'免费领取':s.type==='assessment'?'预约评估':(s.type==='training'||s.type==='group')?'选择场次':'预约咨询';
+  return `<div class="mp-eap meap-h5" style="${mpEapVars()}">
+    ${mpEapNav('服务详情',s.cat,'store',mpEapEnt().short)}
+    <div class="meap-detail-card"><span class="meap-detail-cat">${s.cat} · ${s.tone}</span><h2>${escapeHtml(s.name)}</h2><p>${escapeHtml(s.desc)}</p><div class="meap-facts"><div class="meap-fact"><span>服务时间</span><b>${s.duration}</b></div><div class="meap-fact"><span>服务方式</span><b>${s.mode}</b></div><div class="meap-fact"><span>适合对象</span><b>${mpEapEnt().short} 员工</b></div><div class="meap-fact"><span>服务提供</span><b>青禾心理咨询中心</b></div></div></div>
+    <div class="meap-price-box"><div class="meap-price-row"><span>服务价格</span><b>${s.priceNote}</b></div><div class="meap-price-row"><span>企业福利</span><b>${s.coverage}</b></div><div class="meap-price-total"><span>员工本次支付</span><b>${s.price}</b></div></div>
+    <div class="meap-detail-note">${s.type==='assessment'?'评估预约会进入机构端初次评估预约，评估师完成评估后填写结果；评估记录仅咨询师与你本人可见。':s.type==='counseling'?'到店咨询会进入门店预约看板；企业现场由机构统一排期；咨询内容仅你与咨询师可见，企业只看到福利使用汇总。':s.type==='training'?'培训由机构按活动场次排期，生成企业活动与核销名额；企业只看到领取与到场汇总。':s.type==='group'?'团体由机构按场次排期，领取名额后生成核销码；企业只看到领取与到场汇总。':'此服务不产生个人咨询记录；如使用自助课程，学习进度仅你自己可见。'}</div>
+    <div class="meap-cta"><div class="price"><small>${s.coverage}</small><b>${s.price}</b></div><button class="btn-main" data-action="${s.type==='crisis'?'mp-eap-crisis':'mp-eap-book'}" data-id="${s.id}">${cta} →</button></div>
+  </div>`;
+}
+
+function mpEapBooking(){
+  const s=mpEapProduct();
+  if(!s) return mpEapStore();
+  const modes=s.type==='counseling'?['企业现场','到店','线上']:s.type==='assessment'?['线上','企业场地']:(s.type==='training'||s.type==='group')?['企业场地','线上直播']:['立即领取'];
+  const slots=mpEapSlots();
+  return `<div class="mp-eap meap-h5" style="${mpEapVars()}">
+    ${mpEapNav(s.type==='self'?'确认领取':'预约服务',s.name,'detail')}
+    <div class="meap-book">
+      <div class="meap-book-card"><h3>服务方式</h3><div class="meap-modes">${modes.map(m=>`<button class="meap-mode ${uiState.eapMode===m?'on':''}" data-action="mp-eap-mode" data-mode="${m}">${m}</button>`).join('')}</div></div>
+      ${s.type!=='self'&&s.type!=='crisis'?`<div class="meap-book-card"><h3>选择时间</h3><div class="meap-slots">${slots.map(([d,t])=>`<button class="meap-slot ${uiState.eapSlot===d+t?'on':''}" data-action="mp-eap-slot" data-slot="${d} ${t}"><b>${d}</b>${t}</button>`).join('')}</div></div>`:''}
+      <div class="meap-book-card"><h3>福利与支付</h3><div class="meap-price-box" style="margin:0;padding:0;border:0"><div class="meap-price-row"><span>企业福利</span><b>${s.coverage}</b></div><div class="meap-price-row"><span>本次消耗</span><b>${s.priceNote}</b></div><div class="meap-price-total"><span>员工支付</span><b>${s.price}</b></div></div></div>
+      <div class="meap-book-note">${s.type==='assessment'?'预约成功后，评估师会在评估前查看你填写的初访信息。':s.type==='counseling'?'预约成功后，咨询师会与你确认具体地点；企业不会收到你的咨询议题。':(s.type==='training'||s.type==='group')?'名额领取后可在“我的预约”查看核销码，活动开始前 24 小时可取消。':'领取后可在“我的预约”中查看。'}</div>
+    </div>
+    <div class="meap-cta"><div class="price"><small>${uiState.eapSlot||'待选择时间'}</small><b>${s.price}</b></div><button class="btn-main" data-action="mp-eap-confirm" data-id="${s.id}">${s.type==='self'?'确认领取':'确认预约'}</button></div>
+  </div>`;
+}
+
+function mpEapSuccess(){
+  const s=mpEapProduct();
+  const order=uiState.eapOrder||{id:'EAP20261212001',status:'待开始'};
+  return `<div class="mp-eap meap-h5" style="${mpEapVars()}">
+    ${mpEapNav('预约成功',`${mpEapEnt().short} · 企业福利`,'')}
+    <div class="meap-success"><div class="ok">✓</div><h2>${s.type==='self'?'领取成功':'预约成功'}</h2><p>${escapeHtml(s.name)}<br>${uiState.eapSlot||'已发放至我的预约'}</p><div class="meap-order-card"><div class="top"><b>${escapeHtml(s.name)}</b><span class="status">${order.status}</span></div><div class="row"><span>服务时间</span><strong>${uiState.eapSlot||'随时使用'}</strong></div><div class="row"><span>支付方式</span><strong>${s.coverage} · ${s.price}</strong></div><div class="row"><span>订单号</span><strong>${order.id}</strong></div></div><div class="meap-qr">${Array.from({length:81},(_,i)=>`<i style="opacity:${(i*7)%11<7?1:.12}"></i>`).join('')}</div><div class="meap-qr-hint">到场 / 开始前出示核销码</div><div class="meap-success-actions"><button class="sec" data-action="mp-eap-orders">查看我的预约</button><button class="main" data-action="mp-eap-go" data-go="store">继续逛服务</button></div></div>
+  </div>`;
+}
+
+function mpEapOrders(){
+  const s=mpEapProduct();
+  const has=uiState.eapOrder;
+  return `<div class="mp-eap meap-h5" style="${mpEapVars()}">
+    ${mpEapNav('我的预约',`${mpEapEnt().short} · 企业福利订单`,'store')}
+    <div class="meap-orders"><div class="meap-order-tabs"><button class="meap-otab on">待开始</button><button class="meap-otab">已完成</button><button class="meap-otab">全部</button></div>
+    ${has?`<div class="meap-order-item"><div class="top"><b>${escapeHtml(s.name)}</b><span class="status">待开始</span></div><p>${uiState.eapSlot||'随时使用'} · ${s.mode}</p><div class="bottom"><span>${s.coverage} · ${s.price}</span><button data-action="mp-eap-qr">查看核销码</button></div></div>`:''}
+    <div class="meap-order-item"><div class="top"><b>睡眠修复工作坊 · 第 3 期</b><span class="status">待开始</span></div><p>12-05 起 · 每周四 19:00–20:30 · 企业场地</p><div class="bottom"><span>扣减 2 次团体额度</span><button data-action="mp-eap-qr">查看核销码</button></div></div>
+    <div class="meap-order-item"><div class="top"><b>情绪急救工具包</b><span class="status done">已完成</span></div><p>自助课程 · 随时使用</p><div class="bottom"><span>企业全额 · 免费</span><button data-action="mp-eap-qr">查看</button></div></div>
+    <div class="meap-h5-note" style="margin:9px 0 0">你的预约与核销记录仅自己可见；企业只看到匿名汇总。</div></div>
+  </div>`;
+}
+
+function patientEap(){
+  if(!uiState.eapAuthed){
+    return uiState.eapScreen==='login' ? mpEapLogin() : mpEapIntro();
+  }
+  switch(uiState.eapScreen){
+    case 'detail': return mpEapDetail();
+    case 'booking': return mpEapBooking();
+    case 'success': return mpEapSuccess();
+    case 'orders': return mpEapOrders();
+    default: return mpEapStore();
+  }
 }
 
 function patientPage() {
   switch (uiState.miniPatient) {
     case 'mall': return patientMall();
+    case 'eap': return patientEap();
     case 'heal': return patientHeal();
     case 'me': return patientMe();
     case 'intake': return patientIntake();
@@ -19367,7 +19726,7 @@ function patientHome() {
     <div class="mh-eyebrow">Enterprise EAP · 企业心理关怀</div>
     <h3>压力不必独自扛着，<br>让专业的人陪你一程。</h3>
     <p>青禾心理为本市 36 家企业提供员工心理援助计划，员工可享 3 次免费咨询。</p>
-    <button class="mh-btn" data-action="mp-booking" data-service="S02">了解 EAP 权益 ${icon('arrow-right',11)}</button>
+    <button class="mh-btn" data-action="mp-tab" data-who="patient" data-tab="eap">进入企业服务 ${icon('arrow-right',11)}</button>
     <svg class="mh-art" viewBox="0 0 150 150" fill="none">
       <circle cx="78" cy="78" r="66" stroke="rgba(245,241,226,.16)"/>
       <circle cx="78" cy="78" r="46" stroke="rgba(245,241,226,.10)"/>
@@ -22172,7 +22531,7 @@ function standardNavHTML(app, route) {
 }
 
 function miniNavHTML() {
-  const patientTabs = [['home','首页'],['mall','商城'],['heal','疗愈'],['me','我的']];
+  const patientTabs = [['home','首页'],['mall','商城'],['eap','企业服务'],['heal','疗愈'],['me','我的']];
   const coachTabs = [['work','工作台'],['clients','来访管理'],['growth','个人提升'],['me','我的']];
   return `<div class="nav-label">小程序预览</div>
     <div class="nav-item" data-nav-group="mp-patient" style="margin-bottom:2px">
@@ -22672,7 +23031,10 @@ document.addEventListener('click', function (e) {
     /* 小程序 */
     case 'mp-tab': {
       uiState.miniFocus = el.dataset.who;
-      if (el.dataset.who === 'patient') { uiState.miniPatient = el.dataset.tab; }
+      if (el.dataset.who === 'patient') {
+        uiState.miniPatient = el.dataset.tab;
+        if (el.dataset.tab === 'eap') uiState.eapScreen = uiState.eapAuthed ? 'store' : 'intro';
+      }
       else { uiState.miniCoach = el.dataset.tab; uiState.coachClient = null; }
       uiState.miniSheet = null; uiState.bookingDone = false;
       go('mini');
@@ -22693,6 +23055,59 @@ document.addEventListener('click', function (e) {
       go('mini');
       break;
     }
+    case 'mp-eap-login-start': uiState.eapScreen = 'login'; go('mini'); break;
+    case 'mp-eap-send-code': toast('验证码已发送：8888'); break;
+    case 'mp-eap-login': {
+      const phoneEl = document.getElementById('mpEapPhone');
+      const codeEl = document.getElementById('mpEapCode');
+      const phone = phoneEl ? phoneEl.value.trim() : '';
+      const code = codeEl ? codeEl.value.trim() : '';
+      if (!/^1[3-9]\d{9}$/.test(phone)) { toast('请输入正确的手机号', 'warn'); break; }
+      if (code !== '8888') { toast('验证码不正确，演示验证码 8888', 'warn'); break; }
+      if (phone === '13800001234') uiState.eapEnterprise = 'tech';
+      else if (phone === '13800002068') uiState.eapEnterprise = 'fnu';
+      else { toast('未查询到企业员工身份，请联系企业 HR', 'warn'); break; }
+      uiState.eapAuthed = true;
+      uiState.eapScreen = 'store';
+      uiState.eapCategory = '全部';
+      uiState.eapProduct = null;
+      go('mini');
+      toast('已匹配企业，进入企业服务');
+      break;
+    }
+    case 'mp-eap-back': {
+      const target = el.dataset.back || 'store';
+      uiState.eapScreen = target;
+      go('mini');
+      break;
+    }
+    case 'mp-eap-cat': uiState.eapCategory = el.dataset.cat || '全部'; go('mini'); break;
+    case 'mp-eap-product': uiState.eapProduct = el.dataset.id; uiState.eapScreen = 'detail'; go('mini'); break;
+    case 'mp-eap-book': {
+      const svc = mpEapProduct();
+      if (!svc) break;
+      uiState.eapMode = svc.type === 'counseling' ? '企业现场' : svc.type === 'assessment' ? '线上' : (svc.type === 'training' || svc.type === 'group') ? '企业场地' : '立即领取';
+      uiState.eapSlot = null;
+      uiState.eapScreen = 'booking';
+      go('mini');
+      break;
+    }
+    case 'mp-eap-crisis': toast('已接入 24 小时心理支持热线（演示）'); break;
+    case 'mp-eap-mode': uiState.eapMode = el.dataset.mode; go('mini'); break;
+    case 'mp-eap-slot': uiState.eapSlot = el.dataset.slot; go('mini'); break;
+    case 'mp-eap-confirm': {
+      const svc = mpEapProduct();
+      if (!svc) break;
+      if (svc.type !== 'self' && svc.type !== 'crisis' && !uiState.eapSlot) { toast('请选择预约时间', 'warn'); break; }
+      uiState.eapProduct = el.dataset.id || uiState.eapProduct;
+      uiState.eapOrder = { id:'EAP' + String(Date.now()).slice(-8), status:'待开始' };
+      uiState.eapScreen = 'success';
+      go('mini');
+      break;
+    }
+    case 'mp-eap-orders': uiState.eapScreen = 'orders'; go('mini'); break;
+    case 'mp-eap-qr': toast('核销码已放大展示（演示）'); break;
+    case 'mp-eap-go': uiState.eapScreen = el.dataset.go || 'store'; go('mini'); break;
     case 'mp-booking': {
       const mpClient = CLIENTS.find(x => x.name === '张静');
       if (mpClient && isClientBlacklisted(mpClient.id)) { toast('该账号已被限制自主预约和服务项目购买，请联系门店', 'warn'); break; }
@@ -23332,6 +23747,22 @@ function bootDefaultPage() {
   if (qMini) {
     uiState.miniPatient = qMini; uiState.miniFocus = 'patient';
     if (new URLSearchParams(location.search).get('new') === '1') uiState.miniNewClient = true;
+    try { history.replaceState(null, '', '#/mini'); } catch (e) { location.hash = '#/mini'; }
+  }
+  const qEap = new URLSearchParams(location.search).get('eap');
+  if (qEap) {
+    uiState.miniPatient = 'eap'; uiState.miniFocus = 'patient';
+    const qEnt = new URLSearchParams(location.search).get('ent');
+    if (qEnt === 'tech' || qEnt === 'fnu') uiState.eapEnterprise = qEnt;
+    if (qEap === 'store' || qEap === 'detail' || qEap === 'booking' || qEap === 'success' || qEap === 'orders') {
+      uiState.eapAuthed = true; uiState.eapScreen = qEap;
+      const qProduct = new URLSearchParams(location.search).get('product');
+      if (qProduct) uiState.eapProduct = qProduct;
+    } else if (qEap === 'login') {
+      uiState.eapAuthed = false; uiState.eapScreen = 'login';
+    } else {
+      uiState.eapAuthed = false; uiState.eapScreen = 'intro';
+    }
     try { history.replaceState(null, '', '#/mini'); } catch (e) { location.hash = '#/mini'; }
   }
   handleRoute();
