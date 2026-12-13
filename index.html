@@ -6207,6 +6207,31 @@ body.tour-active .modal,body.tour-active .overlay.show,body.tour-active .page,bo
 .meap-order-item{background:#fff;border:1px solid #E8E0D0;border-radius:7px;padding:8px;margin-bottom:5px}.meap-order-item .top{display:flex;justify-content:space-between;gap:5px}.meap-order-item b{font-size:7px}.meap-order-item .status{font-size:5.3px;color:#A87525;background:#FBF3E1;border-radius:2px;padding:1px 3px}.meap-order-item .status.done{background:var(--esoft);color:var(--ebrand)}.meap-order-item p{font-size:5.8px;color:#8A9387;line-height:1.45;margin:3px 0 0}.meap-order-item .bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed #EEE7D8;margin-top:4px;padding-top:4px;font-size:5.6px;color:#8A9387}.meap-order-item .bottom button{border:0;background:transparent;color:var(--ebrand);font-family:inherit;font-size:5.8px;cursor:pointer}
 .meap-h5 .meap-native-note{display:none}
 .mp-tabbar .mp-tab .meap-eap-dot{position:absolute;top:5px;right:11px;width:4px;height:4px;border-radius:50%;background:var(--clay)}
+
+/* ---------- 机构合作端 ---------- */
+.partner-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.partner-stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow-xs)}
+.partner-stat .pl{font-size:9px;color:var(--muted);display:flex;align-items:center;gap:5px}
+.partner-stat .pv{font-family:var(--font-serif);font-size:26px;line-height:1.1;color:var(--ink);margin-top:6px}
+.partner-stat .ps{font-size:9px;color:var(--muted);margin-top:4px}
+.partner-board{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.partner-entry{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow-xs);display:flex;flex-direction:column;min-height:210px}
+.partner-entry .pe-top{display:flex;align-items:flex-start;gap:10px}
+.partner-entry .pe-ico{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--blue-soft);color:var(--blue);flex:none}
+.partner-entry.eap .pe-ico{background:var(--brand-soft);color:var(--brand-strong)}
+.partner-entry h3{font-size:15px;margin:0;line-height:1.3}
+.partner-entry .pe-sub{font-size:10px;color:var(--muted);margin-top:3px;line-height:1.5}
+.partner-entry .pe-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 10px}
+.partner-entry .pe-stats b{display:block;font-family:var(--font-serif);font-size:19px;color:var(--ink);line-height:1.1}
+.partner-entry .pe-stats span{display:block;font-size:8px;color:var(--muted);margin-top:2px}
+.partner-entry .pe-note{font-size:9px;color:var(--muted);line-height:1.55;background:var(--surface-2);border:1px solid var(--line);border-radius:7px;padding:7px 9px}
+.partner-entry .pe-actions{margin-top:auto;padding-top:12px;display:flex;justify-content:flex-end;gap:7px}
+.partner-hint{display:flex;align-items:flex-start;gap:8px;background:var(--brand-tint);border:1px solid var(--brand-line);border-radius:9px;padding:10px 12px;font-size:10px;line-height:1.55;color:#4E624F;margin-bottom:14px}
+.partner-hint .hi{color:var(--brand-strong);flex:none;margin-top:1px}
+.partner-table .mini{font-size:9px;color:var(--muted);margin-top:2px;line-height:1.45}
+.partner-table .num{font-family:var(--font-serif);font-size:15px;color:var(--ink)}
+.partner-empty{padding:24px;text-align:center;color:var(--muted);font-size:10px}
+@media(max-width:1180px){.partner-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.partner-board{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -6369,7 +6394,7 @@ body.tour-active .modal,body.tour-active .overlay.show,body.tour-active .page,bo
         <div class="popmenu" id="userMenu">
           <div class="pm-label">切换工作台</div>
           <div class="pm-item" data-switch="admin"><span data-icon="grid" data-size="15"></span> 机构管理后台</div>
-          <div class="pm-item" data-switch="platform"><span data-icon="layers" data-size="15"></span> 平台管理后台</div>
+          <div class="pm-item" data-switch="partner"><span data-icon="building" data-size="15"></span> 机构合作端</div>
           <div class="pm-item" data-switch="mini"><span data-icon="smartphone" data-size="15"></span> 小程序端预览</div>
           <div class="pm-sep"></div>
           <a class="pm-item" href="#/portal"><span data-icon="external-link" data-size="15"></span> 返回门户官网</a>
@@ -14671,6 +14696,11 @@ document.addEventListener('click', function (e) {
     case 'eap-settle-detail': openEapSettlementDetail(eapEnterpriseById(el.dataset.ent), el.dataset.id); break;
     case 'eap-shop-config': openMpEapShopEditor(el.dataset.id || uiState.eapEnterprise || 'fnu'); break;
     case 'eap-shop-save': saveMpEapShopEditor(); break;
+    case 'partner-hospital-config': openPartnerHospitalConfig(el.dataset.id || 'PH01'); break;
+    case 'partner-hospital-save': savePartnerHospitalConfig(el.dataset.id || 'PH01'); break;
+    case 'partner-hospital-return': openPartnerHospitalReturn(el.dataset.id || 'PH01'); break;
+    case 'partner-eap-usage': openPartnerEapUsage(el.dataset.id || 'E001'); break;
+    case 'partner-export': toast('合作月报已生成（演示）'); break;
     case 'eap-toast': toast(el.dataset.msg || '操作成功（演示）'); break;
     case 'eap-preview': {
       const ent = eapEnterpriseById(el.dataset.id);
@@ -22288,13 +22318,12 @@ const NAV_TREE = {
       { label:'角色管理', route:'admin/roles' },
       { label:'部门管理', route:'admin/departments' },
       { label:'基础配置', route:'admin/settings' }
-    ]},
-    { label:'小程序配置', icon:'smartphone', route:'admin/mini-config' },
-    { label:'员工端小程序', icon:'bag', route:'admin/emp-mini' },
-    { label:'平台服务', icon:'store', key:'market', children:[
-      { label:'服务市场', route:'admin/market' },
-      { label:'我的服务订单', route:'admin/service-orders' }
     ]}
+  ],
+  partner: [
+    { label:'合作概览', icon:'grid', route:'partner/overview' },
+    { label:'医院合作', icon:'building', route:'partner/hospital' },
+    { label:'企业 EAP', icon:'users', route:'partner/eap' }
   ],
   platform: [
     { label:'平台概览', icon:'grid', route:'platform/overview' },
@@ -22321,6 +22350,7 @@ const PAGE_LABELS = {
   'admin/clients':'来访档案', 'admin/blacklist':'黑名单管理', 'admin/counselors':'咨询师列表', 'admin/counselor-performance':'业绩信息', 'admin/stats':'数据统计', 'admin/finance':'交易统计', 'admin/settlements':'咨询师结算',
   'admin/accounts':'帐号管理', 'admin/roles':'角色管理', 'admin/departments':'部门管理', 'admin/settings':'基础配置', 'admin/mini-config':'小程序配置', 'admin/emp-mini':'员工端小程序',
   'admin/market':'服务市场', 'admin/service-orders':'我的服务订单',
+  'partner/overview':'合作概览', 'partner/hospital':'医院合作', 'partner/eap':'企业 EAP',
   'platform/overview':'平台概览', 'platform/orgs':'机构管理', 'platform/features':'功能管理',
   'platform/plans':'产品套餐', 'platform/roles':'权限与角色', 'platform/site':'官网配置',
   'platform/services':'服务商品管理', 'platform/service-orders':'服务商品订单',
@@ -22350,6 +22380,7 @@ function go(route) {
 }
 function appOf(route) {
   if (route.startsWith('platform')) return 'platform';
+  if (route.startsWith('partner')) return 'partner';
   if (route.startsWith('admin')) return 'admin';
   return 'mini';
 }
@@ -22416,13 +22447,14 @@ function showApp() {
 /* ---------- 外壳 ---------- */
 function renderShell(app, route) {
   const isPlatform = app === 'platform';
+  const isPartner = app === 'partner';
   const isMini = app === 'mini';
   const isStaffSession = isPlatform && loginRole === 'staff';
   const isStaffDesk = isPlatform && (route === 'platform/my-tasks' || isStaffSession);
   const me = isStaffDesk ? (staffByName(uiState.myStaff || '林一') || SERVICE_STAFF[0]) : null;
-  const brandSub = isStaffDesk ? '服务人员工作台' : isPlatform ? '平台运营 · 服务履约中心' : isMini ? '小程序端预览' : APP.org.name;
+  const brandSub = isStaffDesk ? '服务人员工作台' : isPartner ? '医院 / 企业 EAP 合作入口' : isPlatform ? '平台运营 · 服务履约中心' : isMini ? '小程序端预览' : APP.org.name;
   $('#brandSub').textContent = brandSub;
-  $('#brandMark').textContent = isPlatform ? '云' : '禾';
+  $('#brandMark').textContent = isPartner ? '合' : isPlatform ? '云' : '禾';
 
   if (isStaffDesk) {
     $('#orgCard').style.display = '';
@@ -22430,6 +22462,13 @@ function renderShell(app, route) {
       <span class="org-logo" style="background:var(--brand-soft);color:var(--brand-strong)">${initials(me.name)}</span>
       <div style="min-width:0"><div class="org-name">青禾云 · 服务团队</div><div class="org-sub">${me.dept} · ${me.role}</div></div>
       ${icon('chevron-down', 13)}
+    </div>`;
+  } else if (isPartner) {
+    $('#orgCard').style.display = '';
+    $('#orgCard').innerHTML = `<div class="org-card" data-action="toast" data-msg="机构合作端 · 医院与企业 EAP 合作入口">
+      <span class="org-logo" style="background:var(--blue-soft);color:var(--blue)">合</span>
+      <div style="min-width:0"><div class="org-name">青禾云 · 机构合作端</div><div class="org-sub">医院合作 / 企业 EAP</div></div>
+      ${icon('building', 13)}
     </div>`;
   } else if (isPlatform) {
     $('#orgCard').style.display = '';
@@ -22459,12 +22498,12 @@ function renderShell(app, route) {
     $('#sidebarFoot').style.display = '';
     $('#sidebarFoot').innerHTML = `
       <div class="sidebar-tip">
-        <div class="t">${icon('sparkles', 13)} ${isStaffDesk ? '服务提示' : isPlatform ? '履约提示' : '预览提示'}</div>
-        <div class="d">${isStaffDesk ? '交付完成后及时上传服务凭证，平台审核通过后由机构验收核销。' : isPlatform ? '2 张履约单待审核，1 张待分派；2 家机构的服务已通过审核等待核销。' : '点击手机内的标签、卡片与按钮，体验真实交互。'}</div>
+        <div class="t">${icon('sparkles', 13)} ${isStaffDesk ? '服务提示' : isPartner ? '合作提示' : isPlatform ? '履约提示' : '预览提示'}</div>
+        <div class="d">${isStaffDesk ? '交付完成后及时上传服务凭证，平台审核通过后由机构验收核销。' : isPartner ? '医院回传按医院单独配置；企业侧只看脱敏用量，不展示员工身份。' : isPlatform ? '2 张履约单待审核，1 张待分派；2 家机构的服务已通过审核等待核销。' : '点击手机内的标签、卡片与按钮，体验真实交互。'}</div>
       </div>
       <div class="sidebar-user">
-        ${avatar(isStaffDesk ? me.name : isPlatform ? '周砚' : '陈云鸿', { tone:isStaffDesk ? me.tone : isPlatform ? 3 : 1, size:'sm' })}
-        <div class="meta"><div class="n">${isStaffDesk ? me.name : isPlatform ? '周砚' : '陈云鸿'}</div><div class="r">${isStaffDesk ? me.role : isPlatform ? '平台运营负责人' : '演示预览模式'}</div></div>
+        ${avatar(isStaffDesk ? me.name : isPartner ? '陈云鸿' : isPlatform ? '周砚' : '陈云鸿', { tone:isStaffDesk ? me.tone : isPartner ? 1 : isPlatform ? 3 : 1, size:'sm' })}
+        <div class="meta"><div class="n">${isStaffDesk ? me.name : isPartner ? '陈云鸿' : isPlatform ? '周砚' : '陈云鸿'}</div><div class="r">${isStaffDesk ? me.role : isPartner ? '机构合作端管理员' : isPlatform ? '平台运营负责人' : '演示预览模式'}</div></div>
         ${icon('settings', 15)}
       </div>`;
   }
@@ -22486,13 +22525,13 @@ function renderShell(app, route) {
     else if (uiState.gaGroupDetailId) pageLabel = '团体小组详情';
     else if (uiState.gaDetailId) pageLabel = '团体活动详情';
   }
-  $('#crumb').innerHTML = `<span class="home-ico">${icon(isMini ? 'smartphone' : isPlatform ? 'layers' : 'grid', 14)}</span>
-    <span class="crumb-app">${isStaffDesk ? '服务人员工作台' : isPlatform ? '平台管理后台' : isMini ? '小程序端' : '机构管理后台'}</span><span class="sep">/</span><b>${pageLabel}</b>`;
+  $('#crumb').innerHTML = `<span class="home-ico">${icon(isMini ? 'smartphone' : isPartner ? 'building' : isPlatform ? 'layers' : 'grid', 14)}</span>
+    <span class="crumb-app">${isStaffDesk ? '服务人员工作台' : isPartner ? '机构合作端' : isPlatform ? '平台管理后台' : isMini ? '小程序端' : '机构管理后台'}</span><span class="sep">/</span><b>${pageLabel}</b>`;
 
-  $('#topUserName').textContent = isStaffDesk ? me.name : isPlatform ? '周砚' : '陈云鸿';
-  $('#topUserRole').textContent = isStaffDesk ? me.role : isPlatform ? '平台运营负责人' : isMini ? '演示预览模式' : '机构管理员';
-  $('#topAvatar').textContent = isStaffDesk ? initials(me.name) : isPlatform ? '周' : '陈';
-  $('#topAvatar').className = 'avatar tone-' + (isStaffDesk ? me.tone : isPlatform ? 3 : 1);
+  $('#topUserName').textContent = isStaffDesk ? me.name : isPartner ? '陈云鸿' : isPlatform ? '周砚' : '陈云鸿';
+  $('#topUserRole').textContent = isStaffDesk ? me.role : isPartner ? '机构合作端管理员' : isPlatform ? '平台运营负责人' : isMini ? '演示预览模式' : '机构管理员';
+  $('#topAvatar').textContent = isStaffDesk ? initials(me.name) : isPartner ? '陈' : isPlatform ? '周' : '陈';
+  $('#topAvatar').className = 'avatar tone-' + (isStaffDesk ? me.tone : isPartner ? 1 : isPlatform ? 3 : 1);
   if (typeof updateNotifBadge === 'function') updateNotifBadge();
   $('#userMenu').querySelectorAll('[data-switch]').forEach(el => {
     el.classList.toggle('active', el.dataset.switch === app);
@@ -22550,7 +22589,7 @@ function miniNavHTML() {
     </div></div>
     <div class="nav-label">工作台切换</div>
     <button class="nav-item" data-switch="admin" style="width:100%;text-align:left"><span class="ico">${icon('grid', 16)}</span><span>机构管理后台</span></button>
-    <button class="nav-item" data-switch="platform" style="width:100%;text-align:left"><span class="ico">${icon('layers', 16)}</span><span>平台管理后台</span></button>
+    <button class="nav-item" data-switch="partner" style="width:100%;text-align:left"><span class="ico">${icon('building', 16)}</span><span>机构合作端</span></button>
     <div style="height:10px"></div>`;
 }
 
@@ -22601,6 +22640,196 @@ function injectPageLogic() {
   bar.className = 'page-logic-entry';
   bar.innerHTML = `<button type="button" class="page-logic-btn" data-action="open-logic">${icon('clipboard', 13)}<span>查看逻辑</span></button>`;
   content.firstElementChild.insertBefore(bar, content.firstElementChild.firstChild);
+}
+
+/* ============================================================
+   机构合作端（医院 / 企业 EAP）
+   ============================================================ */
+const PARTNER_HOSPITALS = [
+  { id:'PH01', name:'杭州市第一人民医院', short:'市一医院', contact:'李主任', patients:286, visits:196, pending:3, satisfaction:4.8, status:'合作中', lastBatch:'2026-12-10 18:20', fields:['到访时间','评估结论','目标达成度','咨询师小结','满意度'] },
+  { id:'PH02', name:'浙江邵逸夫医院', short:'邵逸夫医院', contact:'周老师', patients:174, visits:132, pending:2, satisfaction:4.7, status:'合作中', lastBatch:'2026-12-09 17:10', fields:['到访时间','到访频次','满意度'] },
+  { id:'PH03', name:'杭州市妇产科医院', short:'市妇产科', contact:'陈主任', patients:98, visits:76, pending:1, satisfaction:4.9, status:'合作中', lastBatch:'2026-12-08 16:40', fields:['到访时间','评估结论','咨询师小结','满意度'] },
+  { id:'PH04', name:'西湖区社区卫生服务中心', short:'西湖社区', contact:'王老师', patients:42, visits:31, pending:0, satisfaction:4.6, status:'待启用', lastBatch:'—', fields:['到访时间'] }
+];
+
+const PARTNER_PATIENTS = [
+  { name:'王先生', hospital:'市一医院', created:'2026-12-10', appointment:'12-12 14:00', visit:'已到访', back:'已回传' },
+  { name:'李女士', hospital:'邵逸夫医院', created:'2026-12-09', appointment:'12-11 10:00', visit:'已到访', back:'待回传' },
+  { name:'赵先生', hospital:'市妇产科', created:'2026-12-08', appointment:'12-10 15:00', visit:'已到访', back:'已回传' },
+  { name:'周女士', hospital:'市一医院', created:'2026-12-07', appointment:'12-09 09:30', visit:'未到访', back:'—' }
+];
+
+function partnerStat(label, value, sub, ic) {
+  return `<div class="partner-stat"><div class="pl">${icon(ic || 'chart', 13)} ${label}</div><div class="pv">${value}</div><div class="ps">${sub || ''}</div></div>`;
+}
+
+function renderPartnerOverviewPage() {
+  const activeEnt = EAP_ENTERPRISES.filter(e => e.status === '服务中');
+  const totalPatients = PARTNER_HOSPITALS.reduce((n, h) => n + h.patients, 0);
+  const totalPending = PARTNER_HOSPITALS.reduce((n, h) => n + h.pending, 0);
+  const totalVisits = PARTNER_HOSPITALS.reduce((n, h) => n + h.visits, 0);
+  return `<div class="page page-enter">
+    ${pageHead('机构合作端', '医院合作端与企业 EAP 端的统一入口。这里只展示合作方视角，不进入机构内部全量数据。', `<button class="btn btn-sm" data-action="partner-export">${icon('download', 14)} 导出合作月报</button>`)}
+    <div class="partner-hint"><span class="hi">${icon('info', 14)}</span><span>合作端的数据按租户隔离：医院只看本院来源患者与回传字段；企业只看企业整体活动、脱敏用量与合同账单。</span></div>
+    <div class="partner-stats">
+      ${partnerStat('合作医院', PARTNER_HOSPITALS.length + ' 家', '本月新增 1 家', 'building')}
+      ${partnerStat('企业客户', EAP_ENTERPRISES.length + ' 家', '服务中 ' + activeEnt.length + ' 家', 'users')}
+      ${partnerStat('本月来源患者', fmtNum(totalPatients), '到访 ' + fmtNum(totalVisits) + ' 人次', 'calendar')}
+      ${partnerStat('待回传', totalPending + ' 条', '按医院配置自动生成', 'refresh')}
+    </div>
+    <div class="partner-board">
+      <div class="partner-entry">
+        <div class="pe-top"><span class="pe-ico">${icon('building', 19)}</span><div><h3>医院合作端</h3><div class="pe-sub">患者池 · 转介二维码 · 咨询效果回传 · 对账</div></div></div>
+        <div class="pe-stats"><div><b>${PARTNER_HOSPITALS.length}</b><span>合作医院</span></div><div><b>${fmtNum(totalPatients)}</b><span>来源患者</span></div><div><b>${totalPending}</b><span>待回传</span></div></div>
+        <div class="pe-note">回传字段按合作医院单独配置，机构管理员维护、医院只读；量表暂不启用。</div>
+        <div class="pe-actions"><button class="btn btn-sm btn-soft" data-nav="partner/hospital">进入医院合作 ${icon('arrow-right', 12)}</button></div>
+      </div>
+      <div class="partner-entry eap">
+        <div class="pe-top"><span class="pe-ico">${icon('users', 19)}</span><div><h3>企业 EAP 端</h3><div class="pe-sub">组织 / 福利 · 活动明细 · 咨询用量 · 合同账单</div></div></div>
+        <div class="pe-stats"><div><b>${EAP_ENTERPRISES.length}</b><span>企业客户</span></div><div><b>${fmtNum(EAP_ENTERPRISES.reduce((n, e) => n + e.headcount, 0))}</b><span>覆盖员工</span></div><div><b>${activeEnt.reduce((n, e) => n + e.stats.active, 0)}</b><span>本月活跃</span></div></div>
+        <div class="pe-note">企业管理员看活动、咨询/评估核销次数与剩余，日期到日；不展示姓名、手机号、部门、编号、内容。</div>
+        <div class="pe-actions"><button class="btn btn-sm btn-soft" data-nav="partner/eap">进入企业 EAP ${icon('arrow-right', 12)}</button></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head bordered"><div><div class="card-title">合作动态</div><div class="card-sub">最近的合作事件与待处理事项</div></div><span class="badge">近 7 天</span></div>
+      <div class="table-wrap"><table class="table partner-table">
+        <thead><tr><th>时间</th><th>合作方</th><th>事件</th><th>数据</th><th>状态</th></tr></thead>
+        <tbody>
+          <tr><td>12-10 18:20</td><td><b>市一医院</b></td><td>11 月咨询效果回传</td><td>196 条到访 · 186 条结果</td><td>${badge('已回传', 'green')}</td></tr>
+          <tr><td>12-09 17:10</td><td><b>邵逸夫医院</b></td><td>新增转介患者</td><td>12 人 · 待预约</td><td>${badge('待处理', 'amber')}</td></tr>
+          <tr><td>12-09 11:30</td><td><b>远山科技</b></td><td>企业服务用量更新</td><td>睡眠工作坊 · 到场 18 人</td><td>${badge('已同步', 'green')}</td></tr>
+          <tr><td>12-08 16:40</td><td><b>市妇产科</b></td><td>回传字段变更</td><td>新增“咨询师小结”</td><td>${badge('已生效', 'blue')}</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>`;
+}
+
+function renderPartnerHospitalPage() {
+  const totalPatients = PARTNER_HOSPITALS.reduce((n, h) => n + h.patients, 0);
+  const totalVisits = PARTNER_HOSPITALS.reduce((n, h) => n + h.visits, 0);
+  const totalPending = PARTNER_HOSPITALS.reduce((n, h) => n + h.pending, 0);
+  const avgSat = (PARTNER_HOSPITALS.reduce((n, h) => n + h.satisfaction, 0) / PARTNER_HOSPITALS.length).toFixed(1);
+  return `<div class="page page-enter">
+    ${pageHead('医院合作', '按合作医院查看患者来源、到访、咨询效果回传与对账；医院端只读。', `<button class="btn btn-sm btn-primary" data-action="partner-hospital-config" data-id="PH01">${icon('settings', 14)} 回传配置</button>`)}
+    <div class="partner-hint"><span class="hi">${icon('shield', 14)}</span><span>回传字段由机构管理员按医院单独配置；医院只看本院来源患者和合同约定字段，不进入其他渠道。</span></div>
+    <div class="partner-stats">
+      ${partnerStat('合作医院', PARTNER_HOSPITALS.length + ' 家', '服务中 ' + PARTNER_HOSPITALS.filter(h => h.status === '合作中').length + ' 家', 'building')}
+      ${partnerStat('来源患者', fmtNum(totalPatients), '本月累计', 'users')}
+      ${partnerStat('本月到访', fmtNum(totalVisits), '到访率 ' + Math.round(totalVisits / totalPatients * 100) + '%', 'calendar')}
+      ${partnerStat('平均满意度', avgSat, '按医院回传汇总', 'star')}
+    </div>
+    <div class="card" style="margin-bottom:16px">
+      <div class="card-head bordered"><div><div class="card-title">合作医院</div><div class="card-sub">按医院查看来源、回传与最近批次</div></div><span class="badge">${PARTNER_HOSPITALS.length} 家</span></div>
+      <div class="table-wrap"><table class="table partner-table">
+        <thead><tr><th>医院</th><th>对接人</th><th>来源患者</th><th>本月到访</th><th>待回传</th><th>满意度</th><th>回传字段</th><th style="width:130px">操作</th></tr></thead>
+        <tbody>${PARTNER_HOSPITALS.map(h => `<tr>
+          <td><b style="color:var(--ink)">${escapeHtml(h.name)}</b><div class="mini">${escapeHtml(h.id)} · ${escapeHtml(h.short)}</div></td>
+          <td>${escapeHtml(h.contact)}</td>
+          <td><span class="num">${fmtNum(h.patients)}</span></td>
+          <td>${fmtNum(h.visits)}</td>
+          <td>${h.pending ? `<span class="badge amber">${h.pending} 条</span>` : '<span class="badge green">已完成</span>'}</td>
+          <td>${h.satisfaction ? h.satisfaction.toFixed(1) : '—'}</td>
+          <td><span class="mini">${h.fields.join(' / ')}</span></td>
+          <td><button class="link-btn" data-action="partner-hospital-return" data-id="${h.id}">查看回传</button><button class="link-btn" data-action="partner-hospital-config" data-id="${h.id}" style="margin-left:8px">配置</button></td>
+        </tr>`).join('')}</tbody>
+      </table></div>
+    </div>
+    <div class="card">
+      <div class="card-head bordered"><div><div class="card-title">患者池</div><div class="card-sub">合作医院转介患者与回传状态</div></div><span class="badge blue">只读</span></div>
+      <div class="table-wrap"><table class="table partner-table">
+        <thead><tr><th>患者</th><th>来源医院</th><th>建档时间</th><th>预约</th><th>到访</th><th>回传</th></tr></thead>
+        <tbody>${PARTNER_PATIENTS.map(p => `<tr><td><b style="color:var(--ink)">${escapeHtml(p.name)}</b></td><td>${escapeHtml(p.hospital)}</td><td>${p.created}</td><td>${p.appointment}</td><td>${p.visit === '已到访' ? badge('已到访', 'green') : badge('未到访')}</td><td>${p.back === '已回传' ? badge('已回传', 'green') : p.back === '待回传' ? badge('待回传', 'amber') : '<span class="dim">—</span>'}</td></tr>`).join('')}</tbody>
+      </table></div>
+    </div>
+  </div>`;
+}
+
+function renderPartnerEapPage() {
+  const activeEnt = EAP_ENTERPRISES.filter(e => e.status === '服务中');
+  const totalEmployees = EAP_ENTERPRISES.reduce((n, e) => n + e.headcount, 0);
+  const totalActive = activeEnt.reduce((n, e) => n + e.stats.active, 0);
+  const satEnt = EAP_ENTERPRISES.filter(e => e.stats.satisfaction > 0);
+  const avgSat = (satEnt.reduce((n, e) => n + e.stats.satisfaction, 0) / (satEnt.length || 1)).toFixed(1);
+  return `<div class="page page-enter">
+    ${pageHead('企业 EAP', '企业管理员与财务的合作视角：活动明细、咨询/评估用量、合同与账单；不展示员工身份与咨询内容。', `<button class="btn btn-sm" data-action="partner-export">${icon('download', 14)} 导出企业用量</button>`)}
+    <div class="partner-hint"><span class="hi">${icon('shield', 14)}</span><span>企业管理员看活动名称/报名/到场/满意度，以及咨询/评估核销次数与剩余，日期到日；不展示姓名、手机号、部门、编号、内容。只有门店可见完整身份。</span></div>
+    <div class="partner-stats">
+      ${partnerStat('企业客户', EAP_ENTERPRISES.length + ' 家', '服务中 ' + activeEnt.length + ' 家', 'users')}
+      ${partnerStat('覆盖员工', fmtNum(totalEmployees), '企业整体', 'building')}
+      ${partnerStat('本月活跃', fmtNum(totalActive), '活跃率 ' + Math.round(totalActive / totalEmployees * 100) + '%', 'chart')}
+      ${partnerStat('平均满意度', avgSat, '企业整体汇总', 'star')}
+    </div>
+    <div class="card">
+      <div class="card-head bordered"><div><div class="card-title">企业客户</div><div class="card-sub">企业整体用量与合同状态；不展示员工个体</div></div><span class="badge">${EAP_ENTERPRISES.length} 家</span></div>
+      <div class="table-wrap"><table class="table partner-table">
+        <thead><tr><th>企业</th><th>覆盖员工</th><th>福利模式</th><th>本月活跃</th><th>员工自选率</th><th>满意度</th><th>状态</th><th style="width:110px">操作</th></tr></thead>
+        <tbody>${EAP_ENTERPRISES.map(e => `<tr>
+          <td><b style="color:var(--ink)">${escapeHtml(e.name)}</b><div class="mini">${escapeHtml(e.industry)} · ${e.id}</div></td>
+          <td>${fmtNum(e.headcount)} 人</td>
+          <td><span class="badge ${e.plan.mode === '积分制' ? 'green' : 'blue'}">${e.plan.mode}</span></td>
+          <td>${fmtNum(e.stats.active)} 人</td>
+          <td>${e.stats.selectionRate}%</td>
+          <td>${e.stats.satisfaction}</td>
+          <td>${badge(e.status, e.status === '服务中' ? 'green' : 'amber')}</td>
+          <td><button class="link-btn" data-action="partner-eap-usage" data-id="${e.id}">查看用量</button></td>
+        </tr>`).join('')}</tbody>
+      </table></div>
+    </div>
+  </div>`;
+}
+
+function openPartnerHospitalConfig(id) {
+  const h = PARTNER_HOSPITALS.find(x => x.id === id) || PARTNER_HOSPITALS[0];
+  const all = ['到访时间', '到访频次', '评估结论', '目标达成度', '咨询师小结', '满意度'];
+  openModal({
+    title:'医院回传配置',
+    sub:'按合作医院单独配置；机构管理员维护，医院侧只读。',
+    body:`<div class="field"><label>合作医院</label><select class="select" id="partnerCfgH" onchange="openPartnerHospitalConfig(this.value)">${PARTNER_HOSPITALS.map(x => `<option value="${x.id}" ${x.id === h.id ? 'selected' : ''}>${escapeHtml(x.name)}</option>`).join('')}</select></div>
+      <div class="field"><label>回传字段</label><div style="display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:4px">${all.map(f => `<label class="eap-inline-check"><input type="checkbox" value="${f}" ${h.fields.includes(f) ? 'checked' : ''}> ${f}</label>`).join('')}</div></div>
+      <div class="stat-note" style="margin-top:12px">${icon('info', 12)} 量表暂不启用；咨询记录原文不默认回传。每次变更写入审计。</div>`,
+    footer:`<button class="btn" data-action="close-modal">取消</button><button class="btn btn-primary" data-action="partner-hospital-save" data-id="${h.id}">保存配置</button>`
+  });
+}
+function savePartnerHospitalConfig(id) {
+  const h = PARTNER_HOSPITALS.find(x => x.id === id) || PARTNER_HOSPITALS[0];
+  const sel = document.getElementById('partnerCfgH');
+  const hid = sel ? sel.value : h.id;
+  const target = PARTNER_HOSPITALS.find(x => x.id === hid) || h;
+  const fields = Array.from(document.querySelectorAll('#modal input[type=checkbox]:checked')).map(x => x.value);
+  if (!fields.length) { toast('至少保留一个回传字段', 'warn'); return; }
+  target.fields = fields;
+  closeModal();
+  toast('医院回传配置已保存');
+  go('partner/hospital');
+}
+function openPartnerHospitalReturn(id) {
+  const h = PARTNER_HOSPITALS.find(x => x.id === id) || PARTNER_HOSPITALS[0];
+  openModal({
+    title:'医院回传 · ' + h.name,
+    sub:'只读 · 最近回传批次',
+    body:`<div class="partner-stats" style="grid-template-columns:repeat(3,1fr);margin-bottom:12px">
+      ${partnerStat('来源患者', fmtNum(h.patients), '本月累计', 'users')}
+      ${partnerStat('已到访', fmtNum(h.visits), '到访率 ' + Math.round(h.visits / h.patients * 100) + '%', 'calendar')}
+      ${partnerStat('待回传', h.pending, '最近批次 ' + h.lastBatch, 'refresh')}
+    </div><div class="field"><label>当前回传字段</label><div class="partner-hint" style="margin:0">${h.fields.join(' / ')}</div></div>
+    <div class="stat-note" style="margin-top:12px">${icon('shield', 12)} 医院侧只读；量表暂不启用；回传失败会进入重试队列。</div>`,
+    footer:`<button class="btn" data-action="close-modal">关闭</button>`
+  });
+}
+function openPartnerEapUsage(id) {
+  const e = EAP_ENTERPRISES.find(x => x.id === id) || EAP_ENTERPRISES[0];
+  const rows = EAP_ENTITLEMENTS.filter(x => x.enterpriseId === e.id);
+  openModal({
+    title:'企业用量 · ' + e.name,
+    sub:'企业整体用量；日期到日；不展示员工身份与咨询内容',
+    size:'wide',
+    body:`<div class="table-wrap"><table class="table partner-table"><thead><tr><th>服务项</th><th>覆盖</th><th>核销</th><th>权益上限</th><th>剩余</th><th>状态</th></tr></thead><tbody>
+      ${rows.length ? rows.map(r => { const c = EAP_CATALOG.find(x => x.id === r.catalogId) || {}; return `<tr><td><b style="color:var(--ink)">${escapeHtml(c.name || r.catalogId)}</b><div class="mini">${r.enterpriseId}</div></td><td>${r.coverage}%</td><td>${fmtNum(r.redeemed)}</td><td>${fmtNum(r.limit)}</td><td>${fmtNum(Math.max(0, r.limit - r.redeemed))}</td><td>${badge(r.status, 'green')}</td></tr>`; }).join('') : '<tr><td colspan="6" class="partner-empty">暂无服务项</td></tr>'}
+    </tbody></table></div><div class="stat-note" style="margin-top:10px">${icon('shield', 12)} 企业管理员只能看到企业整体核销次数与剩余，不展示姓名、手机号、部门、编号、内容；门店端可见完整身份。</div>`,
+    footer:`<button class="btn" data-action="close-modal">关闭</button>`
+  });
 }
 
 function renderContent(app, route) {
@@ -22659,6 +22888,11 @@ function renderContent(app, route) {
       team: renderPlatformTeam
     };
     html = (map[key] || renderPlatformOverview)();
+  } else if (app === 'partner') {
+    const key = route.split('/')[1] || 'overview';
+    if (key === 'hospital') html = renderPartnerHospitalPage();
+    else if (key === 'eap') html = renderPartnerEapPage();
+    else html = renderPartnerOverviewPage();
   } else {
     html = renderMiniPage();
   }
@@ -22696,6 +22930,7 @@ document.addEventListener('click', function (e) {
   if (switchEl) {
     const app = switchEl.dataset.switch;
     if (app === 'admin') go('admin/dashboard');
+    else if (app === 'partner') go('partner/overview');
     else if (app === 'platform') go('platform/overview');
     else go('mini');
     return;
