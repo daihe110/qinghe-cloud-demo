@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>企业EAP · 服务、活动、参与与房间交付全链路</title>
+<style>
+  :root{
+    --ink:#17241e; --muted:#6f7c74; --line:#dfe7e1; --soft:#f7faf7;
+    --panel:#ffffff; --canvas:#f6faf7; --dotted:rgba(40,80,60,.13);
+    --service:#2f9a63; --service-bg:#eaf7ef; --service-line:#b8e3ca;
+    --activity:#367db6; --activity-bg:#edf5fd; --activity-line:#b9d6ef;
+    --enterprise:#c1842f; --enterprise-bg:#fff7e9; --enterprise-line:#efd9b5;
+    --employee:#178f88; --employee-bg:#e9f8f6; --employee-line:#b4e5df;
+    --room:#c66a26; --room-bg:#fff3e8; --room-line:#f0d0b5;
+    --sync:#7d56b5; --sync-bg:#f3edfc; --sync-line:#d8c6ee;
+    --shadow:0 10px 28px rgba(24,45,32,.08), 0 1px 2px rgba(24,45,32,.06);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#eef4ef;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+  button{font:inherit}
+  .page{max-width:1560px;margin:0 auto;padding:22px 24px 32px}
+  .topbar{display:flex;align-items:flex-start;gap:18px;justify-content:space-between;margin-bottom:16px}
+  .eyebrow{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.16em;color:#6f8777;font-weight:600;text-transform:uppercase}
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:#3ba96e;box-shadow:0 0 0 5px rgba(59,169,110,.1)}
+  h1{margin:8px 0 4px;font-size:24px;line-height:1.25;letter-spacing:.01em;font-weight:700}
+  .subtitle{font-size:12px;line-height:1.7;color:var(--muted);max-width:880px}
+  .top-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;padding-top:6px}
+  .chip{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:10px;color:#526459;font-weight:600;white-space:nowrap}
+  .chip.primary{border-color:#b9dfc8;background:#eef9f2;color:#217a4b}
+  .btn{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:9px;border:1px solid var(--line);background:#fff;color:#34483b;font-size:11px;font-weight:600;cursor:pointer}
+  .btn:hover{background:#f8faf8;border-color:#cbd9d0}
+  .btn.solid{background:#2c8a5b;border-color:#2c8a5b;color:#fff}
+  .btn.solid:hover{background:#24764e}
+  .board-wrap{background:#fff;border:1px solid #dce8df;border-radius:20px;padding:12px;box-shadow:var(--shadow);overflow:auto}
+  .flow-canvas{position:relative;min-width:1480px;width:1480px;height:1000px;background-color:var(--canvas);background-image:radial-gradient(var(--dotted) 1px,transparent 1px);background-size:12px 12px;border-radius:14px;border:1px solid #e2ece5;overflow:hidden}
+  .flow-canvas::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.55),transparent 35%);pointer-events:none}
+  .phase{position:absolute;top:0;bottom:0;border-left:1px dashed #d7e4db;background:linear-gradient(180deg,rgba(244,250,246,.25),rgba(244,250,246,0));z-index:0}
+  .phase:first-of-type{border-left:none}
+  .phase-head{position:absolute;top:44px;height:40px;display:flex;align-items:center;justify-content:center;gap:7px;font-size:10px;font-weight:700;color:#4e6758;letter-spacing:.02em;z-index:2}
+  .phase-head .num{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1px solid #cfe2d4;background:#fff;color:#59836c;font-size:9px}
+  .phase-head .hint{font-weight:500;color:#8a9a90;font-size:9px}
+  .lane-sep{position:absolute;left:0;right:0;height:1px;background:#e1ebe4;z-index:0}
+  .lane-label{position:absolute;left:6px;width:70px;padding-top:16px;font-size:7.5px;line-height:1.5;color:#83938a;z-index:2;font-weight:600}
+  .lane-label b{display:block;color:#557060;font-size:9px;letter-spacing:.02em;margin-bottom:2px}
+  .lane-label .small{display:block;color:#9aa89f;font-weight:500;line-height:1.55}
+  .node{position:absolute;width:184px;height:82px;border-radius:13px;padding:10px 11px;background:#fff;border:1px solid var(--line);box-shadow:0 4px 12px rgba(28,52,38,.06),0 1px 1px rgba(28,52,38,.04);z-index:4;transition:transform .16s ease,box-shadow .16s ease}
+  .node:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(28,52,38,.12),0 1px 2px rgba(28,52,38,.07)}
+  .node::after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:13px 0 0 13px;background:var(--accent,#7b8e82)}
+  .node-top{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:7px;letter-spacing:.12em;font-weight:700;color:#96a59b;line-height:1}
+  .node-ico{width:18px;height:18px;border-radius:6px;display:grid;place-items:center;background:rgba(255,255,255,.7);border:1px solid rgba(0,0,0,.05);color:var(--accent,#7b8e82)}
+  .node-ico svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .node-title{font-size:12px;line-height:1.35;font-weight:700;margin-top:5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .node-sub{font-size:8.2px;line-height:1.45;color:#77877d;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .node-service{--accent:var(--service);background:linear-gradient(135deg,#fff 35%,var(--service-bg));border-color:var(--service-line)}
+  .node-activity{--accent:var(--activity);background:linear-gradient(135deg,#fff 35%,var(--activity-bg));border-color:var(--activity-line)}
+  .node-enterprise{--accent:var(--enterprise);background:linear-gradient(135deg,#fff 35%,var(--enterprise-bg));border-color:var(--enterprise-line)}
+  .node-employee{--accent:var(--employee);background:linear-gradient(135deg,#fff 35%,var(--employee-bg));border-color:var(--employee-line)}
+  .node-room{--accent:var(--room);background:linear-gradient(135deg,#fff 35%,var(--room-bg));border-color:var(--room-line)}
+  .node-sync{--accent:var(--sync);background:linear-gradient(135deg,#fff 35%,var(--sync-bg));border-color:var(--sync-line)}
+  .node-service .node-top{color:#63a17c}.node-activity .node-top{color:#6b9bc2}.node-enterprise .node-top{color:#b48a4d}.node-employee .node-top{color:#4ba69f}.node-room .node-top{color:#c08c60}.node-sync .node-top{color:#9879bc}
+  svg.edges{position:absolute;left:0;top:0;width:1480px;height:1000px;z-index:3;pointer-events:none;overflow:visible}
+  .edge{fill:none;stroke:#7f9d8b;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow-flow)}
+  .edge.sync{stroke:#9879bc;stroke-dasharray:5 4;marker-end:url(#arrow-sync)}
+  .edge.room{stroke:#c07a45;marker-end:url(#arrow-room)}
+  .edge.employee{stroke:#3e9d96;marker-end:url(#arrow-employee)}
+  .edge-label{font-size:8px;font-weight:600;fill:#567261;paint-order:stroke;stroke:#f6faf7;stroke-width:3px;stroke-linejoin:round;letter-spacing:.01em}
+  .edge-label.sync{fill:#7c5aab}.edge-label.room{fill:#a4622e}.edge-label.employee{fill:#247e79}
+  .legend{position:absolute;left:46px;right:40px;bottom:26px;display:flex;align-items:center;justify-content:space-between;gap:20px;z-index:5;font-size:8.5px;color:#718279}
+  .legend-left{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .legend-title{font-size:9px;font-weight:700;color:#50695a;letter-spacing:.08em}
+  .lg-item{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+  .lg-dot{width:9px;height:9px;border-radius:3px;border:1px solid}
+  .lg-dot.service{background:var(--service-bg);border-color:var(--service-line)}.lg-dot.activity{background:var(--activity-bg);border-color:var(--activity-line)}.lg-dot.enterprise{background:var(--enterprise-bg);border-color:var(--enterprise-line)}.lg-dot.room{background:var(--room-bg);border-color:var(--room-line)}.lg-dot.sync{background:var(--sync-bg);border-color:var(--sync-line)}.lg-dot.employee{background:var(--employee-bg);border-color:var(--employee-line)}
+  .lg-line{display:inline-flex;align-items:center;gap:5px}.lg-line i{width:27px;height:0;border-top:1.5px solid #7f9d8b}.lg-line.sync i{border-top-style:dashed;border-color:#9879bc}.lg-line.room i{border-color:#c07a45}
+  .legend-right{color:#9aa79f;font-size:8px;text-align:right;line-height:1.5}
+  .below{margin-top:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .rule-card{border:1px solid #dce8df;background:#fff;border-radius:14px;padding:14px 15px;box-shadow:0 4px 14px rgba(24,45,32,.04)}
+  .rule-card h3{margin:0 0 7px;font-size:12px;font-weight:700;color:#304a3a;display:flex;align-items:center;gap:7px}
+  .rule-card h3::before{content:"";width:6px;height:6px;border-radius:50%;background:#3ca86d}
+  .rule-card p{margin:0;font-size:10px;line-height:1.65;color:#718279}
+  .rule-card p + p{margin-top:4px}
+  .cleanup{margin-top:12px;border:1px dashed #c7dacd;border-radius:14px;background:#f8fcf9;padding:13px 15px;display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .cleanup h3{margin:0;font-size:11px;color:#3b6a4c;white-space:nowrap}
+  .cleanup .items{display:flex;gap:8px;flex-wrap:wrap}
+  .cleanup .item{font-size:9px;padding:5px 8px;border-radius:999px;background:#fff;border:1px solid #d7e7db;color:#608070}
+  .print-only{display:none}
+  @media print{
+    body{background:#fff}.page{padding:0;max-width:none}.top-actions,.below,.cleanup,.btn{display:none!important}.board-wrap{border:0;box-shadow:none;padding:0}.flow-canvas{min-width:0;width:100%;height:auto}.print-only{display:block}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="topbar">
+    <div>
+      <div class="eyebrow"><span class="dot"></span>EAP SERVICE &amp; GROUP ACTIVITY FLOW</div>
+      <h1>企业EAP · 服务、活动、参与与房间交付全链路</h1>
+      <div class="subtitle">从企业合同与服务定义，到 EAP 服务项发布企业团体活动，再到企业参与、员工报名、团体小组、核销计划、企业房间预约和数据回写。企业EAP管理（企业管理 / EAP服务管理）、团体管理（普通团体 / 企业团体活动）与企业机构端（企业概览 / 合同与服务 / 企业团体活动 / 房间管理 / 基础设置）共用同一套业务数据。</div>
+    </div>
+    <div class="top-actions">
+      <span class="chip">DEMO · EAP 2026</span>
+      <span class="chip primary">数据同源</span>
+      <button class="btn" onclick="window.print()">导出 / 打印</button>
+    </div>
+  </header>
+
+  <div class="board-wrap">
+    <div class="flow-canvas" id="flowCanvas">
+      <!-- phase columns -->
+      <div class="phase" style="left:80px;width:220px"></div>
+      <div class="phase" style="left:300px;width:220px"></div>
+      <div class="phase" style="left:520px;width:220px"></div>
+      <div class="phase" style="left:740px;width:220px"></div>
+      <div class="phase" style="left:960px;width:220px"></div>
+      <div class="phase" style="left:1180px;width:220px"></div>
+
+      <div class="phase-head" style="left:80px;width:220px"><span class="num">1</span>服务定义与合同</div>
+      <div class="phase-head" style="left:300px;width:220px"><span class="num">2</span>服务管理</div>
+      <div class="phase-head" style="left:520px;width:220px"><span class="num">3</span>活动发布</div>
+      <div class="phase-head" style="left:740px;width:220px"><span class="num">4</span>企业参与</div>
+      <div class="phase-head" style="left:960px;width:220px"><span class="num">5</span>运营履约</div>
+      <div class="phase-head" style="left:1180px;width:220px"><span class="num">6</span>房间与回写</div>
+
+      <!-- lane boundaries -->
+      <div class="lane-sep" style="top:130px"></div>
+      <div class="lane-sep" style="top:260px"></div>
+      <div class="lane-sep" style="top:390px"></div>
+      <div class="lane-sep" style="top:520px"></div>
+      <div class="lane-sep" style="top:650px"></div>
+      <div class="lane-sep" style="top:780px"></div>
+      <div class="lane-sep" style="top:910px"></div>
+
+      <!-- lane labels -->
+      <div class="lane-label" style="top:130px"><b>01 企业EAP管理</b><span class="small">企业管理<br>EAP服务管理</span></div>
+      <div class="lane-label" style="top:260px"><b>02 团体管理</b><span class="small">普通团体<br>企业团体活动</span></div>
+      <div class="lane-label" style="top:390px"><b>03 企业机构端</b><span class="small">概览 / 合同与服务<br>企业团体活动<br>房间 / 基础设置</span></div>
+      <div class="lane-label" style="top:520px"><b>04 员工小程序</b><span class="small">企业服务<br>活动专区</span></div>
+      <div class="lane-label" style="top:650px"><b>05 房间看板</b><span class="small">预约排期<br>新建预约</span></div>
+      <div class="lane-label" style="top:780px"><b>06 数据同步</b><span class="small">业务数据<br>回写服务项</span></div>
+
+      <!-- edge layer -->
+      <svg class="edges" viewBox="0 0 1480 1000" aria-hidden="true">
+        <defs>
+          <marker id="arrow-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#7f9d8b" stroke-width="1.5" stroke-linejoin="round"/></marker>
+          <marker id="arrow-sync" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#9879bc" stroke-width="1.5" stroke-linejoin="round"/></marker>
+          <marker id="arrow-room" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#c07a45" stroke-width="1.5" stroke-linejoin="round"/></marker>
+          <marker id="arrow-employee" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#3e9d96" stroke-width="1.5" stroke-linejoin="round"/></marker>
+        </defs>
+        <!-- service chain -->
+        <path class="edge" d="M282 195 H318"/>
+        <text class="edge-label" x="300" y="185" text-anchor="middle">服务开通</text>
+        <path class="edge" d="M502 195 H538"/>
+        <text class="edge-label" x="520" y="185" text-anchor="middle">团体课程</text>
+        <path class="edge" d="M630 236 V284"/>
+        <text class="edge-label" x="640" y="264" text-anchor="start">发布企业团体活动</text>
+        <path class="edge" d="M722 325 H758"/>
+        <text class="edge-label" x="740" y="315" text-anchor="middle">活动</text>
+        <path class="edge" d="M942 325 H978"/>
+        <text class="edge-label" x="960" y="315" text-anchor="middle">手动计划</text>
+        <!-- plan to enterprise -->
+        <path class="edge" d="M1070 366 V414"/>
+        <text class="edge-label" x="1080" y="394" text-anchor="start">待核销同步</text>
+        <path class="edge" d="M850 366 V414"/>
+        <text class="edge-label" x="860" y="394" text-anchor="start">运营数据同步</text>
+        <path class="edge" d="M942 455 H978"/>
+        <text class="edge-label" x="960" y="445" text-anchor="middle">查看计划</text>
+        <path class="edge" d="M1170 455 H1198"/>
+        <text class="edge-label" x="1184" y="445" text-anchor="middle">预约房间</text>
+        <!-- audience / employee -->
+        <path class="edge" d="M850 496 V544"/>
+        <text class="edge-label" x="860" y="524" text-anchor="start">指定可参与员工</text>
+        <path class="edge" d="M758 585 H730 V325 H758" />
+        <text class="edge-label" x="703" y="460" text-anchor="middle" transform="rotate(-90 703 460)">员工报名</text>
+        <!-- room flow -->
+        <path class="edge room" d="M1290 496 V620 H1070 V674"/>
+        <text class="edge-label room" x="1180" y="612" text-anchor="middle">直接进入房间看板</text>
+        <path class="edge room" d="M1162 715 H1198"/>
+        <text class="edge-label room" x="1180" y="705" text-anchor="middle">空白区域</text>
+        <path class="edge room" d="M1198 715 H1180 V500 H1070 V496"/>
+        <text class="edge-label room" x="1165" y="610" text-anchor="middle" transform="rotate(-90 1165 610)">保存后回写计划</text>
+        <!-- business data writeback -->
+        <path class="edge sync" d="M942 345 H960 V845 H1198"/>
+        <text class="edge-label sync" x="967" y="535" text-anchor="middle" transform="rotate(-90 967 535)">报名 / 测评 / 小组 / 核销计划回写</text>
+        <path class="edge sync" d="M1290 804 V804 H1400 V195 H722"/>
+        <text class="edge-label sync" x="1300" y="186" text-anchor="middle" transform="rotate(-90 1300 186)">服务详情 Tab</text>
+      </svg>
+
+      <!-- nodes -->
+      <div class="node node-service" style="left:98px;top:154px">
+        <div class="node-top"><span>ENTERPRISE ACCOUNT</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M4 21V7l8-4 8 4v14M9 21v-4h6v4M8 11h2M14 11h2M8 15h2M14 15h2"/></svg></span></div>
+        <div class="node-title">企业账号 / 合同与服务</div>
+        <div class="node-sub">企业管理 · 合同与服务 · H5 配置</div>
+      </div>
+
+      <div class="node node-service" style="left:318px;top:154px">
+        <div class="node-top"><span>EAP SERVICE MGMT</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4-8 4-8-4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg></span></div>
+        <div class="node-title">EAP服务管理</div>
+        <div class="node-sub">个体咨询（独立详情）/ 团体课程（原EAP团体服务数据）</div>
+      </div>
+
+      <div class="node node-service" style="left:538px;top:154px">
+        <div class="node-top"><span>COURSE DETAIL</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg></span></div>
+        <div class="node-title">团体课程详情</div>
+        <div class="node-sub">发布企业团体活动 / 关联活动 / 报名 / 小组 / 计划 Tab</div>
+      </div>
+
+      <div class="node node-activity" style="left:538px;top:284px">
+        <div class="node-top"><span>GROUP ACTIVITY</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M5 5h14v14H5zM8 3v4M16 3v4M5 10h14M9 14h6"/></svg></span></div>
+        <div class="node-title">企业团体活动</div>
+        <div class="node-sub">机构团体管理 · 与普通团体共用流程 · 不再提供发布按钮</div>
+      </div>
+
+      <div class="node node-activity" style="left:758px;top:284px">
+        <div class="node-top"><span>ACTIVITY OPS</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M4 7h16M7 4v6M17 4v6M6 11h12v9H6zM9 15h6"/></svg></span></div>
+        <div class="node-title">活动详情 · 业务运营</div>
+        <div class="node-sub">报名 / 入组测评 / 团体小组 / 核销计划 / 核销记录</div>
+      </div>
+
+      <div class="node node-activity" style="left:978px;top:284px">
+        <div class="node-top"><span>MANUAL VERIFY PLAN</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M6 4h12v16H6zM9 8h6M9 12h6M9 16h4M17 18l2 2 3-3"/></svg></span></div>
+        <div class="node-title">手动创建核销计划</div>
+        <div class="node-sub">机构运营后台 · 新增待核销期次</div>
+      </div>
+
+      <div class="node node-enterprise" style="left:758px;top:414px">
+        <div class="node-top"><span>ENTERPRISE PORTAL</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M4 21V8l8-4 8 4v13M8 21v-5h8v5M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></span></div>
+        <div class="node-title">企业机构端 · 企业团体活动</div>
+        <div class="node-sub">全部 / 指定员工 · 模板导入 · 模糊搜索 · 本企业活动</div>
+      </div>
+
+      <div class="node node-enterprise" style="left:978px;top:414px">
+        <div class="node-top"><span>PENDING PLAN</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M5 5h14v14H5zM8 9h8M8 13h6M8 17h4"/></svg></span></div>
+        <div class="node-title">企业核销计划</div>
+        <div class="node-sub">待核销期次 · 预约企业房间 · 查看预约</div>
+      </div>
+
+      <div class="node node-room" style="left:1198px;top:414px">
+        <div class="node-top"><span>ROOM MANAGEMENT</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M4 21V8l8-5 8 5v13M8 21v-8h8v8M12 8v3"/></svg></span></div>
+        <div class="node-title">房间管理</div>
+        <div class="node-sub">房间列表（无新建预约按钮）/ 预约排期</div>
+      </div>
+
+      <div class="node node-employee" style="left:758px;top:544px">
+        <div class="node-top"><span>EMPLOYEE MINI APP</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c.8-4 3.5-6 8-6s7.2 2 8 6"/></svg></span></div>
+        <div class="node-title">员工小程序 · 活动专区</div>
+        <div class="node-sub">仅可参与员工可见 · 企业服务内报名</div>
+      </div>
+
+      <div class="node node-room" style="left:978px;top:674px">
+        <div class="node-top"><span>ROOM BOARD</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 5v14M12 5v14M16 5v14M4 9h16M4 13h16M4 17h16"/></svg></span></div>
+        <div class="node-title">预约排期看板</div>
+        <div class="node-sub">房间 × 时间 · 点击时间块查看详情 · 点击空白新建预约</div>
+      </div>
+
+      <div class="node node-room" style="left:1198px;top:674px">
+        <div class="node-top"><span>NEW BOOKING</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M5 5h14v14H5zM8 3v4M16 3v4M5 10h14M12 13v5M9.5 15.5h5"/></svg></span></div>
+        <div class="node-title">新建预约</div>
+        <div class="node-sub">活动名称 / 核销期数 / 房间 / 日期 / 时间自动带入</div>
+      </div>
+
+      <div class="node node-sync" style="left:1198px;top:804px">
+        <div class="node-top"><span>SERVICE SYNC VIEW</span><span class="node-ico"><svg viewBox="0 0 24 24"><path d="M4 7h13l-3-3M20 17H7l3 3M4 7l3 3M20 17l-3-3"/></svg></span></div>
+        <div class="node-title">服务项同步视图</div>
+        <div class="node-sub">关联活动 / 报名记录 / 团体小组 / 核销计划 / 核销记录</div>
+      </div>
+
+      <!-- legend -->
+      <div class="legend">
+        <div class="legend-left">
+          <span class="legend-title">图例</span>
+          <span class="lg-item"><i class="lg-dot service"></i>机构服务</span>
+          <span class="lg-item"><i class="lg-dot activity"></i>活动运营</span>
+          <span class="lg-item"><i class="lg-dot enterprise"></i>企业机构端</span>
+          <span class="lg-item"><i class="lg-dot employee"></i>员工端</span>
+          <span class="lg-item"><i class="lg-dot room"></i>房间与预约</span>
+          <span class="lg-item"><i class="lg-dot sync"></i>服务回写</span>
+          <span class="lg-line"><i></i>业务流程</span>
+          <span class="lg-line sync"><i></i>数据回写</span>
+          <span class="lg-line room"><i></i>房间流程</span>
+        </div>
+        <div class="legend-right">服务 → 活动 → 参与 → 履约 → 房间 → 回写<br>同一服务项可发布多个企业团体活动</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="below">
+    <article class="rule-card">
+      <h3>唯一发布入口</h3>
+      <p>企业团体活动的发布统一从「EAP服务管理 → 团体课程详情 → 发布企业团体活动」发起，列表页不再重复提供发布按钮。</p>
+      <p>活动继承服务项的企业、名称、服务周期、联系人、内容，并写入 serviceItemId，形成一对多关系。</p>
+    </article>
+    <article class="rule-card">
+      <h3>企业参与范围</h3>
+      <p>企业机构端可设置为「全部员工」或「指定员工」。指定员工支持 CSV 模板导入、手机号批量导入和姓名 / 手机号 / 部门模糊搜索。</p>
+      <p>员工小程序活动专区只展示当前企业、报名中且可参与的活动。</p>
+    </article>
+    <article class="rule-card">
+      <h3>核销计划驱动房间预约</h3>
+      <p>机构端在核销计划中手动创建待核销期次；企业端点击「预约房间」直接进入企业房间看板的新建预约，活动名称和核销期数自动带入。</p>
+      <p>保存后预约记录回写核销计划，并出现在企业房间看板；房间列表不再重复放置新建预约按钮。</p>
+    </article>
+    <article class="rule-card">
+      <h3>双向业务同步</h3>
+      <p>活动的报名、测评、团体小组、核销计划、核销记录持续回写至服务项 Tab；核销计划与房间预约状态互相同步，服务与活动可双向追踪。</p>
+      <p>关联规则优先使用 serviceItemId，其次使用同企业课程 / 活动名称匹配。</p>
+    </article>
+  </section>
+
+  <div class="cleanup">
+    <h3>本次梳理已清理</h3>
+    <div class="items">
+      <span class="item">移除门店团体活动旧页面</span>
+      <span class="item">移除企业团体活动页的发布按钮</span>
+      <span class="item">移除重复的 EAP团体服务 菜单</span>
+      <span class="item">清理旧福利商城活动编辑器</span>
+      <span class="item">清理旧EAP团体服务列表</span>
+      <span class="item">清理旧个体咨询详情弹窗</span>
+      <span class="item">清理旧房间预约保存逻辑</span>
+      <span class="item">统一企业管理员 / 员工端身份映射</span>
+      <span class="item">企业机构端基础设置固定在最后</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>
