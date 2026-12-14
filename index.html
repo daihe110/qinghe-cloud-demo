@@ -23682,7 +23682,7 @@ function renderEapAccountDetailPage(acc) {
 
   return `<div class="page page-enter">
     <div class="eap-back" data-action="eap-account-back">${icon('arrow-left', 13)} 返回企业管理</div>
-    ${pageHead(ent.name + ' · 企业EAP账号', '企业基本信息、合同与已开通服务统一在该企业详情中管理。', '')}
+    ${pageHead(ent.name + ' · 企业EAP账号', '企业基本信息、合同与已开通服务统一在该企业详情中管理。', `<a class="btn btn-sm" href="eap-flow.html" target="_blank" rel="noopener">${icon('layers', 13)} EAP全链路流程图</a>`)}
     <div class="card" style="margin-bottom:16px">
       <div class="card-body" style="display:flex;align-items:center;gap:14px;padding:18px 22px">
         <span class="eap-ent-logo tone-${ent.tone || 'green'}" style="width:44px;height:44px;font-size:18px">${escapeHtml(ent.logo || '企')}</span>
