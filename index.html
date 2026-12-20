@@ -1146,6 +1146,7 @@ img{max-width:100%}
 .mp-date.on{background:var(--brand-strong);border-color:var(--brand-strong);color:#fff}
 .mp-date .w{font-size:8px;opacity:.72}
 .mp-date .d{font-size:12px;font-weight:600;margin-top:1px}
+.mp-release-hint{display:flex;align-items:center;gap:4px;margin-top:5px;font-size:8.5px;line-height:1.55;color:var(--muted)}
 .mp-times{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:9px}
 .mp-time{height:31px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;font-size:9.5px;color:var(--ink-2);background:var(--surface-2)}
 .mp-time.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-strong);font-weight:600}
@@ -1448,6 +1449,9 @@ button.nav-item{width:100%}
 .ap-rec-table .ap-rec-actions .link-btn{font-size:11px}
 .ap-rec-table .c-time{white-space:nowrap;font-variant-numeric:tabular-nums}
 .ap-rec-table .c-visitor{min-width:120px}
+.ap-rec-table .c-visitor .rv-name{display:flex;align-items:center;gap:4px;flex-wrap:nowrap}
+.ap-rec-table .rv-gender{font-size:9px;line-height:1.45;padding:0 4px;border:1px solid var(--line);border-radius:4px;background:var(--surface-2);color:var(--muted);font-weight:500;flex:none}
+.ap-rec-table .rv-virtual{font-size:8.5px;line-height:1.5;padding:0 4px;border-radius:4px;background:var(--violet-soft);color:var(--violet);font-weight:600;flex:none}
 .ap-rec-table .c-note{max-width:170px}
 .ap-rec-table .rv-name{display:block;font-size:12.5px;font-weight:600;color:var(--ink)}
 .ap-rec-table .rv-phone{display:block;font-size:10.5px;color:var(--muted);margin-top:1px}
@@ -1490,6 +1494,23 @@ button.nav-item{width:100%}
 .ap-sch-legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:11px 18px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);background:var(--surface)}
 .ap-sch-legend .lg{display:flex;align-items:center;gap:5px}
 .ap-sch-legend i{width:9px;height:9px;border-radius:3px;display:inline-block}
+
+/* ---------- 小程序预约设置 ---------- */
+.ap-mini-settings-body{padding:18px}
+.ap-mini-scenario{display:flex;align-items:flex-start;gap:7px;padding:11px 13px;border:1px solid var(--brand-line);border-radius:10px;background:var(--brand-tint);color:var(--brand-strong);font-size:11px;line-height:1.75}
+.ap-mini-scenario .ico{flex:none;margin-top:2px}
+.ap-mini-settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.ap-mini-setting-card{border:1px solid var(--line);border-radius:12px;background:var(--surface-2);padding:16px}
+.ap-mini-setting-title{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--ink)}
+.ap-mini-setting-title .num{width:20px;height:20px;border-radius:50%;background:var(--brand);color:#F5F1E2;display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;flex:none}
+.ap-mini-setting-control{display:flex;align-items:center;gap:8px;margin-top:12px}
+.ap-mini-setting-control .select,.ap-mini-setting-control .input{height:36px;min-width:132px;font-size:12px;background:#fff}
+.ap-mini-setting-hint{margin-top:9px;font-size:10px;line-height:1.7;color:var(--muted)}
+.ap-mini-flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;padding:10px 12px;border:1px dashed var(--line);border-radius:9px;font-size:10px;color:var(--muted);background:var(--surface-2)}
+.ap-mini-flow span{display:inline-flex;align-items:center;gap:5px}
+.ap-mini-flow i{width:17px;height:17px;border-radius:50%;background:var(--brand-soft);color:var(--brand-strong);font-style:normal;font-size:9px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+.ap-mini-flow .arr{color:var(--muted-2);margin:0 2px}
+@media (max-width:760px){.ap-mini-settings-grid{grid-template-columns:1fr}.ap-mini-settings-body{padding:12px}}
 
 /* ---------- 团体活动列表 ---------- */
 .ga-hero{padding:23px 26px;background:linear-gradient(140deg,#04351B,#064E27 34%,#0B7A3A 78%,#2E7F3C);color:#F4F1E2;border-radius:var(--r-lg);position:relative;overflow:hidden;box-shadow:0 14px 34px rgba(5,61,32,.18)}
@@ -2018,9 +2039,50 @@ button.nav-item{width:100%}
 
 .ov-schedule-card .card-head{padding-bottom:14px}
 .ov-sched-scroll{max-height:395px;overflow-y:auto;overflow-x:hidden}
+ .ov-schedule-head{align-items:center;flex-wrap:wrap}
+.ov-schedule-head-left{display:flex;align-items:center;gap:14px;flex-wrap:wrap;min-width:0}
+.ov-schedule-search{width:232px}
+.ov-schedule-search .input{height:32px;font-size:11px;padding-right:28px}
+.ov-schedule-search .ov-search-clear{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:22px;height:22px;border:0;border-radius:50%;background:transparent;display:none;align-items:center;justify-content:center;color:var(--muted);cursor:pointer;padding:0}
+.ov-schedule-search .ov-search-clear:hover{background:var(--surface-2);color:var(--ink)}
+.ov-schedule-hint{display:flex;align-items:center;gap:6px;padding:8px 18px;border-bottom:1px solid var(--line);background:var(--brand-tint);color:var(--brand-strong);font-size:10px;line-height:1.5}
+.ov-schedule-hint b{font-weight:600}
+.ov-board-card.ov-dim{opacity:.24;filter:saturate(.5)}
+.ov-board-card.ov-match{z-index:5;border-color:var(--brand);background:var(--brand-tint);box-shadow:0 0 0 2px rgba(11,122,58,.14),0 5px 14px rgba(11,122,58,.12)}
+.ov-board-scroll{max-height:395px;overflow:auto;position:relative;background:var(--surface)}
+.ov-board-inner{display:flex;min-width:max-content;position:relative}
+.ov-board-axis{width:58px;flex:none;position:sticky;left:0;z-index:8;background:var(--surface);border-right:1px solid var(--line)}
+.ov-board-axis-head{height:42px;border-bottom:1px solid var(--line);background:var(--surface-2);display:flex;align-items:center;justify-content:center;font-size:9px;color:var(--muted-2);letter-spacing:.08em;position:sticky;top:0;z-index:9}
+.ov-board-axis-body{position:relative;height:984px;background:var(--surface)}
+.ov-board-axis-hour{position:absolute;right:8px;font-size:10px;color:var(--muted-2);font-variant-numeric:tabular-nums;background:var(--surface);padding:0 2px}
+.ov-board-cols{display:flex}
+.ov-board-col{width:158px;flex:none;border-right:1px solid var(--line)}
+.ov-board-col:last-child{border-right:none}
+.ov-board-col-head{height:42px;position:sticky;top:0;z-index:6;background:var(--surface-2);border-bottom:1px solid var(--line);padding:0 9px;display:flex;align-items:center;gap:7px}
+.ov-board-col-main{flex:1;min-width:0}
+.ov-board-col-name{font-size:10.5px;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:5px;white-space:nowrap;line-height:1.35}
+.ov-board-col-count{font-size:8.5px;height:16px;min-width:16px;padding:0 4px;border-radius:8px;background:var(--brand-soft);color:var(--brand-strong);display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+.ov-board-col-count.clay{background:var(--clay-soft);color:var(--clay)}
+.ov-board-col-sub{font-size:8px;color:var(--muted);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.ov-board-col.unassigned .ov-board-col-head{background:#FBF5EB}
+.ov-board-col.unassigned .ov-board-col-body{background-color:#FDFBF6}
+.ov-board-col-body{position:relative;height:984px;background-color:var(--surface);background-image:linear-gradient(to bottom,var(--line) 1px,transparent 1px),linear-gradient(to bottom,#F3F0E7 1px,transparent 1px);background-size:100% 82px,100% 41px;background-position:0 0,0 0}
+.ov-board-card{position:absolute;left:4px;right:4px;z-index:3;box-sizing:border-box;border:1px solid transparent;border-left:3px solid var(--brand);border-radius:7px;background:var(--surface-2);padding:4px 6px 3px 7px;overflow:hidden;cursor:pointer;transition:all .15s}
+.ov-board-card:hover{background:var(--brand-tint);border-color:var(--brand-line);box-shadow:var(--shadow-xs)}
+.ov-board-card.ov-wait{border-left-color:var(--amber)}
+.ov-board-card.ov-doing{border-left-color:var(--brand)}
+.ov-board-card.ov-done{border-left-color:#AEB6A6}
+.ov-board-card.ov-unassigned{border-left-color:var(--clay)}
+.ov-board-card.ov-cancel{border-left-color:var(--red)}
+.ov-board-card-time{display:flex;align-items:center;gap:4px;font-size:8.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.35}
+.ov-board-kind{font-size:7.5px;line-height:1.4;padding:0 3px;border-radius:3px;background:var(--brand-soft);color:var(--brand-strong);flex:none}
+.ov-board-kind.intake{background:var(--blue-soft);color:var(--blue)}
+.ov-board-card-name{font-size:10.5px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.45;margin-top:1px}
+.ov-board-card-name em{font-style:normal;font-size:8.5px;font-weight:400;color:var(--muted)}
+.ov-board-card-meta{font-size:8.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.45}
 .ov-hour-row{display:flex;align-items:flex-start;gap:12px;padding:8px 18px;border-bottom:1px solid var(--line);min-height:66px}
 .ov-hour-row:last-child{border-bottom:none}
-.ov-hour-label{width:58px;flex:none;padding-top:5px;font-size:11px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.ov-hour-label{width:90px;flex:none;padding-top:5px;font-size:11px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
 .ov-hour-label span{display:block;font-size:9px;color:var(--muted-2);font-weight:400;margin-top:1px;white-space:nowrap}
 .ov-hour-items{flex:1;min-width:0;display:flex;align-items:flex-start;gap:8px;overflow-x:auto;padding:1px 1px 4px}
 .ov-hour-card{flex:0 0 192px;width:192px;padding:5px 9px 5px 10px;border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;background:var(--surface-2);cursor:pointer;transition:all .15s;min-width:0}
@@ -2047,7 +2109,7 @@ button.nav-item{width:100%}
   .ov-quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .ov-hour-card{flex-basis:168px;width:168px}
   .ov-hour-row{gap:9px;padding:8px 12px}
-  .ov-hour-label{width:50px}
+  .ov-hour-label{width:82px;font-size:10.5px}
 }
 
 /* ---------- 楼层管理拖拽排序 ---------- */
@@ -2080,7 +2142,12 @@ button.nav-item{width:100%}
 .cdh-main{flex:1;min-width:0;position:relative;z-index:1}
 .cdh-name{font-family:var(--font-serif);font-size:22px;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:7px;flex-wrap:wrap}
 .cdh-sub{font-size:10.5px;color:var(--muted);margin-top:4px}
-.cdh-actions{position:relative;z-index:1;flex:none}
+.cdh-actions{position:relative;z-index:1;flex:none;display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.pwd-rules{display:flex;flex-wrap:wrap;gap:6px}
+.pwd-rule{display:inline-flex;align-items:center;gap:4px;font-size:9.5px;line-height:1.5;color:var(--muted);padding:3px 7px;border:1px solid var(--line);border-radius:20px;background:var(--surface-2)}
+.pwd-rule::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--muted-2);flex:none}
+.pwd-rule.ok{color:var(--brand-strong);border-color:var(--brand-line);background:var(--brand-tint)}
+.pwd-rule.ok::before{background:var(--brand-strong)}
 .client-detail-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:16px;align-items:stretch}
 .cd-info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px 18px;padding:16px 20px 18px}
 .cd-field span{display:block;font-size:9.5px;color:var(--muted)}
@@ -2850,6 +2917,10 @@ button.nav-item{width:100%}
 .cd-detail-tabs{margin:16px 0 14px;background:transparent;border-bottom:1px solid var(--line)}
 .cd-subhead{font-family:var(--font-serif);font-size:14px;font-weight:600;color:var(--ink);margin:18px 0 9px;padding-left:10px;border-left:3px solid var(--brand-line)}
 .cd-subhead:first-child{margin-top:0}
+.cd-order-count{font-family:var(--font-sans);font-size:10px;font-weight:500;color:var(--muted);margin-left:5px}
+.cd-orders-summary{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:11px 16px;margin-bottom:2px;border:1px solid var(--brand-line);border-radius:10px;background:var(--brand-tint);font-size:10.5px;color:var(--muted)}
+.cd-orders-summary b{color:var(--ink);font-weight:600;font-size:11.5px}
+.cd-order-table{min-width:900px}
 .cd-asset-overview{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
 .cd-asset-overview .cd-asset-stat{background:var(--surface-2);border:1px solid var(--line);border-radius:10px}
 .cd-remaining-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
@@ -6786,7 +6857,10 @@ const CLIENTS = [
   { id:'P014', name:'刘雨桐', gender:'女', age:14, phone:'', tags:['青少年','亲子沟通'], counselor:'陈岚', last:'2026-05-16', first:'2026-05-16', sessions:0, source:'家庭档案', balance:0, ltv:0, status:'初诊', note:'刘洋之女，未成年档案，使用档案号登录小程序。' },
   { id:'P015', name:'王敏', gender:'女', age:39, phone:'139 0000 0042', tags:['家庭关系','亲子沟通'], counselor:'陈岚', last:'2026-06-01', first:'2026-06-01', sessions:1, source:'家庭档案', balance:0, ltv:880, status:'初诊', note:'刘洋配偶，家庭档案成员。' },
   { id:'P016', name:'郑建国', gender:'男', age:46, phone:'139 0000 0061', tags:['亲子关系','家庭沟通'], counselor:'吴桐', last:'2026-09-05', first:'2026-09-05', sessions:0, source:'家庭档案', balance:0, ltv:0, status:'初诊', note:'郑一诺父亲，家庭档案成员。' },
-  { id:'P017', name:'李芳', gender:'女', age:43, phone:'139 0000 0062', tags:['亲子关系','家庭沟通'], counselor:'吴桐', last:'2026-09-05', first:'2026-09-05', sessions:0, source:'家庭档案', balance:0, ltv:0, status:'初诊', note:'郑一诺母亲，家庭档案成员。' }
+  { id:'P017', name:'李芳', gender:'女', age:43, phone:'139 0000 0062', tags:['亲子关系','家庭沟通'], counselor:'吴桐', last:'2026-09-05', first:'2026-09-05', sessions:0, source:'家庭档案', balance:0, ltv:0, status:'初诊', note:'郑一诺母亲，家庭档案成员。' },
+  { id:'P018', name:'匿名来访A', gender:'', age:0, phone:'', idCard:'', tags:['虚拟'], counselor:'', last:'2026-11-04', first:'2026-11-04', sessions:0, source:'', balance:0, ltv:0, status:'初诊', note:'虚拟档案：为不愿透露姓名的来访者创建，仅记录昵称，不收集手机号与身份证号。', isVirtual:true, virtualNickname:'匿名来访A', virtualPassword:'', virtualPasswordUpdatedAt:'' },
+  { id:'P019', name:'匿名来访B', gender:'', age:0, phone:'', idCard:'', tags:['虚拟'], counselor:'', last:'2026-11-04', first:'2026-11-04', sessions:0, source:'', balance:0, ltv:0, status:'初诊', note:'虚拟档案：仅以昵称与档案号识别，不记录真实身份信息。', isVirtual:true, virtualNickname:'匿名来访B', virtualPassword:'', virtualPasswordUpdatedAt:'' },
+  { id:'P020', name:'匿名来访C', gender:'', age:0, phone:'', idCard:'', tags:['虚拟'], counselor:'', last:'2026-11-04', first:'2026-11-04', sessions:0, source:'', balance:0, ltv:0, status:'初诊', note:'虚拟档案：身份敏感来访使用，仅保留昵称与档案号。', isVirtual:true, virtualNickname:'匿名来访C', virtualPassword:'', virtualPasswordUpdatedAt:'' }
 ];
 
 const CLIENT_ARCHIVE_META = {
@@ -6801,7 +6875,8 @@ const CLIENT_ARCHIVE_META = {
   P014:{ createType:'前台创建', channel:'活动引流', familyRole:'子档案', familyRelation:'女儿', familyId:'P004' },
   P015:{ createType:'咨询师邀请', channel:'老客邀请', familyRole:'子档案', familyRelation:'配偶', familyId:'P004' },
   P016:{ createType:'前台创建', channel:'活动引流', familyRole:'子档案', familyRelation:'父亲', familyId:'P011' },
-  P017:{ createType:'前台创建', channel:'活动引流', familyRole:'子档案', familyRelation:'母亲', familyId:'P011' }
+  P017:{ createType:'前台创建', channel:'活动引流', familyRole:'子档案', familyRelation:'母亲', familyId:'P011' },
+  P018:{ createType:'虚拟建档', channel:'' }, P019:{ createType:'虚拟建档', channel:'' }, P020:{ createType:'虚拟建档', channel:'' }
 };
 const __archiveBaseById = {};
 CLIENTS.forEach((c, i) => { __archiveBaseById[c.id] = '2026' + String(i + 1).padStart(4, '0'); });
@@ -6833,7 +6908,10 @@ const APPOINTMENTS = [
   { id:'A12', date:'2026-11-04', start:'17:00', end:'18:00', client:'林小满', phone:'13800000012', counselor:'郑清和', room:'沙盘室', service:'沙盘游戏治疗', type:'个体咨询', visit:'复诊', status:'wait', paid:true, amount:780, source:'公众号', note:'毕业求职期自我探索，使用沙盘呈现内在冲突。' },
   { id:'A13', date:'2026-11-04', start:'16:30', end:'16:55', client:'周敏', phone:'13900000021', counselor:'', room:'', service:'初次评估', project:'初次评估', type:'初次访谈', ctype:'初次访谈', kind:'intake', visit:'初诊', status:'unassigned', paid:false, amount:300, source:'小程序自助', note:'首次来访，需先完成 25 分钟初次评估。' },
   { id:'A14', date:'2026-11-04', start:'18:00', end:'18:25', client:'顾言之', phone:'13900000022', counselor:'陈岚', room:'咨询室 A', service:'初次评估', project:'初次评估', type:'初次访谈', ctype:'初次访谈', kind:'intake', visit:'初诊', status:'wait', paid:true, amount:300, source:'前台创建', note:'企业 EAP 员工，前台已提示先完成初次评估。' },
-  { id:'A15', date:'2026-11-04', start:'11:00', end:'11:25', client:'许女士', phone:'13900000023', counselor:'林依爵', room:'咨询室 B', service:'初次评估', project:'初次评估', type:'初次访谈', ctype:'初次访谈', kind:'intake', visit:'初诊', status:'wait', paid:true, amount:300, source:'小程序自助', note:'首次来访，已在线支付并完成知情同意。' }
+  { id:'A15', date:'2026-11-04', start:'11:00', end:'11:25', client:'许女士', phone:'13900000023', counselor:'林依爵', room:'咨询室 B', service:'初次评估', project:'初次评估', type:'初次访谈', ctype:'初次访谈', kind:'intake', visit:'初诊', status:'wait', paid:true, amount:300, source:'小程序自助', note:'首次来访，已在线支付并完成知情同意。' },
+  { id:'A16', date:'2026-11-04', start:'13:00', end:'13:50', client:'匿名来访A', clientId:'P018', phone:'', isVirtual:true, counselor:'林依爵', room:'咨询室 B', service:'情绪困扰咨询', type:'个体咨询', ctype:'个体咨询', visit:'初诊', status:'done', paid:true, amount:600, source:'前台创建', note:'虚拟账号预约；仅以昵称与档案号识别，不记录真实身份信息。' },
+  { id:'A17', date:'2026-11-04', start:'14:00', end:'15:00', client:'匿名来访B', clientId:'P019', phone:'', isVirtual:true, counselor:'陈岚', room:'咨询室 A', service:'情绪困扰咨询', type:'个体咨询', ctype:'个体咨询', visit:'复诊', status:'wait', paid:true, amount:600, source:'前台创建', note:'虚拟账号预约；身份敏感来访，不收集手机号。' },
+  { id:'A18', date:'2026-11-04', start:'19:00', end:'19:50', client:'匿名来访C', clientId:'P020', phone:'', isVirtual:true, counselor:'郑清和', room:'咨询室 B', service:'职场压力咨询', type:'个体咨询', ctype:'个体咨询', visit:'初诊', status:'wait', paid:false, amount:680, source:'前台创建', note:'虚拟账号预约；使用档案号识别，不记录真实身份信息。' }
 ];
 
 const GROUPS = []; // 由 data-appointments.js 中的团体活动种子数据生成
@@ -7124,9 +7202,7 @@ APPOINTMENTS.forEach(a => {
 const GROUP_SESSIONS = [
   { id:'GS01', activityId:'G01', name:'正念减压团体 · 第3期', date:APP.today, start:'13:30', end:'15:00', type:'个人报名', enterprise:'', leader:'周予安', room:'团体室', capacity:12, enrolled:12, status:'进行中' },
   { id:'GS02', activityId:null, name:'青少年情绪成长团体', date:APP.today, start:'16:00', end:'17:30', type:'个人报名', enterprise:'', leader:'陈岚', room:'团体室', capacity:8, enrolled:3, status:'报名中' },
-  { id:'GS03', activityId:'G05', name:'企业 EAP · 压力管理团辅', date:APP.today, start:'10:00', end:'11:30', type:'企业员工', enterprise:'远山科技有限公司', leader:'林依爵', room:'团体室', capacity:20, enrolled:15, status:'待开始' },
-  { id:'GS04', activityId:'G03', name:'亲子沟通团体', date:APP.today, start:'14:00', end:'15:30', type:'企业员工', enterprise:'启明教育集团', leader:'郑清和', room:'沙盘室', capacity:12, enrolled:12, status:'已结束' },
-  { id:'GS05', activityId:null, name:'人际关系成长团体', date:APP.today, start:'09:30', end:'11:00', type:'个人报名', enterprise:'', leader:'郑清和', room:'团体室', capacity:8, enrolled:2, status:'报名中' }
+  { id:'GS05', activityId:null, name:'人际关系成长团体', date:APP.today, start:'09:30', end:'11:00', type:'个人报名', enterprise:'', leader:'周予安', room:'团体室', capacity:8, enrolled:2, status:'报名中' }
 ];
 
 /* 排班班次定义 */
@@ -7137,6 +7213,9 @@ const SHIFT_DEFS = [
   { name:'全天', time:'09:00-18:00', rest:'12:00-13:00', sort:'4', cls:'full' },
   { name:'休息', time:'—', rest:'', sort:'5', cls:'off' }
 ];
+
+/* 小程序预约设置：来访者可预约周数 + 每日放号时间点 */
+const MINI_BOOKING_SETTINGS = { weeks: 2, releaseTime: '09:00' };
 
 /* 2026 年 11 月排班种子（咨询师 × 日期） */
 const SCH_MONTH = {};
@@ -7986,6 +8065,7 @@ const ROOM_STATUSES = ['启用', '停用'];
 function roomInfo(name) { return ROOM_INFO.find(r => r.name === name) || null; }
 function roomById(id) { return ROOM_INFO.find(r => r.id === id) || null; }
 function activeRoomNames() { return ROOM_INFO.filter(r => r.status === '启用').map(r => r.name); }
+function activeRoomNamesByUse(use) { return ROOM_INFO.filter(r => r.status === '启用' && r.use === use).map(r => r.name); }
 
 /* ---------- 前台待办 ---------- */
 const FRONT_TODO_TYPES = {
@@ -8859,7 +8939,7 @@ const STORE_SETTINGS = {
 
 const DATA_DICTIONARIES = [
   { key:'enterprise_type', name:'企业类型', desc:'企业 EAP 企业档案使用', items:['学校','政府单位','银行','民营企业'] },
-  { key:'client_source', name:'来访来源', desc:'来访档案来源渠道', items:['小程序自助','老客转介','企业 EAP','公众号','朋友推荐','活动转化'] },
+  { key:'client_source', name:'来访来源', desc:'手动建档可选自然流量 / 企业EAP；小程序自助由注册登录自动记录；老客转介后续分享拉新', items:['自然流量','企业EAP','小程序自助'] },
   { key:'visit_type', name:'到访类型', desc:'预约到访类型', items:['初诊','复诊'] }
 ];
 
@@ -10701,13 +10781,12 @@ function renderClientsPage() {
       <div class="filter-bar client-search-bar">
         <div class="search-wrap">${icon('search', 14)}<input class="input" id="clientNameKw" placeholder="姓名 / 手机号" oninput="filterClients()"></div>
         <div class="search-wrap client-archive-search">${icon('file-text', 14)}<input class="input" id="clientArchiveKw" placeholder="档案号" oninput="filterClients()"></div>
-        <select class="select"><option>全部咨询师</option>${COUNSELORS.map(c => `<option>${c.name}</option>`).join('')}</select>
         <span class="spacer"></span>
         <span class="result">共 <b id="clientResultCount">${list.length}</b> 位来访者</span>
       </div>
       <div class="table-wrap">
         <table class="table clients-table">
-          <thead><tr><th>档案 / 来访者</th><th>档案号</th><th>标签 / 诉求</th><th>归属咨询师</th><th>咨询情况</th><th>累计消费</th><th>创建时间</th><th style="width:140px">操作</th></tr></thead>
+          <thead><tr><th>档案 / 来访者</th><th>档案号</th><th>标签 / 诉求</th><th>咨询情况</th><th>累计消费</th><th>创建时间</th><th style="width:140px">操作</th></tr></thead>
           <tbody>
             ${list.map(c => {
               const familyMark = c.familyRole === '主档案'
@@ -10716,17 +10795,16 @@ function renderClientsPage() {
                   ? `<span class="family-mark sub">子档案 · ${escapeHtml(c.familyRelation || '成员')}</span>`
                   : '';
               return `<tr data-client-row data-name="${escapeHtml(c.name)}" data-phone="${escapeHtml(String(c.phone || '').replace(/\s/g, ''))}" data-archive="${escapeHtml(c.archiveNo)}">
-                <td><div class="client-cell">${avatar(c.name, { tone:clientTone(c.name) })}<div class="cc-main"><div class="cc-name">${escapeHtml(c.name)} ${familyMark}</div><div class="cc-sub">${c.phone ? escapeHtml(c.phone) : '<span style="color:var(--brand-strong)">未成年档案</span>'}</div><div class="micro muted">${c.gender} · ${c.age} 岁</div></div></div></td>
+                <td><div class="client-cell">${avatar(c.name, { tone:clientTone(c.name) })}<div class="cc-main"><div class="cc-name">${escapeHtml(c.name)} ${familyMark}${c.isVirtual ? ' <span class="badge violet">虚拟</span>' : ''}</div><div class="cc-sub">${c.isVirtual ? '<span style="color:var(--brand-strong)">虚拟档案 · 档案号登录</span>' : c.phone ? escapeHtml(c.phone) : '<span style="color:var(--brand-strong)">未成年档案</span>'}</div><div class="micro muted">${c.isVirtual ? '仅昵称 · 不收集身份信息' : `${c.gender || '—'} · ${c.age ? c.age + ' 岁' : '年龄未填'}`}</div></div></div></td>
                 <td><div class="client-archive-no">${escapeHtml(c.archiveNo)}</div>${!c.phone ? '<div class="micro muted">档案号即登录账号</div>' : ''}</td>
                 <td><div class="tag-list">${c.tags.map(t => tag(t, 'green')).join('')}</div></td>
-                <td>${escapeHtml(c.counselor || '—')}</td>
                 <td><div class="small"><b>${c.sessions}</b> 次</div><div class="micro muted">最近 ${c.last}</div></td>
                 <td><div class="small" style="color:var(--brand-strong);font-weight:600">${fmtMoney(c.ltv)}</div><div class="micro muted">共 ${c.sessions} 次咨询</div></td>
                 <td><span class="order-time">${String(c.createdAt || c.first).slice(0, 10)}</span></td>
                 <td><div class="row" style="gap:8px;align-items:center"><button class="link-btn" data-action="client-detail" data-id="${c.id}">档案</button>${isClientBlacklisted(c.id) ? '<span class="micro muted">已拉黑</span>' : `<button class="link-btn" style="color:var(--clay)" data-action="blacklist-add" data-client="${c.id}">拉黑</button>`}</div></td>
               </tr>`;
             }).join('')}
-            <tr id="clientNoResult" style="display:none"><td colspan="8"><div class="cd-empty" style="padding:24px;text-align:center">没有匹配的档案，请调整搜索关键词</div></td></tr>
+            <tr id="clientNoResult" style="display:none"><td colspan="7"><div class="cd-empty" style="padding:24px;text-align:center">没有匹配的档案，请调整搜索关键词</div></td></tr>
           </tbody>
         </table>
       </div>
@@ -11543,10 +11621,29 @@ Object.assign(uiState, {
 
 function apMin(t) { return parseMin(t); }
 function apById(id) { return APPOINTMENTS.find(a => a.id === id) || null; }
+function apOverlapsTime(s1, e1, s2, e2) { return apMin(s1) < apMin(e2) && apMin(s2) < apMin(e1); }
+function counselorBookingConflicts(counselor, date, start, end, ignoreId) {
+  if (!counselor || !date || !start || !end) return [];
+  const out = [];
+  APPOINTMENTS.forEach(a => {
+    if (a.id === ignoreId || a.status === 'cancel' || !a.counselor || a.counselor !== counselor || a.date !== date) return;
+    if (apOverlapsTime(start, end, a.start, a.end)) out.push({ kind:'individual', id:a.id, name:a.client || a.project || '', start:a.start, end:a.end });
+  });
+  GROUP_SESSIONS.forEach(g => {
+    if (g.id === ignoreId || g.status === '已取消' || g.status === 'cancel' || !g.leader || g.leader !== counselor || g.date !== date) return;
+    if (apOverlapsTime(start, end, g.start, g.end)) out.push({ kind:'group', id:g.id, name:g.name || '', start:g.start, end:g.end });
+  });
+  return out;
+}
+function apConflictMessage(conflicts) {
+  const c = (conflicts || [])[0];
+  if (!c) return '';
+  return '该咨询师在该时段已有' + (c.kind === 'group' ? '团体预约' : '预约') + '（' + c.start + '–' + c.end + (c.name ? ' · ' + c.name : '') + '），请调整时间或咨询师';
+}
 function apArchive(phone) { return VISITOR_ARCHIVE[String(phone || '')] || null; }
 function apAssetInfo(a) {
   const project = a.project || a.service || '';
-  const cid = clientIdByPhone(a.phone);
+  const cid = a.clientId || clientIdByPhone(a.phone);
   const list = clientAssetsOf(cid).filter(x => x.project === project);
   if (!list.length) return '';
   const total = list.reduce((n, x) => n + (x.total || 0), 0);
@@ -11576,6 +11673,9 @@ function apFamilyDone(a) {
 function apIsFamily(a) { return a && (a.ctype === '家庭咨询' || a.type === '家庭咨询'); }
 function apMaskPhone(p) {
   return String(p || '').replace(/^(\d{3})\d{4}(\d{4})$/, '$1****$2');
+}
+function boardActiveCounselors() {
+  return COUNSELORS.filter(c => c.shift !== '休息' && c.status !== '休息');
 }
 function apShiftRange(name) {
   if (name === '全天') return [540, 1080];
@@ -11622,8 +11722,7 @@ function renderBoardPage() {
   return `<div class="page page-enter">
     ${pageHead(isGroup ? '预约看板 · 团体' : '预约看板',
       isGroup ? '按人员或房间查看团体排期，支持报名类型、状态与关键词筛选。' : '人员与房间双资源视图，支持档案查询、资产抵扣、收银与家庭档案补全。',
-      `<button class="btn btn-sm" data-action="toast" data-msg="已导出${isGroup ? '团体' : ''}预约表">${icon('download', 14)} 导出</button>
-       ${isGroup ? `<button class="btn btn-primary btn-sm" data-action="ga-create">${icon('plus', 14)} 创建普通团体活动</button>` : `<button class="btn btn-primary btn-sm" data-action="ap-new">${icon('plus', 14)} 新建预约</button>`}`)}
+      `${isGroup ? '' : `<button class="btn btn-primary btn-sm" data-action="ap-new">${icon('plus', 14)} 新建预约</button>`}`)}
     <div class="ap-biz-bar">
       <div class="ap-biz-tab ${!isGroup ? 'active' : ''}" data-action="ap-biz" data-biz="indiv">个体预约看板 </div>
       <div class="ap-biz-tab ${isGroup ? 'active' : ''}" data-action="ap-biz" data-biz="group">团体预约看板 </div>
@@ -11641,7 +11740,6 @@ function renderBoardPage() {
           <select class="select" id="apGroupType">
             <option value="">全部报名类型</option>
             <option value="个人报名" ${uiState.boardGroupType === '个人报名' ? 'selected' : ''}>个人报名</option>
-            <option value="企业员工" ${uiState.boardGroupType === '企业员工' ? 'selected' : ''}>企业员工</option>
           </select>
           <select class="select" id="apGroupStatus">
             ${['', '报名中', '待开始', '进行中', '已结束', '已取消'].map(s => `<option value="${s}" ${uiState.boardGroupStatus === s ? 'selected' : ''}>${s || '全部状态'}</option>`).join('')}
@@ -11657,10 +11755,10 @@ function renderBoardPage() {
           <select class="select" id="apEmp">
             <option value="">全部咨询师</option>
             <option value="__unassigned__" ${uiState.boardEmp === '__unassigned__' ? 'selected' : ''}>未分配</option>
-            ${COUNSELORS.map(c => `<option value="${c.name}" ${uiState.boardEmp === c.name ? 'selected' : ''}>${c.name}</option>`).join('')}
+            ${boardActiveCounselors().map(c => `<option value="${c.name}" ${uiState.boardEmp === c.name ? 'selected' : ''}>${c.name}</option>`).join('')}
           </select>
           <select class="select" id="apShift">
-            ${['', '全天', '上午班', '下午班', '休息'].map(s => `<option value="${s}" ${uiState.boardShift === s ? 'selected' : ''}>${s || '全部班次'}</option>`).join('')}
+            ${['', '全天', '上午班', '下午班'].map(s => `<option value="${s}" ${uiState.boardShift === s ? 'selected' : ''}>${s || '全部班次'}</option>`).join('')}
           </select>
           <div class="spacer"></div>
           <div class="segmented" id="apResTabs">
@@ -11703,8 +11801,7 @@ function apBoardMetaHTML() {
     return `<span class="m"><i class="dot"></i> 当日团体 <b>${g.total}</b> 场</span>
       <span class="m">进行中 <b>${g.doing}</b></span>
       <span class="m">报名中 / 待开始 <b>${g.open}</b></span>
-      <span class="m">已结束 <b>${g.done}</b></span>
-      <span class="m" style="margin-left:auto">${uiState.boardGroupRes === 'room' ? '房间视图' : '人员视图'} · 更新于 14:28</span>`;
+      <span class="m">已结束 <b>${g.done}</b></span>`;
   }
   const m = apBoardMeta();
   return `<span class="m"><i class="dot"></i> 当日共 <b>${m.total}</b> 个预约</span>
@@ -11713,8 +11810,7 @@ function apBoardMetaHTML() {
     <span class="m">待开始 <b>${m.wait}</b></span>
     <span class="m">待分配 <b>${m.unassigned}</b></span>
     <span class="m">待支付 <b>${m.unpaid}</b></span>
-    <span class="m"><span class="a-kind intake">评估</span> <b>${m.intake}</b></span>
-    <span class="m" style="margin-left:auto">更新于 14:28 · 支持档案查询 / 资产抵扣 · 横向滚动查看全部</span>`;
+    <span class="m"><span class="a-kind intake">评估</span> <b>${m.intake}</b></span>`;
 }
 
 function renderBoardColumns() {
@@ -11822,17 +11918,16 @@ function renderStaffBoardCols(cols, date, nowTop) {
       <div class="col-body">${apSlotHTML('', uiState.boardDate === APP.today ? [APP.now.h * 60 + APP.now.m, AP_END] : null)}${un.map(a => apCardHTML(a, {})).join('')}${apNowLine(nowTop)}</div>
     </div>`;
   }
-  if (fEmp !== '__unassigned__') COUNSELORS.filter(c => (!fEmp || fEmp === c.name) && (!fShift || c.shift === fShift)).forEach(c => {
+  if (fEmp !== '__unassigned__') boardActiveCounselors().filter(c => (!fEmp || fEmp === c.name) && (!fShift || c.shift === fShift)).forEach(c => {
     const items = list.filter(a => a.counselor === c.name);
-    const off = c.shift === '休息';
     const range = apShiftRange(c.shift);
     html += `<div class="day-col">
       <div class="col-head">
         ${avatar(c.name, { tone:c.tone, size:'sm' })}
-        <div class="ch-main"><div class="ch-name">${c.name} <span class="ch-count ${off ? 'clay' : ''}">${items.length}</span></div><div class="ch-sub">${c.shift} · ${c.title.replace('国家二级心理咨询师','二级咨询师')}</div></div>
+        <div class="ch-main"><div class="ch-name">${c.name} <span class="ch-count">${items.length}</span></div><div class="ch-sub">${c.shift} · ${c.title.replace('国家二级心理咨询师','二级咨询师')}</div></div>
       </div>
       <div class="col-body">
-        ${off ? `<div class="board-rest">今日休息</div>` : apSlotHTML(c.name, range)}
+        ${apSlotHTML(c.name, range)}
         ${items.map(a => apCardHTML(a, {})).join('')}
         ${apNowLine(nowTop)}
       </div>
@@ -11852,7 +11947,7 @@ function renderRoomBoardCols(cols, date, nowTop) {
     return true;
   });
   let groups = [{ name:'未分配', items:list.filter(a => !a.room) }];
-  (typeof activeRoomNames === 'function' ? activeRoomNames() : ROOMS).forEach(r => groups.push({ name:r, items:list.filter(a => a.room === r) }));
+  (typeof activeRoomNamesByUse === 'function' ? activeRoomNamesByUse('个体咨询室') : ROOMS).forEach(r => groups.push({ name:r, items:list.filter(a => a.room === r) }));
   if (fEmp === '__unassigned__') groups = [groups[0]];
   let html = '';
   groups.forEach(g => {
@@ -11913,8 +12008,8 @@ function renderGroupBoardCols(cols, date, nowTop) {
   });
   let html = '';
   if (uiState.boardGroupRes === 'room') {
-    const names = activeRoomNames().slice();
-    list.forEach(g => { if (g.room && names.indexOf(g.room) < 0) names.push(g.room); });
+    const names = activeRoomNamesByUse('团体咨询室').slice();
+    list.forEach(g => { if (g.room && names.indexOf(g.room) < 0 && roomInfo(g.room) && roomInfo(g.room).use === '团体咨询室') names.push(g.room); });
     names.forEach(name => {
       const info = roomInfo(name);
       const items = list.filter(g => g.room === name);
@@ -11925,7 +12020,7 @@ function renderGroupBoardCols(cols, date, nowTop) {
       </div>`;
     });
   } else {
-    COUNSELORS.forEach(c => {
+    boardActiveCounselors().forEach(c => {
       const items = list.filter(g => g.leader === c.name);
       html += `<div class="day-col">
         <div class="col-head">${avatar(c.name, { tone:c.tone, size:'sm' })}<div class="ch-main"><div class="ch-name">${c.name} <span class="ch-count">${items.length}</span></div><div class="ch-sub">${c.shift} · 带团咨询师</div></div></div>
@@ -11968,8 +12063,7 @@ function renderRecordsPage() {
   const count = isGroup ? GROUP_SESSIONS.filter(g => !uiState.recGroupDate || g.date === uiState.recGroupDate).length : apRecordsFiltered().length;
   return `<div class="page page-enter">
     ${pageHead('预约记录', '查询个体与团体预约全生命周期，支持编辑、取消、到店确认与收银。',
-      `${isGroup ? '' : `<button class="btn btn-sm" data-action="toast" data-msg="已导出预约记录">${icon('download', 14)} 导出</button>`}
-       <button class="btn btn-primary btn-sm" data-action="ap-new">${icon('plus', 14)} 新建预约</button>`)}
+      isGroup ? '' : `<button class="btn btn-sm" data-action="toast" data-msg="已导出预约记录">${icon('download', 14)} 导出</button>`)}
     <div class="ap-biz-bar">
       <div class="ap-biz-tab ${!isGroup ? 'active' : ''}" data-action="ap-rec-tab" data-tab="indiv">个体预约 </div>
       <div class="ap-biz-tab ${isGroup ? 'active' : ''}" data-action="ap-rec-tab" data-tab="group">团体预约 </div>
@@ -12027,8 +12121,10 @@ function apIndivRecordRows() {
   if (!list.length) return `<tr><td colspan="13">${emptyState('暂无匹配的预约记录', '调整筛选条件，或新建一条预约。', 'calendar', true)}</td></tr>`;
   return list.map(a => {
     const arch = apArchive(a.phone);
-    const client = CLIENTS.find(c => c.name === a.client) || {};
+    const client = CLIENTS.find(c => c.id === a.clientId) || CLIENTS.find(c => c.name === a.client) || {};
+    const isVirtual = !!(client.isVirtual || a.isVirtual);
     const gender = (arch && arch.gender) || client.gender || '';
+    const phoneLine = isVirtual ? `虚拟账号 · ${client.archiveNo || a.archiveNo || '—'}` : (a.phone || '—');
     const asset = apAssetInfo(a);
     const createSource = apCreateSource(a);
     const bizSource = apBizSource(a);
@@ -12041,7 +12137,7 @@ function apIndivRecordRows() {
     return `<tr>
       <td class="c-date">${a.date}</td>
       <td class="c-time">${a.start}–${a.end}</td>
-      <td class="c-visitor"><div class="rv-name">${escapeHtml(a.client)}</div><div class="rv-phone">${gender ? escapeHtml(gender) + ' · ' : ''}${escapeHtml(a.phone)}</div></td>
+      <td class="c-visitor"><div class="rv-name">${escapeHtml(a.client)}${isVirtual ? '<span class="rv-virtual">虚拟</span>' : (gender ? `<span class="rv-gender">${escapeHtml(gender)}</span>` : '')}</div><div class="rv-phone">${escapeHtml(phoneLine)}</div></td>
       <td>${escapeHtml(a.ctype || '个体咨询')}</td>
       <td>${escapeHtml(a.visit || '—')}</td>
       <td class="c-project"><div class="rv-name">${escapeHtml(a.project || a.service || '—')}</div>${asset ? `<div class="rv-phone">资产（${asset}）</div>` : ''}</td>
@@ -12063,7 +12159,7 @@ function apGroupRecordsHTML(count) {
     (!uiState.recGroupLeader || g.leader === uiState.recGroupLeader) &&
     (!uiState.recGroupStatus || g.status === uiState.recGroupStatus)
   );
-  const types = Array.from(new Set(GROUP_SESSIONS.map(g => g.type)));
+  const types = Array.from(new Set(GROUP_SESSIONS.map(g => g.type))).filter(t => t && t !== '企业员工');
   const leaders = Array.from(new Set(GROUP_SESSIONS.map(g => g.leader)));
   const statuses = Array.from(new Set(GROUP_SESSIONS.map(g => g.status)));
   return `
@@ -12102,16 +12198,14 @@ function apGroupRecordsHTML(count) {
    ============================================================ */
 function renderSchedulePage() {
   return `<div class="page page-enter">
-    ${pageHead('排班管理', '按月批量排班，支持固定班次、临时调班与班次模板管理；保存后同步至咨询师端。',
-      `<button class="btn btn-sm" data-action="toast" data-msg="已打开导入排班（演示）">${icon('upload', 14)} 导入</button>
-       <button class="btn btn-sm" data-action="toast" data-msg="已导出本月排班表">${icon('download', 14)} 导出</button>
-`)}
+    ${pageHead('排班管理', '按月批量排班，支持固定班次、临时调班与班次模板管理；保存后同步至咨询师端。', '')}
     <div class="ap-biz-bar">
       <div class="ap-biz-tab ${uiState.schTab === 'plan' ? 'active' : ''}" data-action="ap-sch-tab" data-tab="plan">咨询排班</div>
       <div class="ap-biz-tab ${uiState.schTab === 'shift' ? 'active' : ''}" data-action="ap-sch-tab" data-tab="shift">班次管理</div>
+      <div class="ap-biz-tab ${uiState.schTab === 'mini' ? 'active' : ''}" data-action="ap-sch-tab" data-tab="mini">小程序预约设置</div>
     </div>
     <div class="card">
-      ${uiState.schTab === 'plan' ? apSchedulePlanHTML() : apShiftSettingsHTML()}
+      ${uiState.schTab === 'plan' ? apSchedulePlanHTML() : (uiState.schTab === 'shift' ? apShiftSettingsHTML() : apMiniBookingSettingsHTML())}
     </div>
   </div>`;
 }
@@ -12145,6 +12239,25 @@ function apWeekLabel(start) {
   return apShortDate(start) + ' – ' + apShortDate(end);
 }
 
+/* 小程序端可预约窗口：未来 N 周；未到每日放号时间点前，放号截止日仍按上一个放号日计算 */
+function getMiniBookingWindow(opts) {
+  const o = opts || {};
+  const weeks = Math.max(1, Math.min(8, parseInt(o.weeks != null ? o.weeks : MINI_BOOKING_SETTINGS.weeks, 10) || 2));
+  const releaseTime = /^([01]\d|2[0-3]):[0-5]\d$/.test(o.releaseTime || '') ? o.releaseTime : (MINI_BOOKING_SETTINGS.releaseTime || '09:00');
+  const [rh, rm] = releaseTime.split(':').map(Number);
+  const nowMin = APP.now.h * 60 + APP.now.m;
+  const released = nowMin >= rh * 60 + rm;
+  const anchor = released ? APP.today : apAddDays(APP.today, -1);
+  const start = apAddDays(APP.today, 1);
+  const end = apAddDays(anchor, weeks * 7);
+  const dates = [];
+  for (let d = start; d <= end; d = apAddDays(d, 1)) {
+    const dt = apParseDate(d);
+    dates.push({ value: d.slice(5), full: d, w: ['周日','周一','周二','周三','周四','周五','周六'][dt.getDay()], d: d.slice(8, 10) });
+  }
+  return { weeks, releaseTime, released, anchor, start, end, dates };
+}
+function miniBookingDateOptions() { return getMiniBookingWindow().dates; }
 function apSchedulePlanHTML() {
   if (!uiState.schWeekStart) uiState.schWeekStart = apWeekStartOf(APP.today);
   const weekStart = apWeekStartOf(uiState.schWeekStart);
@@ -12249,6 +12362,35 @@ function apShiftSettingsHTML() {
       </table>
     </div>
     <div class="stat-note" style="margin:14px 18px 18px">${icon('info',12)} 排班保存后会自动同步至咨询师小程序与预约看板可约时段；临时调班请提前 24 小时操作。</div>`;
+}
+
+function apMiniBookingSettingsHTML() {
+  const cfg = MINI_BOOKING_SETTINGS;
+  return `<div class="ap-sch-toolbar">
+      <div><div class="card-title">小程序预约设置</div><div class="card-sub">控制小程序端来访者可查看的预设排班范围与每日放号时间</div></div>
+      <span class="spacer"></span>
+      <button class="btn btn-primary btn-sm" data-action="ap-mini-booking-save">${icon('check', 14)} 保存设置</button>
+    </div>
+    <div class="ap-mini-settings-body">
+      <div class="ap-mini-scenario">${icon('info', 13)} 机构可提前 2 周或 1 个月完成咨询师预设排班。小程序端只展示「来访者可预约周数」范围内的排班；每天到达「预约放号时间点」后，最新一周的预设排班才会对来访者开放。</div>
+      <div class="ap-mini-settings-grid">
+        <div class="ap-mini-setting-card">
+          <div class="ap-mini-setting-title"><span class="num">1</span> 来访者可预约周数</div>
+          <div class="ap-mini-setting-control"><select class="select" id="mpBookingWeeks">${Array.from({ length: 8 }, (_, i) => `<option value="${i + 1}" ${cfg.weeks === i + 1 ? 'selected' : ''}>${i + 1} 周</option>`).join('')}</select></div>
+          <div class="ap-mini-setting-hint">机构提前完成预设排班后，来访者在小程序端最多可查看并预约未来多少周的排班。建议与提前排班周期保持一致：提前 2 周排班设为 2 周；提前 1 个月排班设为 4 周。</div>
+        </div>
+        <div class="ap-mini-setting-card">
+          <div class="ap-mini-setting-title"><span class="num">2</span> 预约放号时间点</div>
+          <div class="ap-mini-setting-control"><input class="input" type="time" id="mpBookingReleaseTime" value="${cfg.releaseTime}" step="300"></div>
+          <div class="ap-mini-setting-hint">每天到达该时间点后，来访者可查看最新一周的预设排班；未到放号时间前，仍展示上一放号日期的可预约范围。</div>
+        </div>
+      </div>
+      <div class="ap-mini-flow">
+        <span><i>1</i> 机构提前设置预设排班</span><span class="arr">→</span>
+        <span><i>2</i> 每天到放号时间点</span><span class="arr">→</span>
+        <span><i>3</i> 小程序可见并预约可预约周数范围内的排班</span>
+      </div>
+    </div>`;
 }
 
 function openScheduleShiftPicker(name, date) {
@@ -12479,6 +12621,12 @@ function apSaveEditor() {
     project = '初次评估';
     endFinal = apAddMinutes(start, 25);
   }
+  const bookingDate = apEditingId ? ((apById(apEditingId) || {}).date || uiState.boardDate) : uiState.boardDate;
+  const bookingEnd = ctype === '初次访谈' ? endFinal : end;
+  if (emp) {
+    const conflicts = counselorBookingConflicts(emp, bookingDate, start, bookingEnd, apEditingId);
+    if (conflicts.length) { toast(apConflictMessage(conflicts), 'warn'); return; }
+  }
 
   if (apEditingId) {
     const a = apById(apEditingId);
@@ -12558,14 +12706,16 @@ function apOpenDetail(id) {
   const c = statusMeta(a.status);
   const fam = apIsFamily(a) ? apFamilyDone(a) : null;
   const arch = apArchive(a.phone);
+  const linkedClient = CLIENTS.find(x => x.id === a.clientId) || CLIENTS.find(x => x.name === a.client) || null;
+  const isVirtual = !!(a.isVirtual || (linkedClient && linkedClient.isVirtual));
   openModal({
     title:'预约详情',
     sub:`${a.date} · ${a.start}–${a.end}`,
     size:'wide',
     body:`<div class="row between" style="align-items:flex-start;gap:16px">
       <div class="row" style="gap:11px">${avatar(a.client, { size:'lg', tone:clientTone(a.client) })}
-        <div><div class="strong" style="font-size:15px">${escapeHtml(a.client)} ${a.visit ? `<span class="badge clay">${a.visit}</span>` : ''} ${fam !== null ? `<span class="badge ${fam ? 'green' : 'clay'}">家庭档案${fam ? '已补全' : '未补全'}</span>` : ''}</div>
-        <div class="small muted" style="margin-top:3px">${apMaskPhone(a.phone)}${arch && arch.gender ? ' · ' + arch.gender + ' · ' + arch.age + ' 岁' : ''} · ${escapeHtml(apCreateSource(a))}</div></div>
+        <div><div class="strong" style="font-size:15px">${escapeHtml(a.client)} ${isVirtual ? '<span class="badge violet">虚拟</span>' : ''} ${a.visit ? `<span class="badge clay">${a.visit}</span>` : ''} ${fam !== null ? `<span class="badge ${fam ? 'green' : 'clay'}">家庭档案${fam ? '已补全' : '未补全'}</span>` : ''}</div>
+        <div class="small muted" style="margin-top:3px">${isVirtual ? `虚拟账号 · 档案号 ${escapeHtml((linkedClient && linkedClient.archiveNo) || '—')}` : `${apMaskPhone(a.phone)}${arch && arch.gender ? ' · ' + arch.gender + ' · ' + arch.age + ' 岁' : ''}`} · ${escapeHtml(apCreateSource(a))}</div></div>
       </div>
       <div style="text-align:right">${apBadgeForStatus(a.status)}<div class="micro muted" style="margin-top:5px">${a.paid ? '已支付 ' + fmtMoney(a.amount) + (a.payMethod ? ' · ' + a.payMethod : '') : '待支付 ' + fmtMoney(a.amount)}</div></div>
     </div>
@@ -12602,7 +12752,7 @@ function openCashier(id) {
   if (!a) return;
   if (a.paid) { toast('该预约已支付', 'info'); return; }
   if (!a.orderId) {
-    const c = CLIENTS.find(x => String(x.phone || '').replace(/\D/g, '') === String(a.phone || '').replace(/\D/g, ''));
+    const c = CLIENTS.find(x => x.id === a.clientId) || CLIENTS.find(x => String(x.phone || '').replace(/\D/g, '') === String(a.phone || '').replace(/\D/g, ''));
     apCreatePendingOrder(a, c);
   }
   if (a.orderId) {
@@ -12867,8 +13017,14 @@ document.addEventListener('click', function (e) {
     case 'ap-assign-save': {
       const a = apById(id);
       if (!a) return;
-      a.counselor = ($('#apAssignEmp') || {}).value || '';
-      a.room = ($('#apAssignRoom') || {}).value || '';
+      const emp = ($('#apAssignEmp') || {}).value || '';
+      const room = ($('#apAssignRoom') || {}).value || '';
+      if (emp) {
+        const conflicts = counselorBookingConflicts(emp, a.date, a.start, a.end, a.id);
+        if (conflicts.length) { toast(apConflictMessage(conflicts), 'warn'); break; }
+      }
+      a.counselor = emp;
+      a.room = room;
       a.status = a.counselor ? 'wait' : 'unassigned';
       closeModal();
       handleRoute();
@@ -12892,6 +13048,19 @@ document.addEventListener('click', function (e) {
       break;
     case 'ap-rec-reset-group': uiState.recGroupDate = APP.today; uiState.recGroupType = ''; uiState.recGroupLeader = ''; uiState.recGroupStatus = ''; go('admin/records'); break;
     case 'ap-sch-tab': uiState.schTab = el.dataset.tab; go('admin/schedule'); break;
+    case 'ap-mini-booking-save': {
+      const wEl = document.getElementById('mpBookingWeeks');
+      const tEl = document.getElementById('mpBookingReleaseTime');
+      const weeks = parseInt(wEl ? wEl.value : '', 10);
+      const releaseTime = tEl ? tEl.value : '';
+      if (!Number.isInteger(weeks) || weeks < 1 || weeks > 8) { toast('来访者可预约周数请选择 1–8 周', 'warn'); break; }
+      if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(releaseTime)) { toast('请选择有效的预约放号时间点', 'warn'); break; }
+      MINI_BOOKING_SETTINGS.weeks = weeks;
+      MINI_BOOKING_SETTINGS.releaseTime = releaseTime;
+      go('admin/schedule');
+      toast('小程序预约设置已保存');
+      break;
+    }
     case 'ap-week-prev': uiState.schWeekStart = apAddDays(apWeekStartOf(uiState.schWeekStart), -7); go('admin/schedule'); break;
     case 'ap-week-next': uiState.schWeekStart = apAddDays(apWeekStartOf(uiState.schWeekStart), 7); go('admin/schedule'); break;
     case 'ap-week-today': uiState.schWeekStart = apWeekStartOf(APP.today); go('admin/schedule'); break;
@@ -13769,6 +13938,8 @@ function gaSaveAssess(gid, regId) {
   const suggest = ($('#gaSuggest') || {}).value || '';
   const start = gaNextAssessSlot();
   const end = gaAddMinutes(start, 30);
+  const conflicts = counselorBookingConflicts(assessor, APP.today, start, end, '');
+  if (conflicts.length) { toast(apConflictMessage(conflicts), 'warn'); return; }
   const appt = {
     id:'A' + Date.now().toString().slice(-6), date:APP.today, start, end,
     client:reg.name, phone:reg.phone, counselor:assessor, room:'',
@@ -16714,6 +16885,94 @@ function cdLogsTab(c) {
   return `<div class="card"><div class="card-head bordered"><div><div class="card-title">操作日志</div><div class="card-sub">档案创建、购买、预约、知情同意及黑名单等操作记录</div></div></div><div class="table-wrap"><table class="table cd-log-table"><thead><tr><th>时间</th><th>类型</th><th>操作内容</th><th>操作人</th></tr></thead><tbody>${logs.length ? logs.map(l => `<tr><td><span class="order-time">${escapeHtml(l.time)}</span></td><td>${badge(l.type, l.type === '黑名单' ? 'red' : l.type === '购买资产' ? 'green' : 'blue')}</td><td>${escapeHtml(l.content)}</td><td>${escapeHtml(l.operator)}</td></tr>`).join('') : `<tr><td colspan="4">${emptyState('暂无操作日志', '档案操作后将在此留下记录。', 'clipboard', true)}</td></tr>`}</tbody></table></div></div>`;
 }
 
+function virtualAccountCanLogin(c) { return !!(c && c.isVirtual && c.virtualPassword); }
+function virtualPasswordError(pwd) {
+  if (!pwd) return '请输入新密码';
+  if (pwd.length < 8 || pwd.length > 12) return '密码长度需为 8–12 位';
+  if (/\s/.test(pwd)) return '密码不能包含空格';
+  if (!/[A-Z]/.test(pwd)) return '密码需包含至少 1 个大写字母';
+  if (!/[a-z]/.test(pwd)) return '密码需包含至少 1 个小写字母';
+  if (!/\d/.test(pwd)) return '密码需包含至少 1 个数字';
+  if (!/[^A-Za-z0-9]/.test(pwd)) return '密码需包含至少 1 个符号';
+  return '';
+}
+function virtualPwdInputChanged() {
+  const pwd = (document.getElementById('virtualPwd') || {}).value || '';
+  const rules = { len: pwd.length >= 8 && pwd.length <= 12, upper: /[A-Z]/.test(pwd), lower: /[a-z]/.test(pwd), digit: /\d/.test(pwd), symbol: /[^A-Za-z0-9\s]/.test(pwd) };
+  document.querySelectorAll('#virtualPwdRules [data-pwd-rule]').forEach(el => el.classList.toggle('ok', !!rules[el.dataset.pwdRule]));
+}
+function openVirtualPasswordReset(id) {
+  const c = CLIENTS.find(x => x.id === id);
+  if (!c || !c.isVirtual) { toast('仅虚拟账号支持重置密码', 'warn'); return; }
+  const isOpened = virtualAccountCanLogin(c);
+  openModal({
+    title:'重置密码',
+    sub:`虚拟账号 · ${escapeHtml(c.name)} · 档案号 ${c.archiveNo}`,
+    size:'narrow',
+    body:`<div class="form-grid">
+      <div class="field span2"><label class="req">新密码</label><input class="input" id="virtualPwd" type="password" maxlength="12" autocomplete="new-password" placeholder="8–12 位，含大写、小写、数字、符号" oninput="virtualPwdInputChanged()"></div>
+      <div class="field span2"><label class="req">确认新密码</label><input class="input" id="virtualPwd2" type="password" maxlength="12" autocomplete="new-password" placeholder="请再次输入新密码" oninput="virtualPwdInputChanged()"></div>
+      <div class="field span2"><div class="pwd-rules" id="virtualPwdRules"><span class="pwd-rule" data-pwd-rule="len">8–12 位</span><span class="pwd-rule" data-pwd-rule="upper">大写字母</span><span class="pwd-rule" data-pwd-rule="lower">小写字母</span><span class="pwd-rule" data-pwd-rule="digit">数字</span><span class="pwd-rule" data-pwd-rule="symbol">符号</span></div><div class="stat-note" style="margin-top:10px">${icon('shield', 12)} ${isOpened ? '当前密码已开通；重置后旧密码立即失效，请通过安全渠道告知来访者。' : '当前密码未开通；设置新密码后虚拟账号即可登录小程序，请通过安全渠道告知来访者。'}</div></div>
+    </div>`,
+    footer:`<button class="btn" data-action="close-modal">取消</button><button class="btn btn-primary" data-action="client-reset-password-save" data-id="${c.id}">确认重置</button>`
+  });
+  setTimeout(virtualPwdInputChanged, 30);
+}
+function saveVirtualPasswordReset(id) {
+  const c = CLIENTS.find(x => x.id === id);
+  if (!c || !c.isVirtual) return;
+  const pwd = ((document.getElementById('virtualPwd') || {}).value || '');
+  const confirm = ((document.getElementById('virtualPwd2') || {}).value || '');
+  const err = virtualPasswordError(pwd);
+  if (err) return toast(err, 'warn');
+  if (!confirm) return toast('请再次输入新密码', 'warn');
+  if (pwd !== confirm) return toast('两次输入的密码不一致', 'warn');
+  const wasOpened = virtualAccountCanLogin(c);
+  c.virtualPassword = pwd;
+  c.virtualPasswordUpdatedAt = APP.today + ' ' + pad2(APP.now.h) + ':' + pad2(APP.now.m);
+  closeModal();
+  go('admin/clients');
+  toast(wasOpened ? '虚拟账号密码已重置' : '虚拟账号密码已开通');
+}
+
+function cdClientOrders(c) {
+  const name = c ? c.name : '';
+  const id = c ? c.id : '';
+  return ORDERS.filter(o => o.client === name || (o.clientId && o.clientId === id))
+    .slice()
+    .sort((a, b) => String(b.paidAt || b.created || '').localeCompare(String(a.paidAt || a.created || '')) || String(b.id).localeCompare(String(a.id)));
+}
+function cdOrdersTab(c, orders) {
+  const projectCount = orders.filter(o => o.type !== 'retail').length;
+  const goodsCount = orders.filter(o => o.type === 'retail').length;
+  const totalReceived = orders.reduce((n, o) => n + orderReceivedAmount(o), 0);
+  const orderNoCell = o => `<div class="order-sub-id">${escapeHtml(o.id)}</div>${o.masterId && o.masterId !== o.id ? `<div class="micro muted">主订单 ${escapeHtml(o.masterId)}</div>` : ''}`;
+  const rows = orders.map(o => {
+    const refund = orderRefundAmount(o);
+    return `<tr>
+      <td><div class="order-time">${String(o.paidAt || o.created || '—').slice(0, 10)}</div><div class="micro muted">${String(o.created || '').slice(11, 16) || '—'}</div></td>
+      <td>${orderNoCell(o)}</td>
+      <td>${badge(orderTypeLabel(o.type), orderTypeTone(o.type))}</td>
+      <td><div class="order-item-name">${escapeHtml(o.item || '—')}</div><div class="micro muted">${escapeHtml(orderSubSpec(o))}${o.qty ? ' · ' + o.qty + ' 件' : ''}</div></td>
+      <td class="num">${fmtMoney(o.amount || 0)}</td>
+      <td class="num"><b style="color:var(--ink)">${fmtMoney(orderReceivedAmount(o))}</b>${refund > 0 ? `<div class="micro muted">退款 ${fmtMoney(refund)}</div>` : ''}</td>
+      <td>${badge(o.status || '—')}</td>
+      <td><button class="link-btn" data-action="order-detail" data-id="${escapeHtml(o.id)}">详情</button></td>
+    </tr>`;
+  }).join('');
+  return `<div class="cd-orders-summary">
+      <span>共 <b>${orders.length}</b> 笔订单</span>
+      <span>项目订单 <b>${projectCount}</b> 笔</span>
+      <span>商品订单 <b>${goodsCount}</b> 笔</span>
+      <span>实收合计 <b>${fmtMoney(totalReceived)}</b></span>
+      <span class="micro muted" style="margin-left:auto">按订单类型区分 · 项目订单含服务 / 团体 / 督导订单</span>
+    </div>
+    <div class="card"><div class="table-wrap"><table class="table compact cd-order-table">
+      <thead><tr><th>下单时间</th><th>订单号</th><th>订单类型</th><th>项目 / 商品</th><th style="text-align:right">金额</th><th style="text-align:right">实收</th><th>订单状态</th><th style="width:64px">操作</th></tr></thead>
+      <tbody>${orders.length ? rows : `<tr><td colspan="8">${emptyState('暂无订单', '该来访者暂无项目订单或商品订单。', 'clipboard', true)}</td></tr>`}</tbody>
+    </table></div></div>`;
+}
+
 function renderClientDetailPage() {
   const c = CLIENTS.find(x => x.id === uiState.clientDetailId);
   if (!c) { uiState.clientDetailId = null; return renderClientsPage(); }
@@ -16721,6 +16980,7 @@ function renderClientDetailPage() {
   const assets = cdAssets(c);
   const sessions = cdSessions(c);
   const purchases = cdPurchaseRecords(c);
+  const orders = cdClientOrders(c);
   const projectGroups = cdProjectGroups(c);
   let activeProject = projectGroups.find(g => g.project === uiState.clientProjectTab) || projectGroups[0] || null;
   if (activeProject) uiState.clientProjectTab = activeProject.project;
@@ -16730,16 +16990,20 @@ function renderClientDetailPage() {
   const familyText = c.familyRole === '主档案' ? (c.familyRelation || '本人') : c.familyRole === '子档案' ? (c.familyRelation || '成员') : '—';
   const info = [
     ['档案编号', c.archiveNo], ['小程序账号', c.phone || c.archiveNo + '（档案号）'],
-    ['手机号', c.phone || '未留手机号'], ['性别 / 年龄', c.gender + ' · ' + c.age + ' 岁'],
-    ['建档日期', String(c.createdAt || c.first).slice(0, 10)], ['创建类型', c.createType || '—'],
-    ['渠道来源', c.channel || '—'], ['家庭关系', c.familyRole ? c.familyRole + ' · ' + familyText : '—']
+    ['手机号', c.isVirtual ? '未留手机号（虚拟档案）' : (c.phone || '未留手机号')], ['性别 / 年龄', (c.gender || '未填写') + ' · ' + (c.age ? c.age + ' 岁' : '年龄未填')],
+    ...(c.isVirtual ? [['档案类型', '虚拟档案'], ['密码开通状态', virtualAccountCanLogin(c) ? '已开通' : '未开通']] : []),
+    ['身份证号', c.idCard || '—'], ['建档日期', String(c.createdAt || c.first).slice(0, 10)], ['创建类型', c.createType || '—'],
+    ['来源渠道', c.channel || c.source || '—'], ['归属咨询师', c.counselor || '待分配'],
+    ...(c.enterpriseName ? [['企业名称', c.enterpriseName]] : []),
+    ['家庭关系', c.familyRole ? c.familyRole + ' · ' + familyText : '—']
   ];
-  const tabs = [['basic','基本信息'],['assets','资产信息'],['consult','咨询信息'],['groups','团体信息'],['logs','操作日志']];
+  const tabs = [['basic','基本信息'],['assets','资产信息'],['consult','咨询信息'],['groups','团体信息'],['orders','订单信息'],['logs','操作日志']];
   let tab = uiState.clientDetailTab || 'basic';
   if (!tabs.some(t => t[0] === tab)) tab = 'basic';
   const body = tab === 'assets' ? cdAssetsTab(c, assets, purchases)
     : tab === 'consult' ? cdConsultTab(c, projectGroups, activeProject, canView, sessions)
     : tab === 'groups' ? cdGroupsTab(c, groups)
+    : tab === 'orders' ? cdOrdersTab(c, orders)
     : tab === 'logs' ? cdLogsTab(c)
     : cdBasicTab(c, info, famMembers, mainArchive);
   return `<div class="page page-enter client-detail-page">
@@ -16747,12 +17011,16 @@ function renderClientDetailPage() {
     <div class="client-detail-hero">
       ${avatar(c.name, { size:'xl', tone:clientTone(c.name) })}
       <div class="cdh-main">
-        <div class="cdh-name">${escapeHtml(c.name)} ${c.familyRole === '主档案' ? '<span class="badge green">主档案</span>' : c.familyRole === '子档案' ? '<span class="badge blue">子档案</span>' : ''}</div>
+        <div class="cdh-name">${escapeHtml(c.name)} ${c.isVirtual ? '<span class="badge violet">虚拟</span>' : ''} ${c.familyRole === '主档案' ? '<span class="badge green">主档案</span>' : c.familyRole === '子档案' ? '<span class="badge blue">子档案</span>' : ''}</div>
         <div class="cdh-sub">${c.archiveNo} · 建档于 ${String(c.createdAt || c.first).slice(0, 10)} · 累计 ${c.sessions} 次咨询</div>
         <div class="tag-list mt-8">${c.tags.map(t => tag(t, 'green')).join('')}</div>
-        ${!c.phone ? `<div class="stat-note" style="margin-top:8px">${icon('info', 11)} 未成年档案使用档案号登录小程序：<b>${c.archiveNo}</b></div>` : ''}
+        ${!c.phone && !c.isVirtual ? `<div class="stat-note" style="margin-top:8px">${icon('info', 11)} 未成年档案使用档案号登录小程序：<b>${c.archiveNo}</b></div>` : ''}
       </div>
-      <div class="cdh-actions"><button class="btn btn-primary" data-action="client-create-appointment" data-id="${c.id}">${icon('plus', 14)} 创建预约</button></div>
+      <div class="cdh-actions">
+        ${c.isVirtual ? `<span class="badge ${virtualAccountCanLogin(c) ? 'green' : 'amber'}">密码${virtualAccountCanLogin(c) ? '已开通' : '未开通'}</span>` : ''}
+        ${c.isVirtual ? `<button class="btn" data-action="client-reset-password" data-id="${c.id}">${icon('lock', 14)} 重置密码</button>` : ''}
+        <button class="btn btn-primary" data-action="client-create-appointment" data-id="${c.id}">${icon('plus', 14)} 创建预约</button>
+      </div>
     </div>
     <div class="ap-biz-bar cd-detail-tabs">
       ${tabs.map(([k, l]) => `<div class="ap-biz-tab ${tab === k ? 'active' : ''}" data-action="client-detail-tab" data-tab="${k}">${l}</div>`).join('')}
@@ -19354,59 +19622,281 @@ function ftListHTML(limit) {
 /* ============================================================
    概览
    ============================================================ */
+const CLIENT_REGISTER_QR = 'data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4KPHN2ZyB3aWR0aD0iMjYwIiBoZWlnaHQ9IjI2MCIgdmVyc2lvbj0iMS4xIiB2aWV3Qm94PSIwIDAgMzEuMiAzMS4yIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0yLjQsMi40SDMuMlYzLjJIMi40ek0zLjIsMi40SDRWMy4ySDMuMnpNNCwyLjRINC44VjMuMkg0ek00LjgsMi40SDUuNlYzLjJINC44ek01LjYsMi40SDYuNFYzLjJINS42ek02LjQsMi40SDcuMlYzLjJINi40ek03LjIsMi40SDhWMy4ySDcuMnpNOS42LDIuNEgxMC40VjMuMkg5LjZ6TTEwLjQsMi40SDExLjJWMy4ySDEwLjR6TTExLjIsMi40SDEyVjMuMkgxMS4yek0xMi44LDIuNEgxMy42VjMuMkgxMi44ek0xNS4yLDIuNEgxNlYzLjJIMTUuMnpNMTcuNiwyLjRIMTguNFYzLjJIMTcuNnpNMTguNCwyLjRIMTkuMlYzLjJIMTguNHpNMjAsMi40SDIwLjhWMy4ySDIwek0yMC44LDIuNEgyMS42VjMuMkgyMC44ek0yMS42LDIuNEgyMi40VjMuMkgyMS42ek0yMy4yLDIuNEgyNFYzLjJIMjMuMnpNMjQsMi40SDI0LjhWMy4ySDI0ek0yNC44LDIuNEgyNS42VjMuMkgyNC44ek0yNS42LDIuNEgyNi40VjMuMkgyNS42ek0yNi40LDIuNEgyNy4yVjMuMkgyNi40ek0yNy4yLDIuNEgyOFYzLjJIMjcuMnpNMjgsMi40SDI4LjhWMy4ySDI4ek0yLjQsMy4ySDMuMlY0SDIuNHpNNy4yLDMuMkg4VjRINy4yek05LjYsMy4ySDEwLjRWNEg5LjZ6TTEwLjQsMy4ySDExLjJWNEgxMC40ek0xMS4yLDMuMkgxMlY0SDExLjJ6TTEyLDMuMkgxMi44VjRIMTJ6TTEzLjYsMy4ySDE0LjRWNEgxMy42ek0xNC40LDMuMkgxNS4yVjRIMTQuNHpNMTUuMiwzLjJIMTZWNEgxNS4yek0xNiwzLjJIMTYuOFY0SDE2ek0xNi44LDMuMkgxNy42VjRIMTYuOHpNMjAsMy4ySDIwLjhWNEgyMHpNMjMuMiwzLjJIMjRWNEgyMy4yek0yOCwzLjJIMjguOFY0SDI4ek0yLjQsNEgzLjJWNC44SDIuNHpNNCw0SDQuOFY0LjhINHpNNC44LDRINS42VjQuOEg0Ljh6TTUuNiw0SDYuNFY0LjhINS42ek03LjIsNEg4VjQuOEg3LjJ6TTguOCw0SDkuNlY0LjhIOC44ek05LjYsNEgxMC40VjQuOEg5LjZ6TTEyLDRIMTIuOFY0LjhIMTJ6TTEzLjYsNEgxNC40VjQuOEgxMy42ek0xNC40LDRIMTUuMlY0LjhIMTQuNHpNMTYuOCw0SDE3LjZWNC44SDE2Ljh6TTE5LjIsNEgyMFY0LjhIMTkuMnpNMjAsNEgyMC44VjQuOEgyMHpNMjMuMiw0SDI0VjQuOEgyMy4yek0yNC44LDRIMjUuNlY0LjhIMjQuOHpNMjUuNiw0SDI2LjRWNC44SDI1LjZ6TTI2LjQsNEgyNy4yVjQuOEgyNi40ek0yOCw0SDI4LjhWNC44SDI4ek0yLjQsNC44SDMuMlY1LjZIMi40ek00LDQuOEg0LjhWNS42SDR6TTQuOCw0LjhINS42VjUuNkg0Ljh6TTUuNiw0LjhINi40VjUuNkg1LjZ6TTcuMiw0LjhIOFY1LjZINy4yek04LjgsNC44SDkuNlY1LjZIOC44ek05LjYsNC44SDEwLjRWNS42SDkuNnpNMTAuNCw0LjhIMTEuMlY1LjZIMTAuNHpNMTEuMiw0LjhIMTJWNS42SDExLjJ6TTEyLjgsNC44SDEzLjZWNS42SDEyLjh6TTE1LjIsNC44SDE2VjUuNkgxNS4yek0xNiw0LjhIMTYuOFY1LjZIMTZ6TTE3LjYsNC44SDE4LjRWNS42SDE3LjZ6TTE4LjQsNC44SDE5LjJWNS42SDE4LjR6TTIxLjYsNC44SDIyLjRWNS42SDIxLjZ6TTIzLjIsNC44SDI0VjUuNkgyMy4yek0yNC44LDQuOEgyNS42VjUuNkgyNC44ek0yNS42LDQuOEgyNi40VjUuNkgyNS42ek0yNi40LDQuOEgyNy4yVjUuNkgyNi40ek0yOCw0LjhIMjguOFY1LjZIMjh6TTIuNCw1LjZIMy4yVjYuNEgyLjR6TTQsNS42SDQuOFY2LjRINHpNNC44LDUuNkg1LjZWNi40SDQuOHpNNS42LDUuNkg2LjRWNi40SDUuNnpNNy4yLDUuNkg4VjYuNEg3LjJ6TTguOCw1LjZIOS42VjYuNEg4Ljh6TTExLjIsNS42SDEyVjYuNEgxMS4yek0xMi44LDUuNkgxMy42VjYuNEgxMi44ek0xMy42LDUuNkgxNC40VjYuNEgxMy42ek0xNi44LDUuNkgxNy42VjYuNEgxNi44ek0xOC40LDUuNkgxOS4yVjYuNEgxOC40ek0xOS4yLDUuNkgyMFY2LjRIMTkuMnpNMjAsNS42SDIwLjhWNi40SDIwek0yMC44LDUuNkgyMS42VjYuNEgyMC44ek0yMS42LDUuNkgyMi40VjYuNEgyMS42ek0yMy4yLDUuNkgyNFY2LjRIMjMuMnpNMjQuOCw1LjZIMjUuNlY2LjRIMjQuOHpNMjUuNiw1LjZIMjYuNFY2LjRIMjUuNnpNMjYuNCw1LjZIMjcuMlY2LjRIMjYuNHpNMjgsNS42SDI4LjhWNi40SDI4ek0yLjQsNi40SDMuMlY3LjJIMi40ek03LjIsNi40SDhWNy4ySDcuMnpNOC44LDYuNEg5LjZWNy4ySDguOHpNMTIsNi40SDEyLjhWNy4ySDEyek0xMi44LDYuNEgxMy42VjcuMkgxMi44ek0xMy42LDYuNEgxNC40VjcuMkgxMy42ek0xNC40LDYuNEgxNS4yVjcuMkgxNC40ek0xOS4yLDYuNEgyMFY3LjJIMTkuMnpNMjMuMiw2LjRIMjRWNy4ySDIzLjJ6TTI4LDYuNEgyOC44VjcuMkgyOHpNMi40LDcuMkgzLjJWOEgyLjR6TTMuMiw3LjJINFY4SDMuMnpNNCw3LjJINC44VjhINHpNNC44LDcuMkg1LjZWOEg0Ljh6TTUuNiw3LjJINi40VjhINS42ek02LjQsNy4ySDcuMlY4SDYuNHpNNy4yLDcuMkg4VjhINy4yek04LjgsNy4ySDkuNlY4SDguOHpNMTAuNCw3LjJIMTEuMlY4SDEwLjR6TTEyLDcuMkgxMi44VjhIMTJ6TTEzLjYsNy4ySDE0LjRWOEgxMy42ek0xNS4yLDcuMkgxNlY4SDE1LjJ6TTE2LjgsNy4ySDE3LjZWOEgxNi44ek0xOC40LDcuMkgxOS4yVjhIMTguNHpNMjAsNy4ySDIwLjhWOEgyMHpNMjEuNiw3LjJIMjIuNFY4SDIxLjZ6TTIzLjIsNy4ySDI0VjhIMjMuMnpNMjQsNy4ySDI0LjhWOEgyNHpNMjQuOCw3LjJIMjUuNlY4SDI0Ljh6TTI1LjYsNy4ySDI2LjRWOEgyNS42ek0yNi40LDcuMkgyNy4yVjhIMjYuNHpNMjcuMiw3LjJIMjhWOEgyNy4yek0yOCw3LjJIMjguOFY4SDI4ek04LjgsOEg5LjZWOC44SDguOHpNMTEuMiw4SDEyVjguOEgxMS4yek0xOC40LDhIMTkuMlY4LjhIMTguNHpNMTkuMiw4SDIwVjguOEgxOS4yek0yMCw4SDIwLjhWOC44SDIwek0yMC44LDhIMjEuNlY4LjhIMjAuOHpNMi40LDguOEgzLjJWOS42SDIuNHpNNCw4LjhINC44VjkuNkg0ek00LjgsOC44SDUuNlY5LjZINC44ek01LjYsOC44SDYuNFY5LjZINS42ek02LjQsOC44SDcuMlY5LjZINi40ek03LjIsOC44SDhWOS42SDcuMnpNOS42LDguOEgxMC40VjkuNkg5LjZ6TTEwLjQsOC44SDExLjJWOS42SDEwLjR6TTExLjIsOC44SDEyVjkuNkgxMS4yek0xMiw4LjhIMTIuOFY5LjZIMTJ6TTEyLjgsOC44SDEzLjZWOS42SDEyLjh6TTEzLjYsOC44SDE0LjRWOS42SDEzLjZ6TTE0LjQsOC44SDE1LjJWOS42SDE0LjR6TTE2LDguOEgxNi44VjkuNkgxNnpNMjAuOCw4LjhIMjEuNlY5LjZIMjAuOHpNMjEuNiw4LjhIMjIuNFY5LjZIMjEuNnpNMjMuMiw4LjhIMjRWOS42SDIzLjJ6TTI0LDguOEgyNC44VjkuNkgyNHpNMjQuOCw4LjhIMjUuNlY5LjZIMjQuOHpNMjUuNiw4LjhIMjYuNFY5LjZIMjUuNnpNMjYuNCw4LjhIMjcuMlY5LjZIMjYuNHpNMy4yLDkuNkg0VjEwLjRIMy4yek00LDkuNkg0LjhWMTAuNEg0ek01LjYsOS42SDYuNFYxMC40SDUuNnpNNi40LDkuNkg3LjJWMTAuNEg2LjR6TTgsOS42SDguOFYxMC40SDh6TTguOCw5LjZIOS42VjEwLjRIOC44ek05LjYsOS42SDEwLjRWMTAuNEg5LjZ6TTExLjIsOS42SDEyVjEwLjRIMTEuMnpNMTUuMiw5LjZIMTZWMTAuNEgxNS4yek0xNi44LDkuNkgxNy42VjEwLjRIMTYuOHpNMTcuNiw5LjZIMTguNFYxMC40SDE3LjZ6TTE4LjQsOS42SDE5LjJWMTAuNEgxOC40ek0yMCw5LjZIMjAuOFYxMC40SDIwek0yMC44LDkuNkgyMS42VjEwLjRIMjAuOHpNMjMuMiw5LjZIMjRWMTAuNEgyMy4yek0yNCw5LjZIMjQuOFYxMC40SDI0ek0yNS42LDkuNkgyNi40VjEwLjRIMjUuNnpNMjYuNCw5LjZIMjcuMlYxMC40SDI2LjR6TTI4LDkuNkgyOC44VjEwLjRIMjh6TTQsMTAuNEg0LjhWMTEuMkg0ek01LjYsMTAuNEg2LjRWMTEuMkg1LjZ6TTYuNCwxMC40SDcuMlYxMS4ySDYuNHpNNy4yLDEwLjRIOFYxMS4ySDcuMnpNOCwxMC40SDguOFYxMS4ySDh6TTkuNiwxMC40SDEwLjRWMTEuMkg5LjZ6TTExLjIsMTAuNEgxMlYxMS4ySDExLjJ6TTEyLDEwLjRIMTIuOFYxMS4ySDEyek0xNC40LDEwLjRIMTUuMlYxMS4ySDE0LjR6TTE1LjIsMTAuNEgxNlYxMS4ySDE1LjJ6TTIwLDEwLjRIMjAuOFYxMS4ySDIwek0yMS42LDEwLjRIMjIuNFYxMS4ySDIxLjZ6TTIyLjQsMTAuNEgyMy4yVjExLjJIMjIuNHpNMjQuOCwxMC40SDI1LjZWMTEuMkgyNC44ek0yNi40LDEwLjRIMjcuMlYxMS4ySDI2LjR6TTMuMiwxMS4ySDRWMTJIMy4yek00LDExLjJINC44VjEySDR6TTQuOCwxMS4ySDUuNlYxMkg0Ljh6TTUuNiwxMS4ySDYuNFYxMkg1LjZ6TTYuNCwxMS4ySDcuMlYxMkg2LjR6TTguOCwxMS4ySDkuNlYxMkg4Ljh6TTkuNiwxMS4ySDEwLjRWMTJIOS42ek0xMC40LDExLjJIMTEuMlYxMkgxMC40ek0xMS4yLDExLjJIMTJWMTJIMTEuMnpNMTIsMTEuMkgxMi44VjEySDEyek0xMy42LDExLjJIMTQuNFYxMkgxMy42ek0xNC40LDExLjJIMTUuMlYxMkgxNC40ek0xOC40LDExLjJIMTkuMlYxMkgxOC40ek0xOS4yLDExLjJIMjBWMTJIMTkuMnpNMjAsMTEuMkgyMC44VjEySDIwek0yMS42LDExLjJIMjIuNFYxMkgyMS42ek0yNC44LDExLjJIMjUuNlYxMkgyNC44ek0yNS42LDExLjJIMjYuNFYxMkgyNS42ek0yNi40LDExLjJIMjcuMlYxMkgyNi40ek0yNy4yLDExLjJIMjhWMTJIMjcuMnpNMi40LDEySDMuMlYxMi44SDIuNHpNNCwxMkg0LjhWMTIuOEg0ek00LjgsMTJINS42VjEyLjhINC44ek01LjYsMTJINi40VjEyLjhINS42ek03LjIsMTJIOFYxMi44SDcuMnpNOCwxMkg4LjhWMTIuOEg4ek0xNC40LDEySDE1LjJWMTIuOEgxNC40ek0xNS4yLDEySDE2VjEyLjhIMTUuMnpNMTYsMTJIMTYuOFYxMi44SDE2ek0xOC40LDEySDE5LjJWMTIuOEgxOC40ek0yMCwxMkgyMC44VjEyLjhIMjB6TTIwLjgsMTJIMjEuNlYxMi44SDIwLjh6TTIxLjYsMTJIMjIuNFYxMi44SDIxLjZ6TTI0LDEySDI0LjhWMTIuOEgyNHpNMjQuOCwxMkgyNS42VjEyLjhIMjQuOHpNMjUuNiwxMkgyNi40VjEyLjhIMjUuNnpNMjcuMiwxMkgyOFYxMi44SDI3LjJ6TTIuNCwxMi44SDMuMlYxMy42SDIuNHpNNCwxMi44SDQuOFYxMy42SDR6TTQuOCwxMi44SDUuNlYxMy42SDQuOHpNNi40LDEyLjhINy4yVjEzLjZINi40ek04LjgsMTIuOEg5LjZWMTMuNkg4Ljh6TTEwLjQsMTIuOEgxMS4yVjEzLjZIMTAuNHpNMTEuMiwxMi44SDEyVjEzLjZIMTEuMnpNMTIsMTIuOEgxMi44VjEzLjZIMTJ6TTE1LjIsMTIuOEgxNlYxMy42SDE1LjJ6TTE2LjgsMTIuOEgxNy42VjEzLjZIMTYuOHpNMTcuNiwxMi44SDE4LjRWMTMuNkgxNy42ek0xOC40LDEyLjhIMTkuMlYxMy42SDE4LjR6TTE5LjIsMTIuOEgyMFYxMy42SDE5LjJ6TTIwLjgsMTIuOEgyMS42VjEzLjZIMjAuOHpNMjMuMiwxMi44SDI0VjEzLjZIMjMuMnpNMjUuNiwxMi44SDI2LjRWMTMuNkgyNS42ek0yNy4yLDEyLjhIMjhWMTMuNkgyNy4yek0yOCwxMi44SDI4LjhWMTMuNkgyOHpNMy4yLDEzLjZINFYxNC40SDMuMnpNNCwxMy42SDQuOFYxNC40SDR6TTQuOCwxMy42SDUuNlYxNC40SDQuOHpNNS42LDEzLjZINi40VjE0LjRINS42ek03LjIsMTMuNkg4VjE0LjRINy4yek04LDEzLjZIOC44VjE0LjRIOHpNOC44LDEzLjZIOS42VjE0LjRIOC44ek0xMS4yLDEzLjZIMTJWMTQuNEgxMS4yek0xMiwxMy42SDEyLjhWMTQuNEgxMnpNMTMuNiwxMy42SDE0LjRWMTQuNEgxMy42ek0xNC40LDEzLjZIMTUuMlYxNC40SDE0LjR6TTE1LjIsMTMuNkgxNlYxNC40SDE1LjJ6TTE2LDEzLjZIMTYuOFYxNC40SDE2ek0xNi44LDEzLjZIMTcuNlYxNC40SDE2Ljh6TTE5LjIsMTMuNkgyMFYxNC40SDE5LjJ6TTIyLjQsMTMuNkgyMy4yVjE0LjRIMjIuNHpNMjMuMiwxMy42SDI0VjE0LjRIMjMuMnpNMjUuNiwxMy42SDI2LjRWMTQuNEgyNS42ek0yNi40LDEzLjZIMjcuMlYxNC40SDI2LjR6TTI3LjIsMTMuNkgyOFYxNC40SDI3LjJ6TTIuNCwxNC40SDMuMlYxNS4ySDIuNHpNNCwxNC40SDQuOFYxNS4ySDR6TTQuOCwxNC40SDUuNlYxNS4ySDQuOHpNMTAuNCwxNC40SDExLjJWMTUuMkgxMC40ek0xMS4yLDE0LjRIMTJWMTUuMkgxMS4yek0xMy42LDE0LjRIMTQuNFYxNS4ySDEzLjZ6TTE0LjQsMTQuNEgxNS4yVjE1LjJIMTQuNHpNMTUuMiwxNC40SDE2VjE1LjJIMTUuMnpNMTYuOCwxNC40SDE3LjZWMTUuMkgxNi44ek0xNy42LDE0LjRIMTguNFYxNS4ySDE3LjZ6TTE4LjQsMTQuNEgxOS4yVjE1LjJIMTguNHpNMTkuMiwxNC40SDIwVjE1LjJIMTkuMnpNMjAsMTQuNEgyMC44VjE1LjJIMjB6TTIyLjQsMTQuNEgyMy4yVjE1LjJIMjIuNHpNMjMuMiwxNC40SDI0VjE1LjJIMjMuMnpNMjUuNiwxNC40SDI2LjRWMTUuMkgyNS42ek0yNi40LDE0LjRIMjcuMlYxNS4ySDI2LjR6TTQuOCwxNS4ySDUuNlYxNkg0Ljh6TTUuNiwxNS4ySDYuNFYxNkg1LjZ6TTYuNCwxNS4ySDcuMlYxNkg2LjR6TTcuMiwxNS4ySDhWMTZINy4yek04LDE1LjJIOC44VjE2SDh6TTkuNiwxNS4ySDEwLjRWMTZIOS42ek0xMC40LDE1LjJIMTEuMlYxNkgxMC40ek0xMS4yLDE1LjJIMTJWMTZIMTEuMnpNMTIsMTUuMkgxMi44VjE2SDEyek0xMy42LDE1LjJIMTQuNFYxNkgxMy42ek0xNC40LDE1LjJIMTUuMlYxNkgxNC40ek0xNS4yLDE1LjJIMTZWMTZIMTUuMnpNMTYsMTUuMkgxNi44VjE2SDE2ek0xNi44LDE1LjJIMTcuNlYxNkgxNi44ek0xNy42LDE1LjJIMTguNFYxNkgxNy42ek0xOC40LDE1LjJIMTkuMlYxNkgxOC40ek0yMC44LDE1LjJIMjEuNlYxNkgyMC44ek0yMS42LDE1LjJIMjIuNFYxNkgyMS42ek0yMi40LDE1LjJIMjMuMlYxNkgyMi40ek0yNCwxNS4ySDI0LjhWMTZIMjR6TTI0LjgsMTUuMkgyNS42VjE2SDI0Ljh6TTI4LDE1LjJIMjguOFYxNkgyOHpNMi40LDE2SDMuMlYxNi44SDIuNHpNNCwxNkg0LjhWMTYuOEg0ek00LjgsMTZINS42VjE2LjhINC44ek01LjYsMTZINi40VjE2LjhINS42ek02LjQsMTZINy4yVjE2LjhINi40ek04LDE2SDguOFYxNi44SDh6TTkuNiwxNkgxMC40VjE2LjhIOS42ek0xMy42LDE2SDE0LjRWMTYuOEgxMy42ek0xNS4yLDE2SDE2VjE2LjhIMTUuMnpNMTYuOCwxNkgxNy42VjE2LjhIMTYuOHpNMTcuNiwxNkgxOC40VjE2LjhIMTcuNnpNMTguNCwxNkgxOS4yVjE2LjhIMTguNHpNMTkuMiwxNkgyMFYxNi44SDE5LjJ6TTIwLDE2SDIwLjhWMTYuOEgyMHpNMjAuOCwxNkgyMS42VjE2LjhIMjAuOHpNMjMuMiwxNkgyNFYxNi44SDIzLjJ6TTI0LDE2SDI0LjhWMTYuOEgyNHpNMjUuNiwxNkgyNi40VjE2LjhIMjUuNnpNMjYuNCwxNkgyNy4yVjE2LjhIMjYuNHpNMjgsMTZIMjguOFYxNi44SDI4ek0zLjIsMTYuOEg0VjE3LjZIMy4yek00LDE2LjhINC44VjE3LjZINHpNNC44LDE2LjhINS42VjE3LjZINC44ek03LjIsMTYuOEg4VjE3LjZINy4yek05LjYsMTYuOEgxMC40VjE3LjZIOS42ek0xMS4yLDE2LjhIMTJWMTcuNkgxMS4yek0xMi44LDE2LjhIMTMuNlYxNy42SDEyLjh6TTEzLjYsMTYuOEgxNC40VjE3LjZIMTMuNnpNMTQuNCwxNi44SDE1LjJWMTcuNkgxNC40ek0xNS4yLDE2LjhIMTZWMTcuNkgxNS4yek0xNiwxNi44SDE2LjhWMTcuNkgxNnpNMTguNCwxNi44SDE5LjJWMTcuNkgxOC40ek0yMi40LDE2LjhIMjMuMlYxNy42SDIyLjR6TTIzLjIsMTYuOEgyNFYxNy42SDIzLjJ6TTI0LDE2LjhIMjQuOFYxNy42SDI0ek0yNC44LDE2LjhIMjUuNlYxNy42SDI0Ljh6TTI2LjQsMTYuOEgyNy4yVjE3LjZIMjYuNHpNMjcuMiwxNi44SDI4VjE3LjZIMjcuMnpNMy4yLDE3LjZINFYxOC40SDMuMnpNNCwxNy42SDQuOFYxOC40SDR6TTQuOCwxNy42SDUuNlYxOC40SDQuOHpNOC44LDE3LjZIOS42VjE4LjRIOC44ek0xMS4yLDE3LjZIMTJWMTguNEgxMS4yek0xMiwxNy42SDEyLjhWMTguNEgxMnpNMTIuOCwxNy42SDEzLjZWMTguNEgxMi44ek0xNS4yLDE3LjZIMTZWMTguNEgxNS4yek0xOS4yLDE3LjZIMjBWMTguNEgxOS4yek0yMCwxNy42SDIwLjhWMTguNEgyMHpNMjEuNiwxNy42SDIyLjRWMTguNEgyMS42ek0yMi40LDE3LjZIMjMuMlYxOC40SDIyLjR6TTI0LDE3LjZIMjQuOFYxOC40SDI0ek0yNC44LDE3LjZIMjUuNlYxOC40SDI0Ljh6TTI1LjYsMTcuNkgyNi40VjE4LjRIMjUuNnpNMjYuNCwxNy42SDI3LjJWMTguNEgyNi40ek0yLjQsMTguNEgzLjJWMTkuMkgyLjR6TTMuMiwxOC40SDRWMTkuMkgzLjJ6TTQsMTguNEg0LjhWMTkuMkg0ek01LjYsMTguNEg2LjRWMTkuMkg1LjZ6TTYuNCwxOC40SDcuMlYxOS4ySDYuNHpNNy4yLDE4LjRIOFYxOS4ySDcuMnpNOCwxOC40SDguOFYxOS4ySDh6TTguOCwxOC40SDkuNlYxOS4ySDguOHpNMTEuMiwxOC40SDEyVjE5LjJIMTEuMnpNMTIsMTguNEgxMi44VjE5LjJIMTJ6TTE2LDE4LjRIMTYuOFYxOS4ySDE2ek0xNy42LDE4LjRIMTguNFYxOS4ySDE3LjZ6TTIwLDE4LjRIMjAuOFYxOS4ySDIwek0yMC44LDE4LjRIMjEuNlYxOS4ySDIwLjh6TTIxLjYsMTguNEgyMi40VjE5LjJIMjEuNnpNMjIuNCwxOC40SDIzLjJWMTkuMkgyMi40ek0yNC44LDE4LjRIMjUuNlYxOS4ySDI0Ljh6TTI1LjYsMTguNEgyNi40VjE5LjJIMjUuNnpNMjgsMTguNEgyOC44VjE5LjJIMjh6TTIuNCwxOS4ySDMuMlYyMEgyLjR6TTMuMiwxOS4ySDRWMjBIMy4yek00LDE5LjJINC44VjIwSDR6TTQuOCwxOS4ySDUuNlYyMEg0Ljh6TTUuNiwxOS4ySDYuNFYyMEg1LjZ6TTguOCwxOS4ySDkuNlYyMEg4Ljh6TTkuNiwxOS4ySDEwLjRWMjBIOS42ek0xMiwxOS4ySDEyLjhWMjBIMTJ6TTEyLjgsMTkuMkgxMy42VjIwSDEyLjh6TTEzLjYsMTkuMkgxNC40VjIwSDEzLjZ6TTE1LjIsMTkuMkgxNlYyMEgxNS4yek0xNiwxOS4ySDE2LjhWMjBIMTZ6TTE2LjgsMTkuMkgxNy42VjIwSDE2Ljh6TTE3LjYsMTkuMkgxOC40VjIwSDE3LjZ6TTE4LjQsMTkuMkgxOS4yVjIwSDE4LjR6TTE5LjIsMTkuMkgyMFYyMEgxOS4yek0yMC44LDE5LjJIMjEuNlYyMEgyMC44ek0yMy4yLDE5LjJIMjRWMjBIMjMuMnpNMjYuNCwxOS4ySDI3LjJWMjBIMjYuNHpNMjgsMTkuMkgyOC44VjIwSDI4ek0yLjQsMjBIMy4yVjIwLjhIMi40ek00LDIwSDQuOFYyMC44SDR6TTQuOCwyMEg1LjZWMjAuOEg0Ljh6TTYuNCwyMEg3LjJWMjAuOEg2LjR6TTcuMiwyMEg4VjIwLjhINy4yek0xMC40LDIwSDExLjJWMjAuOEgxMC40ek0xMiwyMEgxMi44VjIwLjhIMTJ6TTEyLjgsMjBIMTMuNlYyMC44SDEyLjh6TTEzLjYsMjBIMTQuNFYyMC44SDEzLjZ6TTE0LjQsMjBIMTUuMlYyMC44SDE0LjR6TTE2LDIwSDE2LjhWMjAuOEgxNnpNMTguNCwyMEgxOS4yVjIwLjhIMTguNHpNMTkuMiwyMEgyMFYyMC44SDE5LjJ6TTIyLjQsMjBIMjMuMlYyMC44SDIyLjR6TTI0LjgsMjBIMjUuNlYyMC44SDI0Ljh6TTI1LjYsMjBIMjYuNFYyMC44SDI1LjZ6TTI3LjIsMjBIMjhWMjAuOEgyNy4yek0yLjQsMjAuOEgzLjJWMjEuNkgyLjR6TTUuNiwyMC44SDYuNFYyMS42SDUuNnpNNi40LDIwLjhINy4yVjIxLjZINi40ek04LDIwLjhIOC44VjIxLjZIOHpNOC44LDIwLjhIOS42VjIxLjZIOC44ek0xMy42LDIwLjhIMTQuNFYyMS42SDEzLjZ6TTE0LjQsMjAuOEgxNS4yVjIxLjZIMTQuNHpNMTUuMiwyMC44SDE2VjIxLjZIMTUuMnpNMTYuOCwyMC44SDE3LjZWMjEuNkgxNi44ek0xOC40LDIwLjhIMTkuMlYyMS42SDE4LjR6TTE5LjIsMjAuOEgyMFYyMS42SDE5LjJ6TTI0LjgsMjAuOEgyNS42VjIxLjZIMjQuOHpNMjUuNiwyMC44SDI2LjRWMjEuNkgyNS42ek0yNi40LDIwLjhIMjcuMlYyMS42SDI2LjR6TTI4LDIwLjhIMjguOFYyMS42SDI4ek0yLjQsMjEuNkgzLjJWMjIuNEgyLjR6TTQsMjEuNkg0LjhWMjIuNEg0ek01LjYsMjEuNkg2LjRWMjIuNEg1LjZ6TTcuMiwyMS42SDhWMjIuNEg3LjJ6TTgsMjEuNkg4LjhWMjIuNEg4ek05LjYsMjEuNkgxMC40VjIyLjRIOS42ek0xMi44LDIxLjZIMTMuNlYyMi40SDEyLjh6TTE0LjQsMjEuNkgxNS4yVjIyLjRIMTQuNHpNMTYsMjEuNkgxNi44VjIyLjRIMTZ6TTIxLjYsMjEuNkgyMi40VjIyLjRIMjEuNnpNMjIuNCwyMS42SDIzLjJWMjIuNEgyMi40ek0yMy4yLDIxLjZIMjRWMjIuNEgyMy4yek0yNCwyMS42SDI0LjhWMjIuNEgyNHpNMjQuOCwyMS42SDI1LjZWMjIuNEgyNC44ek0yNy4yLDIxLjZIMjhWMjIuNEgyNy4yek0yOCwyMS42SDI4LjhWMjIuNEgyOHpNOC44LDIyLjRIOS42VjIzLjJIOC44ek0xMC40LDIyLjRIMTEuMlYyMy4ySDEwLjR6TTExLjIsMjIuNEgxMlYyMy4ySDExLjJ6TTEyLDIyLjRIMTIuOFYyMy4ySDEyek0xMi44LDIyLjRIMTMuNlYyMy4ySDEyLjh6TTEzLjYsMjIuNEgxNC40VjIzLjJIMTMuNnpNMTYsMjIuNEgxNi44VjIzLjJIMTZ6TTE2LjgsMjIuNEgxNy42VjIzLjJIMTYuOHpNMTcuNiwyMi40SDE4LjRWMjMuMkgxNy42ek0xOC40LDIyLjRIMTkuMlYyMy4ySDE4LjR6TTIxLjYsMjIuNEgyMi40VjIzLjJIMjEuNnpNMjQuOCwyMi40SDI1LjZWMjMuMkgyNC44ek0yNi40LDIyLjRIMjcuMlYyMy4ySDI2LjR6TTI4LDIyLjRIMjguOFYyMy4ySDI4ek0yLjQsMjMuMkgzLjJWMjRIMi40ek0zLjIsMjMuMkg0VjI0SDMuMnpNNCwyMy4ySDQuOFYyNEg0ek00LjgsMjMuMkg1LjZWMjRINC44ek01LjYsMjMuMkg2LjRWMjRINS42ek02LjQsMjMuMkg3LjJWMjRINi40ek03LjIsMjMuMkg4VjI0SDcuMnpNOS42LDIzLjJIMTAuNFYyNEg5LjZ6TTEwLjQsMjMuMkgxMS4yVjI0SDEwLjR6TTExLjIsMjMuMkgxMlYyNEgxMS4yek0xMy42LDIzLjJIMTQuNFYyNEgxMy42ek0xNC40LDIzLjJIMTUuMlYyNEgxNC40ek0xNS4yLDIzLjJIMTZWMjRIMTUuMnpNMTYuOCwyMy4ySDE3LjZWMjRIMTYuOHpNMTguNCwyMy4ySDE5LjJWMjRIMTguNHpNMTkuMiwyMy4ySDIwVjI0SDE5LjJ6TTIwLDIzLjJIMjAuOFYyNEgyMHpNMjAuOCwyMy4ySDIxLjZWMjRIMjAuOHpNMjEuNiwyMy4ySDIyLjRWMjRIMjEuNnpNMjMuMiwyMy4ySDI0VjI0SDIzLjJ6TTI0LjgsMjMuMkgyNS42VjI0SDI0Ljh6TTI2LjQsMjMuMkgyNy4yVjI0SDI2LjR6TTI3LjIsMjMuMkgyOFYyNEgyNy4yek0yLjQsMjRIMy4yVjI0LjhIMi40ek03LjIsMjRIOFYyNC44SDcuMnpNOC44LDI0SDkuNlYyNC44SDguOHpNOS42LDI0SDEwLjRWMjQuOEg5LjZ6TTExLjIsMjRIMTJWMjQuOEgxMS4yek0xMi44LDI0SDEzLjZWMjQuOEgxMi44ek0xMy42LDI0SDE0LjRWMjQuOEgxMy42ek0xNS4yLDI0SDE2VjI0LjhIMTUuMnpNMTcuNiwyNEgxOC40VjI0LjhIMTcuNnpNMTguNCwyNEgxOS4yVjI0LjhIMTguNHpNMTkuMiwyNEgyMFYyNC44SDE5LjJ6TTIwLjgsMjRIMjEuNlYyNC44SDIwLjh6TTIxLjYsMjRIMjIuNFYyNC44SDIxLjZ6TTI0LjgsMjRIMjUuNlYyNC44SDI0Ljh6TTI1LjYsMjRIMjYuNFYyNC44SDI1LjZ6TTI2LjQsMjRIMjcuMlYyNC44SDI2LjR6TTI3LjIsMjRIMjhWMjQuOEgyNy4yek0yOCwyNEgyOC44VjI0LjhIMjh6TTIuNCwyNC44SDMuMlYyNS42SDIuNHpNNCwyNC44SDQuOFYyNS42SDR6TTQuOCwyNC44SDUuNlYyNS42SDQuOHpNNS42LDI0LjhINi40VjI1LjZINS42ek03LjIsMjQuOEg4VjI1LjZINy4yek04LjgsMjQuOEg5LjZWMjUuNkg4Ljh6TTkuNiwyNC44SDEwLjRWMjUuNkg5LjZ6TTExLjIsMjQuOEgxMlYyNS42SDExLjJ6TTEyLjgsMjQuOEgxMy42VjI1LjZIMTIuOHpNMTUuMiwyNC44SDE2VjI1LjZIMTUuMnpNMTYsMjQuOEgxNi44VjI1LjZIMTZ6TTIwLDI0LjhIMjAuOFYyNS42SDIwek0yMS42LDI0LjhIMjIuNFYyNS42SDIxLjZ6TTIyLjQsMjQuOEgyMy4yVjI1LjZIMjIuNHpNMjMuMiwyNC44SDI0VjI1LjZIMjMuMnpNMjQsMjQuOEgyNC44VjI1LjZIMjR6TTI0LjgsMjQuOEgyNS42VjI1LjZIMjQuOHpNMjUuNiwyNC44SDI2LjRWMjUuNkgyNS42ek0yNy4yLDI0LjhIMjhWMjUuNkgyNy4yek0yLjQsMjUuNkgzLjJWMjYuNEgyLjR6TTQsMjUuNkg0LjhWMjYuNEg0ek00LjgsMjUuNkg1LjZWMjYuNEg0Ljh6TTUuNiwyNS42SDYuNFYyNi40SDUuNnpNNy4yLDI1LjZIOFYyNi40SDcuMnpNOC44LDI1LjZIOS42VjI2LjRIOC44ek05LjYsMjUuNkgxMC40VjI2LjRIOS42ek0xMS4yLDI1LjZIMTJWMjYuNEgxMS4yek0xMi44LDI1LjZIMTMuNlYyNi40SDEyLjh6TTE1LjIsMjUuNkgxNlYyNi40SDE1LjJ6TTE2LDI1LjZIMTYuOFYyNi40SDE2ek0xNy42LDI1LjZIMTguNFYyNi40SDE3LjZ6TTE4LjQsMjUuNkgxOS4yVjI2LjRIMTguNHpNMjAuOCwyNS42SDIxLjZWMjYuNEgyMC44ek0yMS42LDI1LjZIMjIuNFYyNi40SDIxLjZ6TTIyLjQsMjUuNkgyMy4yVjI2LjRIMjIuNHpNMjQuOCwyNS42SDI1LjZWMjYuNEgyNC44ek0yNS42LDI1LjZIMjYuNFYyNi40SDI1LjZ6TTI3LjIsMjUuNkgyOFYyNi40SDI3LjJ6TTI4LDI1LjZIMjguOFYyNi40SDI4ek0yLjQsMjYuNEgzLjJWMjcuMkgyLjR6TTQsMjYuNEg0LjhWMjcuMkg0ek00LjgsMjYuNEg1LjZWMjcuMkg0Ljh6TTUuNiwyNi40SDYuNFYyNy4ySDUuNnpNNy4yLDI2LjRIOFYyNy4ySDcuMnpNOC44LDI2LjRIOS42VjI3LjJIOC44ek0xMC40LDI2LjRIMTEuMlYyNy4ySDEwLjR6TTEyLDI2LjRIMTIuOFYyNy4ySDEyek0xMy42LDI2LjRIMTQuNFYyNy4ySDEzLjZ6TTE0LjQsMjYuNEgxNS4yVjI3LjJIMTQuNHpNMTUuMiwyNi40SDE2VjI3LjJIMTUuMnpNMTYuOCwyNi40SDE3LjZWMjcuMkgxNi44ek0xOC40LDI2LjRIMTkuMlYyNy4ySDE4LjR6TTIwLDI2LjRIMjAuOFYyNy4ySDIwek0yMS42LDI2LjRIMjIuNFYyNy4ySDIxLjZ6TTIzLjIsMjYuNEgyNFYyNy4ySDIzLjJ6TTI0LDI2LjRIMjQuOFYyNy4ySDI0ek0yNi40LDI2LjRIMjcuMlYyNy4ySDI2LjR6TTIuNCwyNy4ySDMuMlYyOEgyLjR6TTcuMiwyNy4ySDhWMjhINy4yek0xMiwyNy4ySDEyLjhWMjhIMTJ6TTEzLjYsMjcuMkgxNC40VjI4SDEzLjZ6TTE5LjIsMjcuMkgyMFYyOEgxOS4yek0yMi40LDI3LjJIMjMuMlYyOEgyMi40ek0yNC44LDI3LjJIMjUuNlYyOEgyNC44ek0yNS42LDI3LjJIMjYuNFYyOEgyNS42ek0yNi40LDI3LjJIMjcuMlYyOEgyNi40ek0yLjQsMjhIMy4yVjI4LjhIMi40ek0zLjIsMjhINFYyOC44SDMuMnpNNCwyOEg0LjhWMjguOEg0ek00LjgsMjhINS42VjI4LjhINC44ek01LjYsMjhINi40VjI4LjhINS42ek02LjQsMjhINy4yVjI4LjhINi40ek03LjIsMjhIOFYyOC44SDcuMnpNOC44LDI4SDkuNlYyOC44SDguOHpNMTMuNiwyOEgxNC40VjI4LjhIMTMuNnpNMTQuNCwyOEgxNS4yVjI4LjhIMTQuNHpNMTYsMjhIMTYuOFYyOC44SDE2ek0xNy42LDI4SDE4LjRWMjguOEgxNy42ek0yMCwyOEgyMC44VjI4LjhIMjB6TTIwLjgsMjhIMjEuNlYyOC44SDIwLjh6TTIxLjYsMjhIMjIuNFYyOC44SDIxLjZ6TTI0LDI4SDI0LjhWMjguOEgyNHpNMjcuMiwyOEgyOFYyOC44SDI3LjJ6IiBmaWxsPSIjMUYzRDJCIiBmaWxsLW9wYWNpdHk9IjEiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSJub25lIiAvPjwvc3ZnPg==';
+const CLIENT_REGISTER_QUEUE_KEY = 'qinghe_client_register_queue_v1';
+
+function clientRegisterH5PreviewUrl() {
+  const base = (location.href || '').split('#')[0].split('?')[0];
+  return base + '?clientRegister=1';
+}
+
+function openClientRegistrationQR() {
+  const liveUrl = 'https://daihe110.github.io/qinghe-cloud-demo/?clientRegister=1';
+  const previewUrl = clientRegisterH5PreviewUrl();
+  openModal({
+    title:'来访登记',
+    sub:'来访者使用微信扫码，打开 H5 登记表单自助建档；提交后自动生成档案号。',
+    size:'narrow',
+    body:`<div style="text-align:center">
+      <div style="font-size:12px;font-weight:600;color:var(--ink)">微信扫码 · 自助建档</div>
+      <div class="micro muted" style="margin-top:3px">填写基本信息 → 提交 → 自动生成档案号</div>
+      <div style="width:214px;height:214px;margin:14px auto 8px;padding:9px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 8px 24px rgba(31,61,43,.10)"><img src="${CLIENT_REGISTER_QR}" alt="来访登记二维码" style="width:100%;height:100%;display:block"></div>
+      <div class="row" style="justify-content:center;gap:6px;flex-wrap:wrap"><span class="badge green">① 微信扫码</span><span class="badge green">② 填写 H5 表单</span><span class="badge green">③ 生成档案号</span></div>
+      <div class="stat-note" style="text-align:left;margin-top:12px">${icon('info', 12)} H5 按正常建档字段展示，不提供虚拟建档；来源渠道系统自动记录为「小程序自助」，不回显在 H5 表单。建档成功后可在管理后台档案详情查看来源渠道。</div>
+    </div>
+    <div class="field" style="margin-top:12px"><label>登记链接</label><input class="input" id="clientRegisterLink" readonly value="${escapeHtml(liveUrl)}"></div>
+    <div class="row" style="gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap"><button class="btn btn-sm" data-action="client-register-copy" data-url="${escapeHtml(liveUrl)}">${icon('clipboard', 13)} 复制链接</button><a class="btn btn-sm btn-primary" href="${escapeHtml(previewUrl)}" target="_blank" rel="noopener">${icon('external-link', 13)} 打开 H5 登记页</a></div>`,
+    footer:`<button class="btn" data-action="close-modal">关闭</button>`
+  });
+}
+
+function readClientRegisterQueue() {
+  try { return JSON.parse(localStorage.getItem(CLIENT_REGISTER_QUEUE_KEY) || '[]') || []; } catch (e) { return []; }
+}
+function queueClientRegistration(client) {
+  try {
+    const q = readClientRegisterQueue(); q.push(client);
+    localStorage.setItem(CLIENT_REGISTER_QUEUE_KEY, JSON.stringify(q));
+  } catch (e) {}
+}
+function syncClientRegisterQueue(silent) {
+  const q = readClientRegisterQueue();
+  if (!q.length) return 0;
+  const added = [];
+  q.forEach(c => {
+    if (!c || !c.id) return;
+    if (CLIENTS.some(x => x.id === c.id || (x.archiveNo && c.archiveNo && x.archiveNo === c.archiveNo))) return;
+    CLIENTS.push(c); added.push(c);
+  });
+  try { localStorage.removeItem(CLIENT_REGISTER_QUEUE_KEY); } catch (e) {}
+  if (added.length && !silent) {
+    toast('收到新的来访登记：' + added[added.length - 1].name);
+    if (getRoute() === 'admin/clients' && !uiState.clientDetailId && !modalOpen) go('admin/clients');
+  }
+  return added.length;
+}
+window.addEventListener('storage', function (e) { if (e.key === CLIENT_REGISTER_QUEUE_KEY) syncClientRegisterQueue(false); });
+window.addEventListener('focus', function () { if (String(getRoute() || '').startsWith('admin')) syncClientRegisterQueue(false); });
+
+function clientRegisterH5Styles() {
+  return `<style>
+    #clientRegisterRoot{display:none;position:relative;z-index:5;min-height:100vh;background:#F6F3EC}
+    .h5reg-page{min-height:100vh;background:#F6F3EC;color:#21392C;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+    .h5reg-top{background:linear-gradient(135deg,#0D3827 0%,#18553D 60%,#2A7253 100%);color:#F5F1E2;padding:22px 0 44px}
+    .h5reg-wrap{max-width:520px;margin:0 auto;padding:0 18px;box-sizing:border-box}
+    .h5reg-brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .h5reg-brand-main{display:flex;align-items:center;gap:9px}
+    .h5reg-logo{width:34px;height:34px;border-radius:11px;background:#F5F1E2;color:#17523A;display:grid;place-items:center;font-family:Georgia,serif;font-size:18px;font-weight:700}
+    .h5reg-brand b{display:block;font-size:13px;letter-spacing:.04em}
+    .h5reg-brand small{display:block;font-size:9px;opacity:.7;margin-top:2px}
+    .h5reg-chip{font-size:9px;border:1px solid rgba(245,241,226,.35);border-radius:20px;padding:4px 9px;color:rgba(245,241,226,.85);white-space:nowrap}
+    .h5reg-hero{padding-top:28px}
+    .h5reg-eyebrow{font-size:9px;letter-spacing:.18em;color:#BFD8C6;margin-bottom:8px}
+    .h5reg-hero h1{font-family:Georgia,"Songti SC",serif;font-size:29px;line-height:1.35;font-weight:500;margin:0}
+    .h5reg-hero p{font-size:11px;line-height:1.75;color:rgba(245,241,226,.78);max-width:360px;margin-top:9px}
+    .h5reg-body{padding-bottom:34px}
+    .h5reg-card{background:#fff;border:1px solid #E6E1D4;border-radius:18px;padding:20px 18px 17px;box-shadow:0 14px 34px rgba(18,48,32,.10);margin-top:-26px;position:relative}
+    .h5reg-card-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #EEEAE0;padding-bottom:11px;margin-bottom:14px}
+    .h5reg-card-head b{font-size:14px;color:#1C3327}
+    .h5reg-card-head span{font-size:9px;color:#9B998D}
+    .h5reg-field{margin-bottom:12px}
+    .h5reg-field label{display:block;font-size:11px;font-weight:600;color:#3B4D42;margin-bottom:5px}
+    .h5reg-field label i{color:#BF6045;font-style:normal;margin-left:2px}
+    .h5reg-field label span{font-weight:400;color:#A3A096}
+    .h5reg-input{width:100%;box-sizing:border-box;border:1px solid #DFDACD;border-radius:10px;background:#fff;padding:11px 12px;font-size:14px;color:#1F372B;font-family:inherit;outline:none}
+    .h5reg-input:focus{border-color:#2F7A58;box-shadow:0 0 0 3px rgba(47,122,88,.08)}
+    textarea.h5reg-input{resize:vertical;line-height:1.6}
+    .h5reg-submit{display:block;width:100%;border:0;border-radius:11px;background:#1D5B3D;color:#F5F1E2;font-size:14px;font-weight:600;padding:13px;margin-top:4px;cursor:pointer;font-family:inherit}
+    .h5reg-note{font-size:9.5px;line-height:1.7;color:#8A9184;margin-top:10px;padding-top:10px;border-top:1px dashed #E9E4D8}
+    .h5reg-foot{text-align:center;font-size:9px;color:#A5A196;letter-spacing:.04em;padding-top:18px}
+    .h5reg-success-card{background:#fff;border:1px solid #E6E1D4;border-radius:20px;padding:32px 22px 26px;text-align:center;margin-top:-26px;position:relative;box-shadow:0 14px 34px rgba(18,48,32,.10)}
+    .h5reg-ok{width:58px;height:58px;border-radius:50%;background:#EAF5E9;color:#1D6A4A;display:grid;place-items:center;margin:0 auto 12px}
+    .h5reg-success-card h2{font-family:Georgia,"Songti SC",serif;font-size:24px;font-weight:500;margin:0;color:#1C3327}
+    .h5reg-success-card p{font-size:11px;color:#7D887F;line-height:1.7;margin:7px 0 0}
+    .h5reg-archive{font-family:Georgia,serif;font-size:28px;letter-spacing:.04em;color:#1D5B3D;background:#F2F8F3;border:1px dashed #B9D2BE;border-radius:12px;padding:12px;margin:16px 0 8px}
+    .h5reg-success-meta{font-size:10px;color:#7E8A80;line-height:1.9}
+    .h5reg-success-tip{font-size:9.5px;line-height:1.75;color:#8A9184;margin-top:14px;padding-top:12px;border-top:1px dashed #E9E4D8}
+  </style>`;
+}
+
+function renderClientRegisterH5Form() {
+  return `${clientRegisterH5Styles()}
+  <div class="h5reg-page">
+    <div class="h5reg-top"><div class="h5reg-wrap">
+      <div class="h5reg-brand"><div class="h5reg-brand-main"><span class="h5reg-logo">禾</span><div><b>青禾云</b><small>青禾心理咨询中心</small></div></div><span class="h5reg-chip">来访者自助登记 · H5</span></div>
+      <div class="h5reg-hero"><div class="h5reg-eyebrow">WELCOME · 来访登记</div><h1>先认识你，<br>再开始这段旅程。</h1><p>请填写基本信息，提交后将生成您的专属档案号；请向前台出示档案号完成登记。</p></div>
+    </div></div>
+    <div class="h5reg-body"><div class="h5reg-wrap">
+      <form class="h5reg-card" id="h5RegForm" onsubmit="event.preventDefault();submitClientRegisterH5();">
+        <div class="h5reg-card-head"><b>基本资料</b><span>带 * 为必填项</span></div>
+        <div class="h5reg-field"><label>姓名 <span>（选填）</span></label><input class="h5reg-input" id="h5RegName" placeholder="未填写时显示为未命名来访"></div>
+        <div class="h5reg-field"><label>手机号<i>*</i></label><input class="h5reg-input" id="h5RegPhone" type="tel" maxlength="11" inputmode="numeric" placeholder="请输入 11 位手机号"></div>
+        <div class="h5reg-field"><label>性别<i>*</i></label><select class="h5reg-input" id="h5RegGender"><option value="">请选择性别</option><option>女</option><option>男</option><option>不便透露</option></select></div>
+        <div class="h5reg-field"><label>身份证号 <span>（选填）</span></label><input class="h5reg-input" id="h5RegIdCard" maxlength="18" placeholder="请输入身份证号"></div>
+        <div class="h5reg-field"><label>年龄</label><input class="h5reg-input" id="h5RegAge" type="number" min="0" max="120" placeholder="如：32"></div>
+        <div class="h5reg-field"><label>主要诉求</label><input class="h5reg-input" id="h5RegTags" placeholder="用标签描述，如：情绪困扰、睡眠障碍"></div>
+        <div class="h5reg-field"><label>备注</label><textarea class="h5reg-input" id="h5RegNote" rows="3" placeholder="补充说明（选填）"></textarea></div>
+        <button class="h5reg-submit" type="submit">提交登记 →</button>
+        <div class="h5reg-note">${icon('shield', 12)} 本表单为来访者正常建档，您填写的信息仅用于院内服务与档案管理，手机号作为当前账号登录账号，请填写本人手机号。</div>
+      </form>
+      <div class="h5reg-foot">青禾心理咨询中心 · 让每一次来访都被认真对待</div>
+    </div></div>
+  </div>`;
+}
+
+function renderClientRegisterH5Success(info) {
+  return `${clientRegisterH5Styles()}
+  <div class="h5reg-page">
+    <div class="h5reg-top"><div class="h5reg-wrap">
+      <div class="h5reg-brand"><div class="h5reg-brand-main"><span class="h5reg-logo">禾</span><div><b>青禾云</b><small>青禾心理咨询中心</small></div></div><span class="h5reg-chip">来访者自助登记 · H5</span></div>
+      <div class="h5reg-hero"><div class="h5reg-eyebrow">WELCOME · 来访登记</div><h1>欢迎来到这里。</h1><p>您的信息已登记，前台将根据档案号为您安排后续服务。</p></div>
+    </div></div>
+    <div class="h5reg-body"><div class="h5reg-wrap">
+      <div class="h5reg-success-card"><div class="h5reg-ok">${icon('check', 27)}</div><h2>登记成功</h2><p>请向前台出示以下档案号</p><div class="h5reg-archive">${escapeHtml(info.archiveNo)}</div><div class="h5reg-success-meta">${escapeHtml(info.name)}</div><div class="h5reg-success-tip">如需修改登记信息，请联系前台工作人员。<br>青禾心理咨询中心 · 让每一次来访都被认真对待</div></div>
+    </div></div>
+  </div>`;
+}
+
+function showClientRegisterH5() {
+  let root = document.getElementById('clientRegisterRoot');
+  if (!root) { root = document.createElement('div'); root.id = 'clientRegisterRoot'; document.body.appendChild(root); }
+  const login = document.getElementById('loginPage'), app = document.getElementById('app'), portal = document.getElementById('portalRoot');
+  if (login) login.style.display = 'none';
+  if (app) app.classList.remove('show');
+  if (portal) portal.classList.remove('show');
+  document.body.classList.remove('portal-mode');
+  root.style.display = 'block';
+  root.innerHTML = renderClientRegisterH5Form();
+  window.scrollTo(0, 0);
+}
+function hideClientRegisterH5() {
+  const root = document.getElementById('clientRegisterRoot');
+  if (root) { root.style.display = 'none'; root.innerHTML = ''; }
+}
+function submitClientRegisterH5() {
+  const name = ((document.getElementById('h5RegName') || {}).value || '').trim();
+  const phone = ((document.getElementById('h5RegPhone') || {}).value || '').trim();
+  const gender = (document.getElementById('h5RegGender') || {}).value || '';
+  const idCard = ((document.getElementById('h5RegIdCard') || {}).value || '').trim();
+  const ageRaw = ((document.getElementById('h5RegAge') || {}).value || '').trim();
+  const tagsRaw = ((document.getElementById('h5RegTags') || {}).value || '').trim();
+  const note = ((document.getElementById('h5RegNote') || {}).value || '').trim();
+  if (!/^1[3-9]\d{9}$/.test(phone)) return toast('请输入正确的 11 位手机号', 'warn');
+  if (!gender) return toast('请选择性别', 'warn');
+  const age = ageRaw === '' ? 0 : Number(ageRaw);
+  if (ageRaw !== '' && (!Number.isInteger(age) || age < 0 || age > 120)) return toast('请输入正确的年龄', 'warn');
+  const maxNum = CLIENTS.reduce((m, c) => Math.max(m, parseInt(String(c.id).replace(/\D/g, ''), 10) || 0), 0);
+  const id = 'P' + String(maxNum + 1).padStart(3, '0');
+  const year = String(APP.today || '2026').slice(0, 4);
+  let n = CLIENTS.length + 1;
+  let archiveNo = year + String(n).padStart(4, '0');
+  while (CLIENTS.some(c => c.archiveNo === archiveNo)) { n += 1; archiveNo = year + String(n).padStart(4, '0'); }
+  const tags = tagsRaw.split(/[、,，]/).map(x => x.trim()).filter(Boolean);
+  const client = { id, archiveNo, name:name || '未命名来访', gender, age, phone, idCard, tags:tags.length ? tags : ['待评估'], source:'小程序自助', channel:'小程序自助', enterpriseId:'', enterpriseName:'', counselor:'', last:APP.today, first:APP.today, sessions:0, balance:0, ltv:0, status:'初诊', note, createdAt:APP.today + ' ' + pad2(APP.now.h) + ':' + pad2(APP.now.m), createType:'用户注册', familyRole:'', familyRelation:'', familyId:'', isVirtual:false, virtualNickname:'' };
+  CLIENTS.push(client);
+  queueClientRegistration(client);
+  const root = document.getElementById('clientRegisterRoot');
+  if (root) root.innerHTML = renderClientRegisterH5Success({ archiveNo, name:client.name });
+  window.scrollTo(0, 0);
+}
+
+function ovScheduleApply(kw, scrollFirst) {
+  const input = document.getElementById('ovScheduleKw');
+  const clear = document.getElementById('ovScheduleClear');
+  const board = document.querySelector('.ov-board-scroll');
+  const hint = document.getElementById('ovScheduleHint');
+  const cards = Array.from(document.querySelectorAll('.ov-board-card'));
+  const q = String(kw == null ? (input ? input.value : '') : kw).trim();
+  if (clear) clear.style.display = q ? 'flex' : 'none';
+  if (!q) {
+    cards.forEach(card => card.classList.remove('ov-dim', 'ov-match'));
+    if (hint) { hint.style.display = 'none'; hint.innerHTML = ''; }
+    return;
+  }
+  const qLower = q.toLowerCase();
+  const qDigits = q.replace(/\D/g, '');
+  const matches = cards.filter(card => {
+    const name = (card.getAttribute('data-name') || '').toLowerCase();
+    const phone = String(card.getAttribute('data-phone') || '').replace(/\D/g, '');
+    return name.includes(qLower) || (qDigits.length > 0 && phone.includes(qDigits));
+  });
+  cards.forEach(card => { const hit = matches.includes(card); card.classList.toggle('ov-match', hit); card.classList.toggle('ov-dim', !hit); });
+  if (hint) {
+    hint.style.display = 'flex';
+    if (!matches.length) hint.innerHTML = `${icon('search', 12)} 未找到匹配的预约，请检查来访者姓名或手机号`;
+    else {
+      const first = matches[0];
+      hint.innerHTML = `${icon('search', 12)} 找到 <b>${matches.length}</b> 个预约 · 已定位到 <b>${escapeHtml(first.getAttribute('data-name') || '')}</b> · ${escapeHtml(first.getAttribute('data-time') || '')}`;
+    }
+  }
+  if (scrollFirst && matches.length && board) {
+    const card = matches[0];
+    const br = board.getBoundingClientRect();
+    const cr = card.getBoundingClientRect();
+    const targetTop = board.scrollTop + (cr.top - br.top) - 52;
+    const targetLeft = board.scrollLeft + (cr.left - br.left) - 66;
+    board.scrollTo({ top: Math.max(0, targetTop), left: Math.max(0, targetLeft), behavior: 'smooth' });
+  }
+}
+function ovScheduleSearch(value) {
+  uiState.ovScheduleKw = value || '';
+  ovScheduleApply(value, true);
+}
+function ovScheduleClear() {
+  uiState.ovScheduleKw = '';
+  const input = document.getElementById('ovScheduleKw');
+  if (input) { input.value = ''; input.focus(); }
+  ovScheduleApply('', false);
+}
+
 function renderAdminDashboard() {
   const today = todayAppts();
   const active = today.filter(a => a.status !== 'cancel');
   const pending = frontPendingTodos();
 
-  const hourSet = new Set();
-  for (let h = 9; h <= 20; h++) hourSet.add(h);
-  active.forEach(a => hourSet.add(parseInt(a.start.slice(0, 2), 10)));
-  const hours = Array.from(hourSet).sort((a, b) => a - b);
-  const hourMap = {};
-  hours.forEach(h => { hourMap[h] = []; });
-  active.forEach(a => {
-    const h = parseInt(a.start.slice(0, 2), 10);
-    if (!hourMap[h]) hourMap[h] = [];
-    hourMap[h].push(a);
-  });
-  hours.forEach(h => hourMap[h].sort((a, b) => apMin(a.start) - apMin(b.start)));
-
-  const quickActions = [
-    { t:'新建来访', i:'user-plus', a:'new-client' },
-    { t:'房间管理', i:'map-pin', r:'admin/rooms' },
-    { t:'发布团体', i:'users', a:'ga-create' },
-    { t:'咨询师业绩', i:'award', r:'admin/counselor-performance' },
-    { t:'订单管理', i:'clipboard', r:'admin/orders' },
-    { t:'排班管理', i:'calendar', r:'admin/schedule' }
-  ];
-
-  const hourRows = hours.map(h => {
-    const items = hourMap[h] || [];
-    return `<div class="ov-hour-row">
-      <div class="ov-hour-label">${pad2(h)}:00<span>${items.length ? items.length + ' 个预约' : '暂无'}</span></div>
-      <div class="ov-hour-items">
-        ${items.length ? items.map(a => {
-          const c = statusMeta(a.status);
-          const tail = String(a.phone || '').replace(/\D/g, '').slice(-4);
-          return `<div class="ov-hour-card ov-${c.cls}" data-action="ap-detail" data-id="${a.id}" title="${escapeHtml(a.client)} ${a.start}–${a.end} · ${escapeHtml(a.counselor || '待分配')} · ${escapeHtml(a.room || '待安排')}">
-            <div class="ov-hour-head">
-              <span class="ov-hour-name">${escapeHtml(a.client)}<em class="ov-hour-phone">${tail ? `（${tail}）` : ''}</em></span>
-              <span class="ov-hour-time">${a.start}–${a.end}</span>
-            </div>
-            <div class="ov-hour-sub">${escapeHtml(a.visit || '—')} · ${escapeHtml(a.ctype || '个体咨询')}</div>
-            <div class="ov-hour-meta">${escapeHtml(a.counselor || '待分配')} · ${escapeHtml(a.room || '待安排')}</div>
-          </div>`;
-        }).join('') : '<span class="ov-hour-empty">暂无预约</span>'}
+  // 今日咨询安排采用预约看板的「时间轴 + 资源列」形式：左侧为时间刻度，卡片按实际开始/结束时间定位；不再按整点归行
+  const OV_BOARD_PX_H = 82;
+  const OV_BOARD_START = 9 * 60;
+  const sortedActive = active.slice().sort((a, b) => apMin(a.start) - apMin(b.start) || apMin(a.end) - apMin(b.end));
+  const unassignedItems = sortedActive.filter(a => !a.counselor || a.status === 'unassigned');
+  const boardCols = [{ name:'待分配', sub:'需安排咨询师', unassigned:true, items:unassignedItems }];
+  boardActiveCounselors().forEach(c => boardCols.push({
+    name:c.name, sub:c.shift, tone:c.tone,
+    items:sortedActive.filter(a => a.counselor === c.name && a.status !== 'unassigned' && !unassignedItems.includes(a))
+  }));
+  const boardAxis = Array.from({ length: 12 }, (_, i) => `<div class="ov-board-axis-hour" style="top:${i * OV_BOARD_PX_H + 4}px">${pad2(9 + i)}:00</div>`).join('');
+  const boardColsHTML = boardCols.map(col => {
+    const items = col.items.slice().sort((a, b) => apMin(a.start) - apMin(b.start));
+    const cards = items.map(a => {
+      const c = statusMeta(a.status);
+      const tail = String(a.phone || '').replace(/\D/g, '').slice(-4);
+      const top = (apMin(a.start) - OV_BOARD_START) / 60 * OV_BOARD_PX_H;
+      const height = Math.max(32, (apMin(a.end) - apMin(a.start)) / 60 * OV_BOARD_PX_H - 3);
+      const isIntake = a.kind === 'intake' || a.ctype === '初次访谈' || a.type === '初次访谈';
+      return `<div class="ov-board-card ov-${c.cls}" style="top:${top}px;height:${height}px" data-action="ap-detail" data-id="${a.id}" data-name="${escapeHtml(a.client || '')}" data-phone="${escapeHtml(a.phone || '')}" data-time="${a.start}–${a.end}" title="${escapeHtml(a.client)} ${a.start}–${a.end} · ${escapeHtml(a.counselor || '待分配')} · ${escapeHtml(a.room || '待安排')}">
+        <div class="ov-board-card-time"><span class="ov-board-kind ${isIntake ? 'intake' : ''}">${isIntake ? '评估' : '咨询'}</span>${a.start}–${a.end}</div>
+        <div class="ov-board-card-name">${escapeHtml(a.client)}<em>${tail ? `（${tail}）` : ''}</em></div>
+        ${height >= 60 ? `<div class="ov-board-card-meta">${escapeHtml(a.visit || '—')} · ${escapeHtml(a.ctype || '个体咨询')}</div><div class="ov-board-card-meta">${escapeHtml(a.room || '待安排')}</div>` : ''}
+      </div>`;
+    }).join('');
+    return `<div class="ov-board-col ${col.unassigned ? 'unassigned' : ''}">
+      <div class="ov-board-col-head">
+        <div class="ov-board-col-main"><div class="ov-board-col-name">${escapeHtml(col.name)} <span class="ov-board-col-count ${col.unassigned ? 'clay' : ''}">${items.length}</span></div><div class="ov-board-col-sub">${escapeHtml(col.sub || '')}</div></div>
       </div>
+      <div class="ov-board-col-body">${cards}</div>
     </div>`;
   }).join('');
 
+  const quickActions = [
+    { t:'新增来访', i:'user-plus', a:'new-client' },
+    { t:'来访登记', i:'smartphone', a:'client-register' },
+    { t:'预约记录', i:'calendar', r:'admin/records' },
+    { t:'核销记录', i:'check', r:'admin/verifications' },
+    { t:'订单管理', i:'clipboard', r:'admin/orders' },
+    { t:'交易统计', i:'chart', r:'admin/finance' }
+  ];
+
   return `<div class="page page-enter">
-    <div class="ov-page-actions">
-      <button class="btn btn-sm btn-soft" data-action="tour-start">${icon('sparkles', 13)} 业务流程演示</button>
-      <a class="btn btn-sm" href="business-flow.html" target="_blank" rel="noopener">${icon('clipboard', 13)} 心理咨询流程说明</a>
-    </div>
     <div class="ov-first-row">
       <div class="card ov-quick-card">
         <div class="card-head"><div class="card-title">常用功能</div></div>
@@ -19431,11 +19921,20 @@ function renderAdminDashboard() {
     </div>
 
     <div class="card ov-schedule-card mt-16">
-      <div class="card-head bordered">
-        <div><div class="card-title">今日咨询安排</div><div class="card-sub">共 ${active.length} 个预约 · 按小时查看 · 默认显示 5 小时，上下滚动查看其余</div></div>
+      <div class="card-head bordered ov-schedule-head">
+        <div class="ov-schedule-head-left">
+          <div class="card-title">今日咨询安排</div>
+          <div class="search-wrap ov-schedule-search">${icon('search', 14)}<input class="input" id="ovScheduleKw" placeholder="搜索来访者姓名 / 手机号" value="${escapeHtml(uiState.ovScheduleKw || '')}" autocomplete="off" oninput="ovScheduleSearch(this.value)" onkeydown="if(event.key==='Escape')ovScheduleClear()"><button type="button" class="ov-search-clear" id="ovScheduleClear" aria-label="清空搜索" onclick="ovScheduleClear()" style="display:${uiState.ovScheduleKw ? 'flex' : 'none'}">${icon('x', 12)}</button></div>
+        </div>
         <a class="link-btn" href="#/admin/board">打开预约看板 ${icon('arrow-right', 13)}</a>
       </div>
-      <div class="ov-sched-scroll">${hourRows}</div>
+      <div class="ov-schedule-hint" id="ovScheduleHint" style="display:none"></div>
+      ${active.length ? `<div class="ov-board-scroll">
+        <div class="ov-board-inner">
+          <div class="ov-board-axis"><div class="ov-board-axis-head">时间</div><div class="ov-board-axis-body">${boardAxis}</div></div>
+          <div class="ov-board-cols">${boardColsHTML}</div>
+        </div>
+      </div>` : `<div class="ov-hour-empty" style="padding:28px 18px">今日暂无预约</div>`}
     </div>
 
     <div class="grid grid-main mt-16">
@@ -19466,17 +19965,6 @@ function renderAdminDashboard() {
       </div>
     </div>
 
-    <div class="card chart-card mt-16">
-      <div class="card-head">
-        <div><div class="card-title">经营收入趋势</div><div class="card-sub">服务订单 + 零售订单实收，近 7 日</div></div>
-        <div class="chart-tools"><span class="badge green">近 7 日</span><button class="btn btn-icon sm btn-ghost" data-action="toast" data-msg="报表已刷新">${icon('refresh', 15)}</button></div>
-      </div>
-      <div class="card-body" style="padding-top:14px">
-        <div class="chart-summary"><b>¥86,420</b><span class="delta">↑ 12.4%</span><span class="small muted">较上周期</span></div>
-        <div class="chart-wrap">${lineChart(REVENUE_7D, { height:210 })}</div>
-        <div class="chart-legend"><span class="lg"><i class="sw"></i> 实收金额</span><span class="lg"><i class="sw dash"></i> 日均 ¥12,346</span><span class="lg" style="margin-left:auto">${icon('info', 12)} 含服务核销与零售发货</span></div>
-      </div>
-    </div>
   </div>`;
 }
 
@@ -19635,7 +20123,6 @@ function renderCheckoutPage() {
             ${cust ? `<div class="co-customer-card">
               ${avatar(cust.name, { tone:clientTone(cust.name), size:'lg' })}
               <div class="co-customer-main"><div class="co-customer-name">${escapeHtml(cust.name)}</div><div class="co-customer-sub">${cust.gender} · ${cust.age} 岁 · ${cust.phone} · 归属 ${escapeHtml(cust.counselor)}</div></div>
-              <div class="co-customer-side"><div><span>账户余额</span><b>${fmtMoney(cust.balance)}</b></div><div><span>累计消费</span><b>${fmtMoney(cust.ltv)}</b></div></div>
             </div>` : `<div class="co-customer-empty">${icon('user-plus', 18)}<span>请选择客户后开始开单</span><small>客户信息来自来访档案，避免重复建档</small></div>`}
           </div>
         </div>
@@ -21121,9 +21608,11 @@ function mpIntakeDraft() {
 function patientIntake() {
   const d = mpIntakeDraft();
   const mode = d.mode || '线上评估';
-  const date = d.date || '11-05';
   const time = d.time || '10:00';
-  const dates = ['11-05','11-06','11-07','11-08'];
+  const bookingWin = getMiniBookingWindow();
+  const dates = bookingWin.dates;
+  if (!dates.some(x => x.value === d.date)) d.date = dates[0] ? dates[0].value : '';
+  const date = d.date;
   const times = ['09:00','10:00','14:00','15:00','19:00'];
   return `<div class="mp-intake-page">
     <style>
@@ -21172,8 +21661,9 @@ function patientIntake() {
       <div class="mp-intake-auto"><span class="ai">系</span><div><b>无需选择咨询师</b><span>系统会根据评估方式、时间和擅长方向自动匹配评估师。</span></div></div>
     </div>
     <div class="mp-card">
-      <div class="mp-card-title">选择日期 <span class="micro muted">未来 4 天</span></div>
-      <div class="mp-dates">${dates.map((x,i) => `<button class="mp-date ${date===x?'on':''}" data-action="mp-intake-date" data-v="${x}"><span class="w">${['周四','周五','周六','周日'][i]}</span><span class="d">${x.slice(3)}</span></button>`).join('')}</div>
+      <div class="mp-card-title">选择日期 <span class="micro muted">可预约未来 ${bookingWin.weeks} 周</span></div>
+      <div class="mp-dates">${dates.map(x => `<button class="mp-date ${date===x.value?'on':''}" data-action="mp-intake-date" data-v="${x.value}"><span class="w">${x.w}</span><span class="d">${x.d}</span></button>`).join('')}</div>
+      <div class="mp-release-hint">${icon('clock', 11)} 每天 ${bookingWin.releaseTime} 放号${bookingWin.released ? ' · 今日已放号' : ` · 今日尚未放号，当前可查看至 ${bookingWin.end.slice(5)}`}</div>
       <div class="mp-card-title" style="margin-top:14px">选择时段 <span class="micro muted">${intakeDurationMinutes()} 分钟</span></div>
       <div class="mp-times">${times.map(x => `<button class="mp-time ${time===x?'on':''}" data-action="mp-intake-time" data-v="${x}">${x}</button>`).join('')}</div>
       <div class="mp-intake-note" style="margin-top:9px">${icon('info',11)} 支付成功后进入「待评估」；请先填写评估信息，评估师完成后变为「待确认」，需要你本人确认。</div>
@@ -21247,7 +21737,9 @@ function patientBooking() {
   const svc = SERVICES.find(s => s.id === uiState.bookService) || SERVICES[0];
   const allowed = allowedCounselorsForService(svc);
   const selectedCoach = allowed.find(c => c.name === uiState.bookCounselor) || allowed[0] || null;
-  const dates = ['11-05', '11-06', '11-07', '11-08', '11-09'];
+  const bookingWin = getMiniBookingWindow();
+  const dates = bookingWin.dates;
+  if (!dates.some(x => x.value === uiState.bookDate)) uiState.bookDate = dates[0] ? dates[0].value : '';
   const times = ['09:00', '10:00', '14:00', '15:00', '16:00', '19:00'];
   return `<div class="mp-booking">
     <div class="mp-navbar">
@@ -21290,12 +21782,13 @@ function patientBooking() {
       </div>` : `<div class="micro muted" style="padding:6px 0">该项目暂未配置可预约咨询师</div>`}
     </div>
     <div class="mp-card">
-      <div class="mp-card-title">选择日期 <span class="micro muted">可预约未来 7 天</span></div>
+      <div class="mp-card-title">选择日期 <span class="micro muted">可预约未来 ${bookingWin.weeks} 周</span></div>
       <div class="mp-dates">
-        ${dates.map((d, i) => `<button class="mp-date ${uiState.bookDate === d ? 'on' : ''}" data-action="mp-pick-date" data-date="${d}">
-          <span class="w">${['周四','周五','周六','周日','周一'][i]}</span><span class="d">${d.slice(3)}</span>
+        ${dates.map(d => `<button class="mp-date ${uiState.bookDate === d.value ? 'on' : ''}" data-action="mp-pick-date" data-date="${d.value}">
+          <span class="w">${d.w}</span><span class="d">${d.d}</span>
         </button>`).join('')}
       </div>
+      <div class="mp-release-hint">${icon('clock', 11)} 每天 ${bookingWin.releaseTime} 放号${bookingWin.released ? ' · 今日已放号' : ` · 今日尚未放号，当前可查看至 ${bookingWin.end.slice(5)}`}</div>
       <div class="mp-card-title" style="margin-top:14px">可选时段</div>
       <div class="mp-times">
         ${times.map((t, i) => `<button class="mp-time ${uiState.bookTime === t ? 'on' : ''} ${i === 2 ? 'off' : ''}" ${i === 2 ? 'disabled' : `data-action="mp-pick-time" data-time="${t}"`}>${t}</button>`).join('')}
@@ -23062,9 +23555,9 @@ const LOGIC_PAGES = {
   'admin/dashboard': {
     title:'概览', summary:'机构管理员进入系统后的经营总览，聚合今日预约、待处理事项、排班与经营数据，作为日常工作的统一入口。',
     roles:['机构管理员','前台'],
-    steps:[['进入概览','刷新页面默认进入概览，一级菜单全部收起。'],['读取今日预约','按日期聚合预约看板，展示今日咨询安排。'],['处理待办','对待确认、退款、核销等事项进入对应业务页面处理。'],['查看经营数据','跳转数据统计或财务页面查看经营结果。']],
-    data:[['预约数据','按当前日期聚合','今日咨询安排','概览时间轴'],['待办任务','按角色与状态汇总','待办中心','待处理卡片'],['排班数据','读取咨询师班次','今日排班咨询师','人员状态']],
-    rules:['概览只做聚合与入口，不直接修改业务数据。','今日安排按预约时间排序，默认显示当前时段附近。','待办数量与各业务页面保持一致，处理后自动减少。'],
+    steps:[['进入概览','刷新页面默认进入概览，一级菜单全部收起。'],['使用常用功能','常用功能包含新增来访、来访登记、预约记录、核销记录、订单管理、交易统计。'],['新增来访','点击「新增来访」弹窗打开新建来访档案；可切换虚拟建档。'],['来访登记','点击「来访登记」弹出二维码；来访者用微信扫码打开 H5 表单自助建档（正常建档字段，不提供虚拟建档；H5 不显示来源渠道）。'],['快捷跳转','预约记录 → 预约管理 / 预约记录；核销记录 → 商城管理 / 核销记录；订单管理 → 商城管理 / 订单管理；交易统计 → 财务管理 / 交易统计。'],['读取今日预约','按日期聚合预约看板，今日咨询安排采用预约看板时间轴：左侧时间刻度、按咨询师分列，卡片按实际开始/结束时间定位，不按整点归行。'],['搜索今日安排','在「今日咨询安排」标题右侧（左侧区域）输入来访者姓名或手机号；匹配卡片高亮、其余卡片淡化，并自动滚动定位到第一张匹配卡片；支持清空搜索与跨页面保留关键词。'],['处理待办','对待确认、退款、核销等事项进入对应业务页面处理。']],
+    data:[['常用功能入口','新增来访 / 来访登记 / 预约记录 / 核销记录 / 订单管理 / 交易统计','quickActions','概览常用功能区'],['来访登记 H5','二维码 → H5 正常建档表单 → 生成档案号','?clientRegister=1','H5 登记页'],['今日咨询安排搜索','输入来访者姓名 / 手机号快速定位预约卡片','uiState.ovScheduleKw → .ov-board-card data-name/data-phone → ovScheduleApply','概览今日咨询安排'],['待办任务','按角色与状态汇总','待办中心','待处理卡片'],['排班数据','读取咨询师班次','今日排班咨询师','人员状态']],
+    rules:['概览只做聚合与入口，不直接修改业务数据（新增来访 / 来访登记除外，分别打开新建档案与 H5 建档）。','常用功能固定为：新增来访、来访登记、预约记录、核销记录、订单管理、交易统计。','来访登记二维码打开 H5 自助登记，按正常建档字段展示，不提供虚拟建档；H5 不显示来源渠道，提交时系统自动记录为「小程序自助」，只在管理后台档案详情中展示且不可修改。','H5 登记成功生成档案号，回归档列表后可用；本地/跨标签演示通过本地存储桥接，正式环境应以服务端为准。','今日安排采用预约看板时间轴（左侧小时刻度 + 咨询师列）；卡片按预约实际开始–结束时间绝对定位，不再按整点归行；待分配预约单独一列；空时段不占行；休息咨询师不展示（与预约看板一致，如吴桐）。','今日咨询安排支持按来访者姓名或手机号搜索：匹配卡片高亮，其余卡片淡化，并自动滚动到第一张匹配卡片；无结果时提示未找到；清空后恢复全部；关键词保存在 uiState.ovScheduleKw，重新进入概览仍保留。','今日咨询安排头部不展示统计副标题；搜索框位于左侧（标题右侧），打开预约看板在右侧。','所有页面均不展示「查看逻辑」按钮；概览顶部也不展示「业务流程演示」「心理咨询流程说明」两个按钮。','待办数量与各业务页面保持一致，处理后自动减少。'],
     entities:['预约','排班','待办'], statuses:['待开始','进行中','已完成'], related:[['预约看板','admin/board'],['数据统计','admin/stats'],['财务管理','admin/finance']]
   },
   'admin/checkout': {
@@ -23072,7 +23565,7 @@ const LOGIC_PAGES = {
     roles:['前台','机构管理员'],
     steps:[['选择客户','通过姓名或手机号定位客户档案。'],['添加项目','从服务项目或零售商品中加入购物车，选择规格与数量。'],['确认结算','选择资产抵扣或生成待支付订单，零售商品设置是否发货。'],['完成收款','生成主订单与子订单，完成支付后同步资产、核销、库存与财务数据。']],
     data:[['收银明细','按服务/零售拆分并计算金额','主订单+子订单','订单管理/财务统计'],['档案资产','优先抵扣可用次数','核销记录','待核销资产'],['零售购买','扣减商品规格库存','库存流水','销售出库记录']],
-    rules:['服务项目与零售商品合并主订单、拆分不同业务子订单。','不选择资产时生成待支付订单，选择资产时生成核销记录。','零售商品未选择发货时按现场自提/已收货处理。','支付完成后按业务类型分别同步资产、库存或督导报名。'],
+    rules:['服务项目与零售商品合并主订单、拆分不同业务子订单。','选择客户后展示来访者档案卡片，仅展示姓名、性别/年龄、手机号、归属咨询师；不展示账户余额与累计消费字段。','不选择资产时生成待支付订单，选择资产时生成核销记录。','零售商品未选择发货时按现场自提/已收货处理。','支付完成后按业务类型分别同步资产、库存或督导报名。'],
     entities:['订单','子订单','资产','库存'], statuses:['待支付','已支付','已退款'], related:[['订单管理','admin/orders'],['库存管理','admin/inventory'],['核销记录','admin/verifications']]
   },
   'admin/board': {
@@ -23080,7 +23573,7 @@ const LOGIC_PAGES = {
     roles:['前台','机构管理员'],
     steps:[['选择日期与资源','切换日期、咨询师、房间查看可预约时段。'],['新建预约','填写客户、项目、咨询师与时间；项目可预约咨询师由服务项目配置决定。'],['校验资产','系统查询客户档案，自动带出初诊/复诊与可用项目资产。'],['保存预约','选择资产则占用资产并生成核销单；不使用资产则生成待支付订单。']],
     data:[['预约时间','占用咨询师与房间时段','预约记录','看板卡片'],['客户档案','按手机号匹配历史与资产','客户档案','来访类型/可用资产'],['服务项目','读取可预约咨询师范围','咨询师选择项','预约归属']],
-    rules:['只有服务项目配置的可预约咨询师才能被选择。','同一咨询师同一时段不可重复预约。','编辑预约不会重复占用资产；取消预约会释放资产和关联单据。','家庭档案可选择资产使用人，预约记录实际使用人。','患者端自助预约确认后生成真实预约；无可用资产时生成待支付订单，有可用资产时占用资产并生成核销单。','到店后需在预约详情点击「开始咨询」进入进行中；核销确认后预约变为已完成。'],
+    rules:['只有服务项目配置的可预约咨询师才能被选择。','房间视图按房间类型过滤：个体预约看板 → 房间 tab 只展示个体咨询室（咨询室 A、咨询室 B、沙盘室、放松室）+ 未分配；团体预约看板 → 房间 tab 只展示团体咨询室（团体室）；其他类型房间不出现。','咨询师排期冲突校验：同一咨询师同一日期、同一时间段不能出现冲突预约（个体↔个体、个体↔团体、团体↔团体）；新建/编辑预约、分配咨询师、小程序预约/初评、团体入组测评均校验；冲突时阻止保存并提示已有预约信息。','预约看板不提供导出按钮（个体与团体看板均不展示）；团体预约看板不提供「创建普通团体活动」按钮（普通团体活动从团体管理创建）；个体看板保留「新建预约」。','团体预约暂不支持 EAP 来源：团体预约记录/团体看板不再包含企业 EAP 来源的团体预约；报名类型仅保留「个人报名」，不提供「企业员工」。','预约看板元信息区不展示更新时间、人员/房间视图提示、档案查询/资产抵扣/横向滚动提示。','休息的咨询师不在预约看板人员列展示（shift/status = 休息，如吴桐）；咨询师筛选与班次筛选不提供休息咨询师/休息班次；团体看板人员视图同样隐藏休息咨询师，房间视图不受影响。','同一咨询师同一时段不可重复预约。','编辑预约不会重复占用资产；取消预约会释放资产和关联单据。','家庭档案可选择资产使用人，预约记录实际使用人。','患者端自助预约确认后生成真实预约；无可用资产时生成待支付订单，有可用资产时占用资产并生成核销单。','到店后需在预约详情点击「开始咨询」进入进行中；核销确认后预约变为已完成。'],
     entities:['预约','咨询师','房间','资产'], statuses:['待开始','进行中','已完成','已取消'], related:[['预约记录','admin/records'],['服务项目','admin/projects'],['来访档案','admin/clients']]
   },
   'admin/records': {
@@ -23088,15 +23581,15 @@ const LOGIC_PAGES = {
     roles:['前台','机构管理员'],
     steps:[['筛选记录','按日期、咨询师、状态、到店或支付状态筛选。'],['打开详情','查看客户、项目、咨询师、房间与金额信息。'],['处理收款','待支付预约进入收银台完成收款。'],['补全档案','家庭咨询预约可补全家庭成员档案。']],
     data:[['预约','按条件过滤','预约列表','记录明细'],['支付','读取订单/资产抵扣结果','收款状态','预约支付状态'],['家庭档案','读取关联成员','家庭关系','档案完整性']],
-    rules:['预约记录保留历史，不因资源释放而删除。','收款、取消、改期操作写回预约与订单。','初诊/复诊只在这里展示，不进入来访档案列表。'],
+    rules:['预约记录保留历史，不因资源释放而删除。','收款、取消、改期操作写回预约与订单。','初诊/复诊只在这里展示，不进入来访档案列表。','个体预约「来访者」列：来访者姓名与性别同一行展示，手机号在下一行单独展示；虚拟账号在姓名同行展示「虚拟」标签，下一行展示「虚拟账号 · 档案号」。','预置虚拟账号预约数据：匿名来访A / 匿名来访B / 匿名来访C（P018 / P019 / P020），分别对应 A16 / A17 / A18，均不记录手机号。','预约记录的个体预约与团体预约 tab 均不展示「新建预约」按钮；个体预约仍保留「导出」按钮。团体预约暂不支持 EAP 来源，报名类型仅保留「个人报名」，不再提供「企业员工」；团体预约记录不再包含企业 EAP 来源预约。'],
     entities:['预约','订单','家庭档案'], statuses:['待开始','进行中','已完成','已取消'], related:[['预约看板','admin/board'],['来访档案','admin/clients']]
   },
   'admin/schedule': {
     title:'排班管理', summary:'按咨询师维护月度班次，支持上午、下午、晚上、全天与休息，供预约看板和咨询师工作台读取。',
     roles:['机构管理员','前台'],
-    steps:[['选择月份','切换排班月份查看咨询师班次。'],['编辑班次','按日期为咨询师设置班次。'],['保存排班','写入排班数据并同步到可用预约资源。'],['联动预约','预约看板按班次提示可约时间。']],
-    data:[['咨询师','读取档案与状态','排班表','可约时段'],['班次规则','按日期写入班次','排班数据','工作台班次展示']],
-    rules:['休息班次不进入可预约时段。','已经存在预约的时段需先处理预约再调整。','排班只影响后续预约，不改历史预约。'],
+    steps:[['选择月份','切换排班月份查看咨询师班次。'],['编辑班次','按日期为咨询师设置班次。'],['保存排班','写入排班数据并同步到可用预约资源。'],['小程序预约设置','在「小程序预约设置」tab 设置来访者可预约周数（1–8 周）与每天预约放号时间点，保存后小程序日期选择按此范围展示。'],['联动预约','预约看板按班次提示可约时间。']],
+    data:[['咨询师','读取档案与状态','排班表','可约时段'],['班次规则','按日期写入班次','排班数据','工作台班次展示'],['小程序预约设置','来访者可预约周数 / 预约放号时间点','MINI_BOOKING_SETTINGS → getMiniBookingWindow()','小程序预约日期选择']],
+    rules:['休息班次不进入可预约时段。','已经存在预约的时段需先处理预约再调整。','排班只影响后续预约，不改历史预约。','小程序预约设置：来访者可预约周数 1–8 周（默认 2 周），预约放号时间点为每天 HH:mm（默认 09:00）；可预约窗口从明天起至未来 N 周；未到每日放号时间点前，截止日按上一放号日（今天 −1 天）计算，仍展示上一周期的可预约范围。','小程序端「预约咨询」和「初次评估」的日期选择读取该窗口，只展示可预约日期；放号时间点到达后，最新一周预设排班可被查看。小程序日期选择同步显示「每天 HH:mm 放号 · 今日已放号 / 今日尚未放号」提示。'],
     entities:['排班','咨询师'], statuses:['上午','下午','晚上','全天','休息'], related:[['预约看板','admin/board'],['咨询师列表','admin/counselors']]
   },
   'admin/rooms': {
@@ -23286,9 +23779,9 @@ const LOGIC_PAGES = {
   'admin/clients': {
     title:'来访档案', summary:'来访者个人与家庭档案管理，支持档案号登录、家庭关系分组、项目资产、购买记录、咨询信息与操作日志。',
     roles:['前台','咨询师','机构管理员'],
-    steps:[['搜索档案','姓名/手机号与档案号分开搜索；列表按家庭分组。'],['进入详情','查看基本信息、家庭档案、资产信息、咨询信息、团体信息与操作日志。'],['资产使用','按剩余项目创建预约；家庭档案可选择资产使用人。'],['查看购买','服务项目与零售商品的购买记录在资产信息中展示。']],
-    data:[['CLIENTS','档案主数据','来访档案','列表/详情'],['CLIENT_ASSETS','项目资产与剩余次数','资产信息','预约抵扣'],['订单/核销','购买与核销记录','购买记录/日志','资产与操作历史']],
-    rules:['主档案和子档案共用档案号，子档案追加 -1/-2。','未成年档案可使用档案号登录小程序。','家庭档案成员为独立档案，可按家庭分组展示。','列表不显示初诊/复诊，只在预约记录展示。','账户余额概念已移除。'],
+    steps:[['搜索档案','姓名/手机号与档案号分开搜索；列表按家庭分组。'],['新建档案','填写手机号（必填）、性别（必填）、姓名（选填）、身份证号（选填）、年龄、来源渠道（默认自然流量，手动仅可选自然流量/企业EAP）、主要诉求与备注；来源渠道选择企业EAP时选择企业名称。'],['虚拟建档','新建弹窗顶部提供「虚拟建档」开关；开启后隐藏手机号/姓名/性别/身份证号/年龄等普通字段，只需填写昵称；保存自动生成档案号并标记「虚拟」标签。'],['进入详情','查看基本信息、家庭档案、资产信息、咨询信息、团体信息与操作日志；基本信息中展示身份证号、企业名称与归属咨询师。'],['资产使用','按剩余项目创建预约；家庭档案可选择资产使用人。'],['查看购买','服务项目与零售商品的购买记录在资产信息中展示。']],
+    data:[['CLIENTS','档案主数据','来访档案','列表/详情'],['CLIENT_ASSETS','项目资产与剩余次数','资产信息','预约抵扣'],['订单/核销','购买与核销记录','购买记录/日志','资产与操作历史'],['新建档案字段','姓名/手机号/性别/身份证号/年龄/来源渠道/企业名称/诉求/备注','CLIENTS 新记录','来访档案列表/详情'],['虚拟档案','虚拟建档标记、昵称、虚拟标签','CLIENTS.isVirtual / virtualNickname / tags','新建弹窗/列表/详情']],
+    rules:['主档案和子档案共用档案号，子档案追加 -1/-2。','新建档案：姓名非必填（为空显示未命名来访），性别必填，身份证号非必填。','手动新建档案来源渠道默认自然流量，仅可选自然流量 / 企业EAP；选择企业EAP时必须从企业管理中的企业名称选择。','小程序自助来源由来访者自己在小程序注册登录时自动记录；老客转介后续由分享拉新功能实现，手动建档暂不提供。','归属咨询师字段不在新建表单与来访档案列表中展示；仅在档案详情基本信息中展示（新建档案暂为待分配）。','虚拟建档用于不愿透露姓名的政府人员或身份敏感人员：开启后手机号、姓名、性别、身份证号、年龄无需填写，只填写昵称；自动生成档案号，写入 isVirtual=true、tags 含「虚拟」、createType=虚拟建档。','虚拟档案在列表与详情显示「虚拟」徽标；手机号为空、性别/年龄未填写；归属咨询师仍仅在详情展示待分配。','虚拟档案创建后系统不会自动生成密码：virtualPassword 为空、密码开通状态为「未开通」，该账号不能在创建后马上登录小程序；需管理员在档案详情点击「重置密码」并保存符合规则的密码后才变为「已开通」并允许登录。','虚拟账号档案详情展示「重置密码」按钮（普通档案不展示）；点击后输入并确认新密码，密码须为 8–12 位且同时包含大写字母、小写字母、数字、符号；校验通过写回 virtualPassword、更新 virtualPasswordUpdatedAt，旧密码立即失效。','虚拟账号详情基本信息展示「密码开通状态」（未开通/已开通，由 virtualAccountCanLogin(c) 判断），虚拟账号头部同步展示「密码未开通/已开通」徽标；虚拟档案详情不展示「虚拟档案使用档案号与登录密码登录小程序：档案号」提示信息。','来访登记 H5 自助建档：按正常建档字段（姓名选填、手机号/性别必填、身份证号/年龄选填）填写，不提供虚拟建档；H5 表单不显示来源渠道，提交时系统自动写入「小程序自助」，仅在管理后台档案详情来源渠道中只读展示、不可修改。','来访档案详情新增「订单信息」tab：用一张订单表展示该来访者的全部订单，按「订单类型」区分服务/团体/督导/零售订单，不再拆分项目订单与商品订单两个栏；不显示发货状态，仅显示订单状态；不按状态过滤，包含待支付/已支付/已退款/部分退款/已取消；摘要展示订单总数、两类笔数与实收合计；每行可打开订单详情。','未成年档案可使用档案号登录小程序。','家庭档案成员为独立档案，可按家庭分组展示。','列表不显示初诊/复诊，只在预约记录展示。','账户余额概念已移除。'],
     entities:['来访者','家庭档案','资产','订单','核销'], statuses:['可用','待服务','已完成'], related:[['黑名单管理','admin/blacklist'],['预约看板','admin/board'],['核销记录','admin/verifications']]
   },
   'admin/blacklist': {
@@ -23350,28 +23843,39 @@ const LOGIC_PAGES = {
 };
 const LOGIC_FIELDS = {
   'admin/dashboard': [
+    ['今日咨询安排', '概览中展示当天有效预约的预约看板式时间轴。', 'todayAppts() 过滤 cancel 后按咨询师分列，卡片依据 start/end 绝对定位；左侧为 09:00–20:00 时间刻度；待分配单独一列。', '预约新增/改期/取消后实时变化。'],
+    ['今日咨询安排搜索', '按来访者姓名或手机号快速定位预约卡片。', 'uiState.ovScheduleKw；ovScheduleSearch → ovScheduleApply：匹配 .ov-board-card 的 data-name / data-phone（手机号去非数字），匹配项 .ov-match，其余 .ov-dim，并滚动到第一张匹配卡片。', '输入 / 清除搜索时实时生效；进入概览时按已保存关键词重新应用。'],
+    ['常用功能', '概览顶部常用功能入口。', 'quickActions：新增来访(a:new-client)、来访登记(a:client-register)、预约记录(admin/records)、核销记录(admin/verifications)、订单管理(admin/orders)、交易统计(admin/finance)。', '点击入口打开弹窗或跳转对应页面。'],
+    ['来访登记 H5', '来访者扫码打开 H5 自助建档页面。', '二维码固定指向线上 ?clientRegister=1；H5 表单正常字段、无虚拟建档、不显示来源渠道；来源自动小程序自助，在后台档案详情只读展示。', '扫码/打开 H5 后提交，写入 CLIENT 并生成档案号。'],
     ['今日预约', '当天需要到店或进行的咨询安排数量。', '预约表中 appointmentDate 等于今天的有效预约。', '预约新建/改期/取消后实时变化。'],
     ['今日实收', '当天实际收到的款项。', '当天已支付订单金额 − 当天退款金额。', '支付或退款完成后更新。'],
     ['待办数量', '当前需要处理的业务事项总数。', '待确认预约、待收款、退款、待核销等状态计数汇总。', '对应业务状态变化后同步。']
   ],
   'admin/checkout': [
+    ['客户档案卡片', '选择客户后显示的来访者基础档案信息。', '展示 CLIENT 姓名、性别/年龄、手机号、归属咨询师；不展示账户余额、累计消费。', '选择客户后展示。'],
     ['应收金额', '本次收银客户需要支付的总额。', '服务项目/商品明细合计 − 可用资产抵扣金额。', '购物车内容或资产选择变化时重算。'],
     ['实收金额', '本次实际入账金额。', '按支付方式记录的收款金额；资产抵扣不计入实收。', '确认收款后写入订单。'],
     ['订单类型', '决定后续履约路径的业务分类。', '由明细中的服务、零售、督导、团体等业务类型决定。', '生成主订单/子订单时确定。'],
     ['是否发货', '零售商品是否需要进入发货流程。', '收银时零售商品的开关键；服务类订单恒为否。', '生成零售子订单时写入。']
   ],
   'admin/board': [
+    ['房间视图类型', '房间 tab 中展示的房间范围。', '个体看板：activeRoomNamesByUse("个体咨询室") + 未分配；团体看板：activeRoomNamesByUse("团体咨询室")；不展示异类型房间。', '打开对应房间视图时实时生成。'],
+    ['咨询师排期冲突', '同一咨询师同一时间段只能存在一个有效预约。', 'counselorBookingConflicts(counselor,date,start,end,ignoreId) 同时检查 APPOINTMENTS 与 GROUP_SESSIONS；apOverlapsTime 判断重叠；apConflictMessage 生成提示。', '新建/编辑预约、分配咨询师、小程序预约/初评、团体入组测评保存前校验。'],
+    ['休息咨询师', '班次或状态为休息的咨询师，不在看板中展示。', 'boardActiveCounselors() 过滤 shift/status = 休息（如吴桐）；咨询师筛选、班次筛选同步排除休息。', '排班班次/咨询师状态变化后重算。'],
     ['可预约时段', '某个咨询师/房间当前可被预约的时间。', '排班班次 − 已被有效预约占用的时段。', '排班、预约新建/取消/改期后重算。'],
     ['可预约咨询师', '当前服务项目允许选择的咨询师。', '服务项目配置的可预约咨询师集合。', '服务项目编辑保存后生效。'],
     ['来访类型', '区分初诊与复诊。', '该客户是否存在本门店历史已完成预约。', '每次预约时基于档案历史判断。'],
     ['可用资产', '客户可用于本次预约抵扣的项目次数。', 'CLIENT_ASSETS 中剩余次数大于 0 且项目匹配的资产。', '核销、退款、资产调整后变化。']
   ],
   'admin/records': [
+    ['来访者列', '个体预约列表中展示来访者信息的列。', '第一行：来访者姓名 + 性别（同一行）；第二行：手机号；虚拟账号显示昵称 + 虚拟标签、虚拟账号 · 档案号。', '预约记录渲染时按 CLIENT / 预约数据生成。'],
     ['到店状态', '客户是否已到店/服务是否正在进行。', '预约状态与前台到店操作共同决定。', '签到、开始、完成或取消时更新。'],
     ['收款状态', '该预约对应的资金是否已经结清。', '关联订单的支付状态，或资产抵扣成功记录。', '收款、退款后同步。'],
     ['家庭档案完整度', '家庭咨询预约所需的家庭成员信息是否齐全。', '主档案关联的子档案数量、关系与必要字段。', '补全家庭成员或修改关系后变化。']
   ],
   'admin/schedule': [
+    ['来访者可预约周数', '小程序端来访者可查看并预约的预设排班周数。', 'MINI_BOOKING_SETTINGS.weeks（1–8，默认 2）；getMiniBookingWindow() 从明天起计算 N×7 天窗口。', '「排班管理 → 小程序预约设置」保存后生效；小程序端日期选择读取。'],
+    ['预约放号时间点', '每天开放最新预设排班的时刻。', 'MINI_BOOKING_SETTINGS.releaseTime（HH:mm，默认 09:00）；当前时间 ≥ 放号时间则当天放号，否则截止日按昨天计算。', '保存设置后影响小程序端可预约日期窗口。'],
     ['可约时段', '排班班次内仍可被预约的时间段。', '咨询师班次 − 已占用预约。', '排班保存、预约变动后更新。'],
     ['班次类型', '某天的工作安排分类。', '管理员排班设置：上午、下午、晚上、全天或休息。', '编辑排班时写入。'],
     ['剩余号源', '某班次还能安排的预约数量。', '班次设计容量 − 该时段已占用预约数量。', '预约新建/取消后更新。']
@@ -23535,6 +24039,16 @@ const LOGIC_FIELDS = {
   ],
   'admin/clients': [
     ['档案号', '客户在机构内的唯一档案编号，可用于登录。', '新建档案时生成；家庭成员共用主档案号并追加 -1/-2。', '建档/新增家庭成员时生成。'],
+    ['虚拟建档', '是否使用虚拟建档模式新建档案。', '新建弹窗 newClientVirtualSwitch；CLIENTS.isVirtual=true、virtualNickname=昵称、tags 含「虚拟」、createType=虚拟建档。', '开启虚拟建档后保存时写入。'],
+    ['虚拟昵称', '虚拟档案唯一必填项，用于档案展示名。', 'newClientNickname → CLIENT.name / virtualNickname；无需手机号/姓名/性别/身份证号/年龄。', '虚拟建档保存时写入。'],
+    ['新建档案姓名', '新建来访时的姓名，非必填。', 'newClientName；为空时 CLIENT.name 保存为「未命名来访」。', '新建档案保存时写入。'],
+    ['新建档案性别', '新建来访时的性别，必填。', 'newClientGender：女 / 男 / 不便透露；未选择时阻止保存。', '新建档案保存时校验。'],
+    ['身份证号', '新建来访档案的身份证号，非必填。', 'CLIENT.idCard；档案详情基本信息展示。', '新建档案保存时写入。'],
+    ['来源渠道 / 企业名称', '新建档案的来源渠道；企业EAP时需要选择企业。', 'CLIENT.source / channel；企业EAP时写 enterpriseId / enterpriseName，选项来自 EAP_ACCOUNTS 对应企业。H5 来源自动写小程序自助。', '新建档案 / H5 登记保存时写入。'],
+    ['归属咨询师', '新建档案后归属的咨询师，仅在档案详情展示。', 'CLIENT.counselor；新建表单与列表不显示，新档案默认空并在详情显示「待分配」。', '档案详情基本信息展示。'],
+    ['订单信息 tab', '来访档案详情中集中展示该来访者的全部项目订单与商品订单。', 'cdClientOrders(c) 从 ORDERS 按 client（或 clientId）匹配；cdOrdersTab 输出单张订单表，以「订单类型」列区分服务/团体/督导/零售，不拆两个栏；不显示发货状态，仅显示订单状态；显示订单号、项目/商品、金额、实收等，可打开订单详情。', '打开「订单信息」tab 时实时读取 ORDERS。'],
+    ['密码开通状态', '虚拟账号是否已开通登录密码。', 'virtualAccountCanLogin(c) = c.isVirtual && !!c.virtualPassword；创建虚拟档案时不自动生成密码，初始为「未开通」；管理员在详情重置密码成功后变为「已开通」。未开通时不可登录小程序。', '重置密码成功即开通；详情基本信息与头部徽标同步显示。'],
+    ['虚拟账号登录密码', '虚拟账号登录小程序使用的密码及重置操作。', '虚拟档案详情「重置密码」→ 新密码/确认新密码；virtualPassword 写入新密码，virtualPasswordUpdatedAt 记录重置时间；密码 8–12 位且同时包含大写、小写、数字、符号；普通档案不展示入口。', '重置密码校验通过后更新；未开通时首次重置提示「密码已开通」，已开通后再重置提示「密码已重置」。'],
     ['累计消费', '客户在本机构的累计消费金额。', '已支付服务订单 + 零售订单 − 退款金额。', '支付或退款后更新。'],
     ['未核销项目', '客户已购买但尚未使用的服务资产。', 'CLIENT_ASSETS 中剩余次数大于 0 的项目。', '购买、核销、退款后变化。'],
     ['家庭关系', '客户与家庭主档案/成员之间的关系。', '建档时选择的主档案与成员关系配置。', '家庭档案维护时更新。']
@@ -23655,6 +24169,11 @@ const LOGIC_FIELDS = {
    - 纯文案、样式修正不单独升版，合并进最近一次版本说明。
    ============================================================ */
 const LOGIC_DOC_META = {
+  'admin/dashboard': {
+    version:'v1.9', status:'已定版', updated:'2026-12-20', owner:'产品 / 前台',
+    acceptance:['常用功能为新增来访、来访登记、预约记录、核销记录、订单管理、交易统计。','所有页面均不展示查看逻辑按钮；概览顶部不展示业务流程演示、心理咨询流程说明按钮；不展示经营收入趋势模块。','新增来访弹窗打开新建档案；来访登记弹出二维码，H5 按正常建档字段展示且不提供虚拟建档。','H5 表单不显示来源渠道；提交时系统自动记录为小程序自助，管理后台档案详情只读展示。','今日咨询安排采用预约看板时间轴（左侧时间刻度 + 咨询师列），卡片按实际开始/结束时间定位，不按整点归行；不显示统计副标题，搜索框位于左侧。','今日咨询安排可按来访者姓名或手机号搜索：高亮匹配卡片、淡化其余卡片并自动定位；支持清空；无匹配时给出提示。','预约记录 / 核销记录 / 订单管理 / 交易统计跳转对应业务页面。'],
+    history:[{version:'v1.9',date:'2026-12-20',type:'逻辑变更',note:'今日咨询安排咨询师列同步隐藏休息咨询师（如吴桐），与预约看板一致。'},{version:'v1.8',date:'2026-12-20',type:'逻辑变更',note:'全局移除所有页面右上角的「查看逻辑」按钮；保留逻辑页与 open-logic 处理逻辑。'},{version:'v1.7',date:'2026-12-20',type:'逻辑变更',note:'概览移除「经营收入趋势」模块（近 7 日实收图表、汇总与图例）。'},{version:'v1.6',date:'2026-12-20',type:'逻辑变更',note:'概览顶部移除查看逻辑 / 业务流程演示 / 心理咨询流程说明三按钮；今日咨询安排去掉统计副标题，搜索框移至左侧。'},{version:'v1.5',date:'2026-12-20',type:'逻辑变更',note:'今日咨询安排增加来访者姓名 / 手机号搜索：匹配卡片高亮、自动滚动定位，其余卡片淡化，支持清空与关键词保留。'},{version:'v1.4',date:'2026-12-20',type:'逻辑变更',note:'今日咨询安排改为预约看板式时间轴：左侧时间刻度、按咨询师分列，卡片按实际开始/结束时间定位。'},{version:'v1.3',date:'2026-12-20',type:'逻辑变更',note:'今日咨询安排尝试按实际预约时段列表展示（左侧开始–结束时间与数量）。'},{version:'v1.2',date:'2026-12-20',type:'逻辑变更',note:'来访登记 H5 不再显示来源渠道，来源由系统自动记录为小程序自助，后台档案详情只读展示。'},{version:'v1.1',date:'2026-12-20',type:'逻辑变更',note:'概览常用功能调整为六项；新增「来访登记」二维码与 H5 自助建档流程。'}]
+  },
   'admin/emp-mini': {
     version:'v1.1', status:'已定版', updated:'2026-12-17', owner:'产品 / 小程序',
     acceptance:['员工端福利钱包展示企业合同分发的可用积分与使用明细。','员工结算时，仅服务项开启「允许积分抵扣」才显示积分抵扣选项；1 积分 = ¥1。','积分抵扣后扣减企业合同分发到员工的积分，并生成订单记录。'],
@@ -23671,9 +24190,9 @@ const LOGIC_DOC_META = {
     history:[{version:'v1.0',date:'2026-12-19',type:'基线版本',note:'咨询管理下新增初评评价二级菜单与评价详情首版。'}]
   },
   'admin/board': {
-    version:'v1.1', status:'已定版', updated:'2026-12-17', owner:'前台 / 产品',
-    acceptance:['患者端自助预约确认后生成真实预约；无资产生成待支付订单，有资产占用资产并生成核销单。','到店后可点击「开始咨询」进入进行中；核销后预约完成。','同一咨询师同一时段不可重复预约；取消释放资产与待支付订单。'],
-    history:[{version:'v1.1',date:'2026-12-17',type:'逻辑变更',note:'补全患者自助预约落单、到店后开始咨询状态；完善取消释放与预约完成闭环。'},{version:'v1.0',date:'2026-10-25',type:'基线版本',note:'预约看板首版。'}]
+    version:'v1.6', status:'已定版', updated:'2026-12-20', owner:'前台 / 产品',
+    acceptance:['患者端自助预约确认后生成真实预约；无资产生成待支付订单，有资产占用资产并生成核销单。','到店后可点击「开始咨询」进入进行中；核销后预约完成。','预约看板不展示导出按钮；团体预约看板不展示「创建普通团体活动」按钮；看板元信息区不展示更新时间、视图提示与底部操作提示。','休息的咨询师不在预约看板人员列展示（如吴桐）；咨询师筛选与班次筛选不提供休息咨询师/休息班次；团体人员视图同样隐藏。','个体预约看板房间 tab 只展示个体咨询室；团体预约看板房间 tab 只展示团体咨询室；不展示异类型房间。','同一咨询师同一日期同一时间段不能出现冲突预约（个体↔个体、个体↔团体、团体↔团体）；新建/编辑预约、分配咨询师、小程序预约/初评及团体入组测评均会阻止冲突保存。','同一咨询师同一时段不可重复预约；取消释放资产与待支付订单。'],
+    history:[{version:'v1.6',date:'2026-12-20',type:'逻辑变更',note:'房间 tab 按房间类型过滤（个体只见个体咨询室、团体只见团体咨询室）；增加咨询师跨个体/团体的排期冲突校验并修复种子数据的冲突预约。'},{version:'v1.5',date:'2026-12-20',type:'逻辑变更',note:'团体预约不再包含 EAP 来源数据；报名类型去掉「企业员工」，仅保留「个人报名」；团体预约记录去掉「新建预约」按钮。'},{version:'v1.4',date:'2026-12-20',type:'逻辑变更',note:'预约看板去掉导出按钮（个体/团体看板均移除）。'},{version:'v1.3',date:'2026-12-20',type:'逻辑变更',note:'团体预约看板去掉创建普通团体活动按钮；看板元信息区去掉人员/房间视图提示与更新时间、底部操作提示。'},{version:'v1.2',date:'2026-12-20',type:'逻辑变更',note:'休息咨询师不展示在预约看板：人员列、咨询师筛选、班次筛选、团体人员视图与概览迷你看板同步隐藏。'},{version:'v1.1',date:'2026-12-17',type:'逻辑变更',note:'补全患者自助预约落单、到店后开始咨询状态；完善取消释放与预约完成闭环。'},{version:'v1.0',date:'2026-10-25',type:'基线版本',note:'预约看板首版。'}]
   },
   'admin/verifications': {
     version:'v1.1', status:'已定版', updated:'2026-12-17', owner:'前台 / 产品',
@@ -23730,9 +24249,10 @@ const LOGIC_DOC_META = {
     ]
   },
   'admin/checkout': {
-    version:'v1.2', status:'已定版', updated:'2026-11-22', owner:'前台 / 产品',
-    acceptance:['服务项目与零售商品可合并为一个主订单并按业务拆分不同子订单。','使用资产抵扣时不重复生成待支付金额，并写入核销记录。','零售商品支付后生成库存出库，是否发货按收银开关决定。'],
+    version:'v1.3', status:'已定版', updated:'2026-12-20', owner:'前台 / 产品',
+    acceptance:['服务项目与零售商品可合并为一个主订单并按业务拆分不同子订单。','选择客户后的来访者档案卡片不展示账户余额与累计消费字段。','使用资产抵扣时不重复生成待支付金额，并写入核销记录。','零售商品支付后生成库存出库，是否发货按收银开关决定。'],
     history:[
+      {version:'v1.3',date:'2026-12-20',type:'逻辑变更',note:'收银台来访者档案卡片移除账户余额、累计消费字段。'},
       {version:'v1.2',date:'2026-11-22',type:'逻辑变更',note:'明确主/子订单拆分、资产抵扣、零售发货与库存联动规则。'},
       {version:'v1.0',date:'2026-10-18',type:'基线版本',note:'门店统一收银与资产抵扣首版。'}
     ]
@@ -23747,9 +24267,19 @@ const LOGIC_DOC_META = {
     ]
   },
   'admin/clients': {
-    version:'v1.2', status:'已定版', updated:'2026-11-21', owner:'产品 / 前台',
-    acceptance:['主档案与子档案共用档案号，列表按家庭连续分组。','档案号可作为小程序登录账号，家庭成员的资产使用人可选择。','资产、购买记录、咨询信息与操作日志与订单/核销数据一致。'],
+    version:'v1.12', status:'已定版', updated:'2026-12-20', owner:'产品 / 前台',
+    acceptance:['新建来访：姓名非必填、性别必填、身份证号非必填；来源渠道默认自然流量，手动仅可选自然流量 / 企业EAP并从企业管理选择企业名称；小程序自助由注册登录自动记录；老客转介后续分享拉新实现。','来访档案详情新增「订单信息」tab：单张订单表按订单类型区分项目/商品订单，不再拆分两个栏；不显示发货状态，只显示订单状态；全部状态均展示；摘要展示订单总数/分类笔数/实收合计；订单详情可打开。','新建来访可切换「虚拟建档」：只需昵称，自动生成档案号并标记虚拟标签；普通与虚拟模式可来回切换。','虚拟档案创建后不自动生成密码，密码开通状态为「未开通」，不能立即登录；管理员在详情重置密码成功后状态变为「已开通」才可登录；密码需 8–12 位且同时包含大写、小写、数字、符号；需二次确认。','新建来访表单与来访档案列表均不显示归属咨询师；档案详情基本信息展示归属咨询师（待分配）及其他新增字段。','概览「来访登记」二维码打开 H5 自助建档，正常字段展示且不提供虚拟建档，来源自动记录为小程序自助；后台档案只读展示来源渠道。','主档案与子档案共用档案号，列表按家庭连续分组。','档案号可作为小程序登录账号，家庭成员的资产使用人可选择。','资产、购买记录、咨询信息与操作日志与订单/核销数据一致。'],
     history:[
+      {version:'v1.12',date:'2026-12-20',type:'逻辑变更',note:'虚拟档案创建后不自动生成密码；新增「密码开通状态」（未开通/已开通）；管理员重置密码成功后才开通并可登录小程序。'},
+      {version:'v1.11',date:'2026-12-20',type:'逻辑变更',note:'订单信息 tab 合并为单张订单表：按订单类型区分，不再拆分项目订单/商品订单两栏；去掉发货状态，仅保留订单状态。'},
+      {version:'v1.10',date:'2026-12-20',type:'逻辑变更',note:'来访档案详情新增「订单信息」tab：集中展示该来访者的全部项目订单与商品订单，支持打开订单详情。'},
+      {version:'v1.9',date:'2026-12-20',type:'逻辑变更',note:'虚拟档案详情去除「虚拟档案使用档案号与登录密码登录小程序：档案号」提示信息；未成年档案登录提示保留。'},
+      {version:'v1.8',date:'2026-12-20',type:'逻辑变更',note:'虚拟账号档案详情新增「重置密码」：需输入并确认 8–12 位且同时包含大写、小写、数字、符号的新密码；更新 virtualPassword 与重置时间；普通档案不显示。'},
+      {version:'v1.7',date:'2026-12-20',type:'逻辑变更',note:'来访登记 H5 表单不再显示来源渠道；来源由系统自动记录为小程序自助，仅在管理后台档案详情来源渠道中只读展示。'},
+      {version:'v1.6',date:'2026-12-20',type:'逻辑变更',note:'新增概览「来访登记」二维码与 H5 自助建档：按正常建档字段、不提供虚拟建档，来源自动小程序自助；登记成功写入档案列表。'},
+      {version:'v1.5',date:'2026-12-20',type:'逻辑变更',note:'新建来访新增「虚拟建档」切换：仅填写昵称，自动生成档案号并标记虚拟标签，用于不愿透露姓名的政府人员或身份敏感人员。'},
+      {version:'v1.4',date:'2026-12-20',type:'逻辑变更',note:'手动新建档案来源渠道收敛为自然流量 / 企业EAP；小程序自助改为小程序注册登录自动记录；老客转介留待后续分享拉新功能。'},
+      {version:'v1.3',date:'2026-12-20',type:'逻辑变更',note:'新建来访调整：姓名非必填、性别必填、新增身份证号；来源默认自然流量，企业EAP联动企业名称选择；隐藏归属咨询师仅在档案详情展示；新建档案实际写入 CLIENT 列表。'},
       {version:'v1.2',date:'2026-11-21',type:'逻辑变更',note:'家庭档案合并展示、档案号规则、资产使用人与列表字段调整。'},
       {version:'v1.1',date:'2026-11-12',type:'逻辑变更',note:'详情改为基本信息/资产/咨询/团体/操作日志五 Tab。'},
       {version:'v1.0',date:'2026-10-10',type:'基线版本',note:'来访档案与资产信息首版。'}
@@ -24038,6 +24568,7 @@ function handleRoute() {
 }
 
 function showPortal() {
+  hideClientRegisterH5();
   const login = $('#loginPage');
   const app = $('#app');
   const portal = $('#portalRoot');
@@ -24049,6 +24580,7 @@ function showPortal() {
   window.scrollTo(0, 0);
 }
 function showLogin() {
+  hideClientRegisterH5();
   const login = $('#loginPage');
   const app = $('#app');
   const portal = $('#portalRoot');
@@ -24064,6 +24596,7 @@ function showLogin() {
   window.scrollTo(0, 0);
 }
 function showApp() {
+  hideClientRegisterH5();
   const portal = $('#portalRoot');
   if (portal) portal.classList.remove('show');
   document.body.classList.remove('portal-mode');
@@ -24272,16 +24805,6 @@ function integratePageActions() {
     target.appendChild(pa);
   }
   head.remove();
-}
-
-function injectPageLogic() {
-  const content = document.getElementById('content');
-  if (!content || !content.firstElementChild) return;
-  if (content.querySelector('.page-logic-entry')) return;
-  const bar = document.createElement('div');
-  bar.className = 'page-logic-entry';
-  bar.innerHTML = `<button type="button" class="page-logic-btn" data-action="open-logic">${icon('clipboard', 13)}<span>查看逻辑</span></button>`;
-  content.firstElementChild.insertBefore(bar, content.firstElementChild.firstChild);
 }
 
 /* ============================================================
@@ -27479,9 +28002,9 @@ function renderContent(app, route) {
     html = renderMiniPage();
   }
   content.innerHTML = html;
-  injectPageLogic();
   integratePageActions();
   if (route === 'admin/board') renderBoardColumns();
+  if (route === 'admin/dashboard') setTimeout(() => { if (typeof ovScheduleApply === 'function') ovScheduleApply(uiState.ovScheduleKw || '', true); }, 30);
   if (route === 'enterprise/rooms' && uiState.roomBookingDraft) {
     const draft = uiState.roomBookingDraft;
     uiState.roomBookingDraft = null;
@@ -27764,10 +28287,24 @@ document.addEventListener('click', function (e) {
 
     /* 客户 / 咨询师 */
     case 'new-client': openNewClient(); break;
+    case 'client-register': openClientRegistrationQR(); break;
+    case 'client-register-copy': {
+      const url = el.dataset.url || '';
+      const fallback = () => {
+        const input = document.getElementById('clientRegisterLink');
+        if (input) { input.focus(); input.select(); try { document.execCommand('copy'); toast('登记链接已复制'); return; } catch (e) {} }
+        toast('请手动复制登记链接', 'warn');
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(() => toast('登记链接已复制')).catch(fallback);
+      else fallback();
+      break;
+    }
     case 'tour-start': startTour(); break;
-    case 'save-client': closeModal(); toast('来访档案已创建'); break;
+    case 'save-client': saveNewClient(); break;
     case 'client-detail': openClientDetail(id); break;
     case 'client-detail-tab': uiState.clientDetailTab = el.dataset.tab; go('admin/clients'); break;
+    case 'client-reset-password': openVirtualPasswordReset(id); break;
+    case 'client-reset-password-save': saveVirtualPasswordReset(id); break;
     case 'client-asset-tab': uiState.clientAssetTab = el.dataset.tab; go('admin/clients'); break;
     case 'client-asset-book': clientAssetBook(el.dataset.asset); break;
     case 'client-asset-book-confirm': confirmClientAssetBook(el.dataset.asset); break;
@@ -28171,6 +28708,8 @@ document.addEventListener('click', function (e) {
       const start = uiState.bookTime || '10:00';
       const end = apAddMinutes(start, 60);
       const counselor = (allowedCounselorsForService(svc).find(c => c.name === uiState.bookCounselor) || allowedCounselorsForService(svc)[0] || { name:'林依爵' }).name;
+      const conflicts = counselorBookingConflicts(counselor, date, start, end, '');
+      if (conflicts.length) { toast(apConflictMessage(conflicts), 'warn'); break; }
       const dup = APPOINTMENTS.find(a => a.client === '张静' && a.date === date && a.start === start && a.status !== 'cancel');
       if (dup) { toast('该时段已有预约，请选择其他时间', 'warn'); break; }
       const appt = {
@@ -28283,6 +28822,8 @@ document.addEventListener('click', function (e) {
       const date = d.date || '11-05';
       const time = d.time || '10:00';
       const end = apAddMinutes(time, intakeDurationMinutes());
+      const conflicts = counselorBookingConflicts(counselor, '2026-' + date, time, end, '');
+      if (conflicts.length) { toast(apConflictMessage(conflicts), 'warn'); break; }
       APPOINTMENTS.push({
         id: apptId, date: '2026-' + date, start: time, end, client:'张静', phone:'13800000001',
         counselor, room: d.mode === '线下评估' ? '咨询室 B' : '', service:'初次评估', project:'初次评估',
@@ -28451,6 +28992,8 @@ document.addEventListener('click', function (e) {
       const start = '12:30';
       const end = apAddMinutes(start, intakeDurationMinutes());
       if (!uiState.miniIntakeBooked) {
+        const conflicts = counselorBookingConflicts('林依爵', APP.today, start, end, '');
+        if (conflicts.length) { toast(apConflictMessage(conflicts), 'warn'); break; }
         APPOINTMENTS.push({
           id, date: APP.today, start, end, client:'张静', phone:'13800000001',
           counselor:'林依爵', room:'咨询室 B', service:'初次评估', project:'初次评估',
@@ -28612,21 +29155,103 @@ $$('.login-quick a').forEach(a => a.addEventListener('click', () => {
    弹窗内容构造
    ============================================================ */
 function openNewClient() {
+  const enterpriseOptions = EAP_ACCOUNTS.map(a => eapEnterpriseById(a.enterpriseId)).filter(Boolean).sort((a, b) => String(a.name || '').localeCompare(String(b.name || ''), 'zh-CN'));
   openModal({
     title: '新建来访档案',
-    sub: '为首次到访的来访者建立个人档案，后续可关联家庭档案。',
-    body: `<div class="form-grid">
-      <div class="field"><label class="req">姓名</label><input class="input" placeholder="请输入姓名"></div>
-      <div class="field"><label class="req">手机号</label><input class="input" placeholder="请输入手机号"></div>
-      <div class="field"><label>性别</label><select class="select"><option>女</option><option>男</option><option>不便透露</option></select></div>
-      <div class="field"><label>年龄</label><input class="input" type="number" placeholder="如：32"></div>
-      <div class="field"><label>来源渠道</label><select class="select"><option>小程序自助</option><option>老客转介</option><option>企业 EAP</option><option>公众号</option></select></div>
-      <div class="field"><label>归属咨询师</label><select class="select">${COUNSELORS.map(c => `<option>${c.name}</option>`).join('')}</select></div>
-      <div class="field span2"><label>主要诉求</label><input class="input" placeholder="用标签描述，如：情绪困扰、睡眠障碍"></div>
-      <div class="field span2"><label>备注</label><textarea class="textarea" placeholder="补充说明（选填）"></textarea></div>
+    sub: '为首次到访的来访者建立个人档案；可使用虚拟建档保护身份隐私。',
+    body: `<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid var(--brand-line);border-radius:9px;background:var(--brand-tint);margin-bottom:12px">
+      <div><b style="display:block;font-size:11.5px;color:var(--ink)">虚拟建档</b><div class="micro muted" style="line-height:1.65;margin-top:2px">为不愿透露姓名的政府人员或身份敏感人员创建虚拟档案；无需填写手机号、姓名、性别、身份证号与年龄，只需填写昵称。</div></div>
+      <span class="switch" id="newClientVirtualSwitch" role="switch" aria-checked="false" tabindex="0" onclick="newClientVirtualToggle()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();newClientVirtualToggle();}"></span>
+    </div>
+    <div id="newClientStandardFields" class="form-grid">
+      <div class="field"><label>姓名 <span class="muted">（选填）</span></label><input class="input" id="newClientName" placeholder="未填写时显示为未命名来访"></div>
+      <div class="field"><label class="req">手机号</label><input class="input" id="newClientPhone" placeholder="请输入手机号"></div>
+      <div class="field"><label class="req">性别</label><select class="select" id="newClientGender"><option value="">请选择性别</option><option>女</option><option>男</option><option>不便透露</option></select></div>
+      <div class="field"><label>身份证号 <span class="muted">（选填）</span></label><input class="input" id="newClientIdCard" maxlength="18" placeholder="请输入身份证号"></div>
+      <div class="field"><label>年龄</label><input class="input" id="newClientAge" type="number" min="0" max="120" placeholder="如：32"></div>
+      <div class="field"><label>来源渠道</label><select class="select" id="newClientSource" onchange="newClientSourceChanged()"><option value="自然流量" selected>自然流量</option><option value="企业EAP">企业EAP</option></select><div class="stat-note" style="margin:4px 0 0;padding:0;border:0;background:transparent">手动建档仅可选自然流量 / 企业EAP；小程序自助来源由来访者注册登录时自动记录</div></div>
+      <div class="field" id="newClientEnterpriseField" style="display:none"><label class="req">企业名称</label><select class="select" id="newClientEnterprise"><option value="">请选择企业</option>${enterpriseOptions.map(e => `<option value="${escapeHtml(e.id)}">${escapeHtml(e.name)}</option>`).join('')}</select><div class="stat-note" style="margin:4px 0 0;padding:0;border:0;background:transparent">从企业管理中的企业名称选择；来源渠道为企业EAP时必填</div></div>
+      <div class="field span2"><label>主要诉求</label><input class="input" id="newClientTags" placeholder="用标签描述，如：情绪困扰、睡眠障碍"></div>
+      <div class="field span2"><label>备注</label><textarea class="textarea" id="newClientNote" placeholder="补充说明（选填）"></textarea></div>
+    </div>
+    <div id="newClientVirtualFields" style="display:none">
+      <div class="form-grid">
+        <div class="field span2"><label class="req">昵称</label><input class="input" id="newClientNickname" placeholder="请输入昵称，例如：张先生"></div>
+        <div class="field span2"><div class="stat-note" style="margin:0">${icon('shield', 12)} 虚拟档案只记录昵称；保存后自动生成档案号，并标记「虚拟」标签。手机号、姓名、性别、身份证号与年龄无需填写。</div></div>
+      </div>
     </div>`,
     footer: `<button class="btn" data-action="close-modal">取消</button><button class="btn btn-primary" data-action="save-client">创建档案</button>`
   });
+}
+
+function newClientVirtualToggle() {
+  const sw = document.getElementById('newClientVirtualSwitch');
+  if (!sw) return;
+  const on = !sw.classList.contains('on');
+  sw.classList.toggle('on', on);
+  sw.setAttribute('aria-checked', on ? 'true' : 'false');
+  const std = document.getElementById('newClientStandardFields');
+  const vf = document.getElementById('newClientVirtualFields');
+  if (std) std.style.display = on ? 'none' : '';
+  if (vf) vf.style.display = on ? '' : 'none';
+  if (on) setTimeout(() => { const el = document.getElementById('newClientNickname'); if (el) el.focus(); }, 0);
+}
+
+function newClientSourceChanged() {
+  const source = (document.getElementById('newClientSource') || {}).value || '';
+  const field = document.getElementById('newClientEnterpriseField');
+  if (field) field.style.display = source === '企业EAP' ? '' : 'none';
+}
+
+function saveNewClient() {
+  const sw = document.getElementById('newClientVirtualSwitch');
+  const isVirtual = !!(sw && sw.classList.contains('on'));
+  const maxNum = CLIENTS.reduce((m, c) => Math.max(m, parseInt(String(c.id).replace(/\D/g, ''), 10) || 0), 0);
+  const id = 'P' + String(maxNum + 1).padStart(3, '0');
+  const year = String(APP.today || '2026').slice(0, 4);
+  let n = CLIENTS.length + 1;
+  let archiveNo = year + String(n).padStart(4, '0');
+  while (CLIENTS.some(c => c.archiveNo === archiveNo)) { n += 1; archiveNo = year + String(n).padStart(4, '0'); }
+  const now = APP.today + ' ' + pad2(APP.now.h) + ':' + pad2(APP.now.m);
+  const client = { id, archiveNo, name:'', gender:'', age:0, phone:'', idCard:'', tags:[], source:'', channel:'', enterpriseId:'', enterpriseName:'', counselor:'', last:APP.today, first:APP.today, sessions:0, balance:0, ltv:0, status:'初诊', note:'', createdAt:now, createType:'前台创建', familyRole:'', familyRelation:'', familyId:'', isVirtual:false, virtualNickname:'' };
+  if (isVirtual) {
+    const nickname = ((document.getElementById('newClientNickname') || {}).value || '').trim();
+    if (!nickname) return toast('请输入昵称', 'warn');
+    Object.assign(client, { name:nickname, virtualNickname:nickname, isVirtual:true, tags:['虚拟'], createType:'虚拟建档', virtualPassword:'', virtualPasswordUpdatedAt:'' });
+    CLIENTS.push(client);
+    uiState.clientDetailId = null;
+    closeModal();
+    go('admin/clients');
+    toast('虚拟档案已创建 · ' + archiveNo);
+    return;
+  }
+  const name = ((document.getElementById('newClientName') || {}).value || '').trim();
+  const phone = ((document.getElementById('newClientPhone') || {}).value || '').trim();
+  const gender = (document.getElementById('newClientGender') || {}).value || '';
+  const ageRaw = ((document.getElementById('newClientAge') || {}).value || '').trim();
+  const idCard = ((document.getElementById('newClientIdCard') || {}).value || '').trim();
+  let source = (document.getElementById('newClientSource') || {}).value || '自然流量';
+  if (!['自然流量', '企业EAP'].includes(source)) source = '自然流量';
+  const enterpriseId = source === '企业EAP' ? ((document.getElementById('newClientEnterprise') || {}).value || '') : '';
+  const enterprise = enterpriseId ? eapEnterpriseById(enterpriseId) : null;
+  const tagsRaw = ((document.getElementById('newClientTags') || {}).value || '').trim();
+  const note = ((document.getElementById('newClientNote') || {}).value || '').trim();
+  if (!/^1[3-9]\d{9}$/.test(phone)) return toast('请输入正确的 11 位手机号', 'warn');
+  if (!gender) return toast('请选择性别', 'warn');
+  if (source === '企业EAP' && !enterprise) return toast('来源渠道为企业EAP时，请选择企业名称', 'warn');
+  const age = ageRaw === '' ? 0 : Number(ageRaw);
+  if (ageRaw !== '' && (!Number.isInteger(age) || age < 0 || age > 120)) return toast('请输入正确的年龄', 'warn');
+  const tags = tagsRaw.split(/[、,，]/).map(x => x.trim()).filter(Boolean);
+  Object.assign(client, {
+    name:name || '未命名来访', gender, age, phone, idCard,
+    tags:tags.length ? tags : ['待评估'], source, channel:source,
+    enterpriseId:enterprise ? enterprise.id : '', enterpriseName:enterprise ? enterprise.name : '', note
+  });
+  CLIENTS.push(client);
+  uiState.clientDetailId = null;
+  closeModal();
+  go('admin/clients');
+  toast('来访档案已创建 · ' + archiveNo);
 }
 
 function openFeatureAuth(id) {
@@ -28891,6 +29516,9 @@ function bootDefaultPage() {
   if (appBooted) return;
   appBooted = true;
   Object.keys(navOpen).forEach(k => { navOpen[k] = false; });
+  const qClientRegister = new URLSearchParams(location.search).get('clientRegister');
+  if (qClientRegister) { showClientRegisterH5(); return; }
+  syncClientRegisterQueue(true);
   if (!location.hash || location.hash === '#/' || location.hash === '#') {
     try { history.replaceState(null, '', '#/admin/dashboard'); } catch (e) { location.hash = '#/admin/dashboard'; }
   }
