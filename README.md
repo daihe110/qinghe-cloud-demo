@@ -10,7 +10,8 @@
 
 ## 在线预览
 
-<https://daihe110.github.io/qinghe-cloud-demo/>
+- 主站：<https://daihe110.github.io/qinghe-cloud-demo/>
+- 机构服务市场报价单：<https://daihe110.github.io/qinghe-cloud-demo/quote.html>
 
 ## 本地打开
 
@@ -19,3 +20,7 @@
 演示账号：`13800000000` / `123456`
 
 > 本仓库只用于演示，数据均为前端模拟数据；不包含内部源码与业务资料。
+
+## 最新修改说明
+
+- [2026-12-23 修改说明](./今日修改说明-2026-12-23.md)
